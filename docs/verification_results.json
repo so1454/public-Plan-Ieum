@@ -1,0 +1,169 @@
+{
+  "checked_at": "2026-11-18T17:02:04.974893+09:00",
+  "checks": [
+    {
+      "name": "KOSIS_NORMAL",
+      "status": "PASS",
+      "http": 200,
+      "elapsed_ms": 375,
+      "items": [
+        {
+          "org_id": "101",
+          "table_id": "INH_1ES3A03_A01S",
+          "title": "청년고용률(시/군/구)",
+          "period_end": "2026",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1ES3A03_A01S"
+        },
+        {
+          "org_id": "101",
+          "table_id": "INH_1DA7015S",
+          "title": "청년고용률(시도)",
+          "period_end": "2026",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1DA7015S"
+        },
+        {
+          "org_id": "101",
+          "table_id": "DT_1DA7300AS",
+          "title": "고용보조지표(청년층, 15~29세)",
+          "period_end": "2026",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1DA7300AS"
+        }
+      ]
+    },
+    {
+      "name": "KOSIS_EMPTY",
+      "status": "UNCONFIRMED",
+      "http": 200,
+      "body_type": "dict",
+      "error_code": "30"
+    },
+    {
+      "name": "KCI_SEARCH",
+      "status": "PASS",
+      "http": 200,
+      "elapsed_ms": 407,
+      "returned_count": 10,
+      "requested_count": 3,
+      "echoed_count": "10",
+      "items": [
+        {
+          "article_id": "ART003150183",
+          "title": "한국광복군의 고려시대 인식과 활용: 기관지 『光復』 · 『韓國靑年』에 수록된 글의 역사서술을 중심으로",
+          "source_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003150183"
+        },
+        {
+          "article_id": "ART002858243",
+          "title": "살아있는 ‘불령선인’의 일본어 말하기 - 『청년조선』, 『흑도』, 『후토이센진』, 『현사회』를 중심으로",
+          "source_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002858243"
+        },
+        {
+          "article_id": "ART003095920",
+          "title": "The Impact of Youth Unemployment on Burnout : Microscopic Evidence From South Korea",
+          "source_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003095920"
+        }
+      ]
+    },
+    {
+      "name": "KCI_DETAIL",
+      "status": "PASS",
+      "http": 200,
+      "elapsed_ms": 359,
+      "requested_id": "ART003150183",
+      "response_id": "ART003150183",
+      "source_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003150183",
+      "doi_present": false,
+      "abstract_metadata": [
+        {
+          "lang": "original",
+          "characters": 728
+        },
+        {
+          "lang": "english",
+          "characters": 1834
+        }
+      ]
+    },
+    {
+      "name": "GOV24_NORMAL",
+      "status": "PASS",
+      "http": 200,
+      "elapsed_ms": 281,
+      "page": 1,
+      "per_page": 3,
+      "current_count": 3,
+      "items": [
+        {
+          "service_id": "105100000001",
+          "title": "근로·자녀장려금",
+          "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=556551&bnefType=all&svcId=105100000001",
+          "updated_at": "20261110202941"
+        },
+        {
+          "service_id": "116010000001",
+          "title": "주택금융공사 월세자금보증",
+          "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=754881&bnefType=all&svcId=116010000001",
+          "updated_at": "20261026152503"
+        },
+        {
+          "service_id": "119200000001",
+          "title": "친환경 에너지절감장비 보급",
+          "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=64346&bnefType=all&svcId=119200000001",
+          "updated_at": "20261102095710"
+        }
+      ],
+      "limitation": "첫 페이지 3건 연결 확인. 청년 고용 관련성 및 전국 검색 커버리지 미검증."
+    },
+    {
+      "name": "GMS_TOOL_SELECTION",
+      "status": "PASS",
+      "elapsed_ms": 1219,
+      "tool": "search_statistics",
+      "query": "청년 고용 통계표"
+    },
+    {
+      "name": "GMS_KOSIS_EXECUTION",
+      "status": "PASS",
+      "http": 200,
+      "count": 3
+    },
+    {
+      "name": "GMS_FINAL_RESPONSE",
+      "status": "PASS",
+      "elapsed_ms": 3485,
+      "finish_reason": "stop",
+      "answer": "다음은 청년 고용 관련 통계표의 제목과 URL입니다. 요청하신 대로 통계 수치는 조회하지 않았습니다.\n\n- 4.2.1 근로소득 연말정산 신고 현황Ⅰ(총괄)[2005~] — http://kosis.kr/statHtml/statHtml.do?orgId=133&tblId=TX_13301_A035\n- 4.2.4 근로소득 연말정산 신고 현황Ⅳ(과세대상근로소득)[2014~] — http://kosis.kr/statHtml/statHtml.do?orgId=133&tblId=DT_13301N_A424\n- 3.1.3 종합소득세 총수입금액에서 납부세액까지 산출 현황Ⅰ(신고유형, 주소지, 성, 연령)[2016~] — http://kosis.kr/statHtml/statHtml.do?orgId=133&tblId=DT_133001N_313\n\n참고: 위 결과는 도구로 검색한 항목의 제목과 URL만 근거로 제시하며, 실제 수치는 확인하지 않았습니다. 필요 시 특정 표의 최신 기간이나 더 구체적 청년 고용 관련 지표로 좁혀드리겠습니다.",
+      "sources": [
+        {
+          "org_id": "133",
+          "table_id": "TX_13301_A035",
+          "title": "4.2.1 근로소득 연말정산 신고 현황Ⅰ(총괄)[2005~]",
+          "period_end": "2024",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=133&tblId=TX_13301_A035"
+        },
+        {
+          "org_id": "133",
+          "table_id": "DT_13301N_A424",
+          "title": "4.2.4 근로소득 연말정산 신고 현황Ⅳ(과세대상근로소득)[2014~]",
+          "period_end": "2024",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=133&tblId=DT_13301N_A424"
+        },
+        {
+          "org_id": "133",
+          "table_id": "DT_133001N_313",
+          "title": "3.1.3 종합소득세 총수입금액에서 납부세액까지 산출 현황Ⅰ(신고유형, 주소지, 성, 연령)[2016~]",
+          "period_end": "2024",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=133&tblId=DT_133001N_313"
+        }
+      ],
+      "unrecognized_links": [],
+      "verification_scope": "응답 수신 및 URL 대조. 의미·수치 환각은 교안 작성 시 추가 검토."
+    },
+    {
+      "name": "GMS_NO_TOOL",
+      "status": "PASS",
+      "elapsed_ms": 1187,
+      "call_count": 0
+    }
+  ],
+  "http_calls": 9
+}

@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-20",
+  "submission": "README.md",
+  "automatic_tests": {
+    "python": 189,
+    "node": 34,
+    "passed": 223
+  },
+  "real_demo_projects": 3,
+  "real_demo_plans": 3,
+  "all_requirements_passed": false,
+  "unimplemented": [
+    "model_tool_choice_reason_summary",
+    "targeted_ai_document_rewrite",
+    "advanced_logging_feedback"
+  ],
+  "unverified": [
+    "peer_review",
+    "full_mobile_accessibility",
+    "official_form_and_semantic_review",
+    "kci_redistribution_and_account_quota"
+  ],
+  "observed_failure": "live_replan_recovery_reached_limit"
+}

@@ -1,0 +1,380 @@
+[
+  {
+    "case": "normal",
+    "result": {
+      "ok": true,
+      "data": [
+        {
+          "org_id": "101",
+          "table_id": "INH_1ES3A03_A01S",
+          "title": "청년고용률(시/군/구)",
+          "agency": "국가데이터처",
+          "period_start": "2013",
+          "period_end": "2026",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1ES3A03_A01S",
+          "contents": "행정구역별 연령별 고용률 (%) 인천 미추홀구 대전 중구 대전 유성구 울산 동구 평택시 오산시 화성시 연천군 삼척시 철원군 인제군 옥천군 음성군 서천군 익산시 남원시 진안군 여수시 구미시 영주시 상주시 경산시 칠곡군 통영시 남해군 거창군 제주시 서울 종로구 서울 강동구 부산 영도구 부산 부산진구 부산 강서구 인천 중구 광주 동구 광주 남구 대전 대덕구 울산 북구 의정부시 이천시 양평군 강릉시 진천군 괴산군 아산시 서산시 임실군 부안군 광양시 장흥군 포항시 문경시 고령군 밀양시 ...",
+          "limitations": [
+            "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+            "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+          ]
+        },
+        {
+          "org_id": "101",
+          "table_id": "INH_1DA7015S",
+          "title": "청년고용률(시도)",
+          "agency": "국가데이터처",
+          "period_start": "1999",
+          "period_end": "2026",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1DA7015S",
+          "contents": "시도별 연령계층별 고용률 전라남도 강원특별자치도 제주특별자치도 서울특별시 대구광역시 부산광역시 경기도 충청북도 전북특별자치도 세종특별자치시 계 전남광주통합특별시 인천광역시 울산광역시 대전광역시 충청남도 경상북도 경상남도 광주광역시 15 - 29세",
+          "limitations": [
+            "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+            "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+          ]
+        },
+        {
+          "org_id": "101",
+          "table_id": "DT_1DA7300AS",
+          "title": "고용보조지표(청년층, 15~29세)",
+          "agency": "국가데이터처",
+          "period_start": "2015",
+          "period_end": "2026",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1DA7300AS",
+          "contents": "고용보조지표별 고용보조지표 확장경제활동인구 고용보조지표1(%) 경제활동인구 시간관련 추가취업가능자 잠재경제활동인구 실업자 고용보조지표3(%) 고용보조지표2(%)",
+          "limitations": [
+            "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+            "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+          ]
+        }
+      ],
+      "error": null,
+      "meta": {
+        "provider": "KOSIS",
+        "query_id": "800436e7c8d54eba9490aabef53471f7",
+        "elapsed_ms": 422,
+        "retrieved_at": "2026-11-19T09:51:51.802554+09:00",
+        "count": 3,
+        "page": 1,
+        "requested_limit": 3,
+        "http_status": 200,
+        "received_count": 3,
+        "excluded_missing_fields": 0
+      }
+    }
+  },
+  {
+    "case": "empty",
+    "result": {
+      "ok": false,
+      "data": null,
+      "error": {
+        "code": "NO_RESULTS",
+        "safe_message": "검색 조건에 해당하는 통계표가 없습니다.",
+        "retryable": false
+      },
+      "meta": {
+        "provider": "KOSIS",
+        "query_id": "02b92aa3bc58456ca7bc3a5cb29a07dd",
+        "elapsed_ms": 391,
+        "retrieved_at": "2026-11-19T09:51:52.223915+09:00",
+        "count": 0,
+        "failure_stage": "provider",
+        "page": 1,
+        "requested_limit": 3,
+        "http_status": 200
+      }
+    }
+  },
+  {
+    "case": "invalid",
+    "result": {
+      "ok": false,
+      "data": null,
+      "error": {
+        "code": "INVALID_INPUT",
+        "safe_message": "검색어와 반환 건수(1~10)를 확인하세요.",
+        "retryable": false
+      },
+      "meta": {
+        "provider": "KOSIS",
+        "query_id": "997817df103c4b40bbeb86c945ed11f0",
+        "elapsed_ms": 0,
+        "retrieved_at": "2026-11-19T09:51:52.612353+09:00",
+        "count": 0,
+        "failure_stage": "input"
+      }
+    }
+  },
+  {
+    "tool": "search_public_services",
+    "case": "gov24_bounded_search",
+    "query": "청년",
+    "result": {
+      "ok": true,
+      "data": [
+        {
+          "service_id": "119200000174",
+          "title": "청년어촌정착지원",
+          "agency": "해양수산부",
+          "target": "○ 연령 : 사업 시행연도 기준 18세 이상 ~ 40세 미만\r\n\r\n○ 거주지 : 어업경영기반 해당 시군구에 실제 거주(주민등록 포함)\r\n\r\n○ 어업경영 경력 : 40세 미만 수산업 경영 3년 이하의 수산업 경영인(예정자 포함)\r\n\r\n○ 병역 : 병역필 또는 병역면제자",
+          "support_content": "○ 만 40세 미만 어업경영 3년 이하의 수산업 경영인(예정자 포함)에게 월 최대 110만원 지원 \r\n - 1년차 : 110만원\r\n - 2년차 : 100만원\r\n - 3년차 : 90만원",
+          "application_deadline": "40세 미만 어업경영 3년 이하까지 신청",
+          "updated_at": "20261030162249",
+          "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=697576&bnefType=all&svcId=119200000174",
+          "match_reason": "조회 범위의 서비스명·지원대상·지원내용·목적에서 모든 검색 단어를 확인했습니다.",
+          "limitations": [
+            "제한된 페이지의 문자열 검색이며 전체 서비스를 검색한 결과가 아닙니다.",
+            "현재 신청 가능 여부와 사용자 자격·지역·기간 적합성은 추가 확인이 필요합니다."
+          ]
+        },
+        {
+          "service_id": "129000000015",
+          "title": "전역예정장병 취업활동지원",
+          "agency": "국방부",
+          "target": "전역예정장병",
+          "support_content": "○ 중장기복무자 : 대상별 맞춤형 진로설계 지원, 사회진출에 필요한 전문지식 및 기술습득  기회제공을 통해 취창업 역량 강화\r\n○ 청년장병 : 부대로 찾아가는 진로도움교육, 1:1진로 및 취업상담 등을 통해 진로설정 및 취업준비과정 지원",
+          "application_deadline": "상시신청",
+          "updated_at": "20261110175747",
+          "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=805493&bnefType=all&svcId=129000000015",
+          "match_reason": "조회 범위의 서비스명·지원대상·지원내용·목적에서 모든 검색 단어를 확인했습니다.",
+          "limitations": [
+            "제한된 페이지의 문자열 검색이며 전체 서비스를 검색한 결과가 아닙니다.",
+            "현재 신청 가능 여부와 사용자 자격·지역·기간 적합성은 추가 확인이 필요합니다."
+          ]
+        },
+        {
+          "service_id": "129000000082",
+          "title": "6ㆍ25전사자(미수습) 유가족 유전자 채취 포상금 및 전사자 유해 소재 제보 포상금 지급 안내",
+          "agency": "국방부",
+          "target": "○ 6ㆍ25전쟁 전사자 유가족 중에서 유해를 찾지 못한 8촌 이내의 친ㆍ인척(전사자 1명 기준 최대 4명까지 DNA 시료 채취)\r\n\r\n○ 6ㆍ25전쟁 당시 전사자의 유해 매장지역을 알고 있는 국민( 전사자 유해 매장 지역을 제보, 증언자)\r\n\r\n○ 6ㆍ25전사자 유해 매장지역을 제보, 증언하고 현장조사에 함께 참여한 국민",
+          "support_content": "○ 6ㆍ25전사자 유가족 DNA 시료채취\r\n - 채취 대상\r\n  ㆍ 6ㆍ25전쟁 전사자(군인, 군무원, 경찰공무원, 소년지원병, 종군 기자, 학도병, 청년단원, 향토방위대원 등)의 유가족 중에서 \r\n      전사자의 유해를 수습하지 못한 유가족(직계 가족 외에 친가, 외가 8촌 이내 친인척 가능)\r\n  ㆍ전사자 기준 최대 4명까지 채취 시행\r\n - 신청 방법 : 국방부유해발굴감식단 유선전화 신청(1577-5625), 홈페이지 신청, 전국 보건소, 예비군 부대, 전국 보훈병원, 서울적십자 병원 등\r\n - 포상금 (포상금 지급 심의를 통해 지급)\r\n  ㆍ 1만원 모바일 상품권 지급 : 전사자 유가족(8촌 이내)이 최초 참여 시\r\n  ㆍ최초 시료채취자 10만원 포상금 지급 : 참고자료에 의해 6ㆍ25전사자 유가족으로 인정될 경우 \r\n      (참고자료 : 전사자 제적등본, 유족증, 전사통지서, 병력증명서, 기타 중 택1)\r\n  ㆍ유가족 대표에게 1천만원 포상금 지급 : 유해발굴 사업으로 발굴된 6ㆍ25전사자 유해와 신원이 확인될 경우(유전자 검사 등)\r\n\r\n○ 6ㆍ25전사자 유해 매장지역 제보 (포상금 지급심의를 통해 지급)\r\n - 제보방법 : 국방부유해발굴감식단 유선전화 제보(1577-5625) 또는 홈페이지 유해소재 제보 메뉴에서 신청\r\n - 포상금 : 제보, 증언, 발견신고 등을 통해 전사자 유해의 발굴에 기여한 사람에게 최대 70만원 범위에서 포상금 지급\r\n                  (현장조사 참여 시 20만원 이내 포상금 지급)",
+          "application_deadline": "상시신청",
+          "updated_at": "20261105094734",
+          "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2173018&bnefType=all&svcId=129000000082",
+          "match_reason": "조회 범위의 서비스명·지원대상·지원내용·목적에서 모든 검색 단어를 확인했습니다.",
+          "limitations": [
+            "제한된 페이지의 문자열 검색이며 전체 서비스를 검색한 결과가 아닙니다.",
+            "현재 신청 가능 여부와 사용자 자격·지역·기간 적합성은 추가 확인이 필요합니다."
+          ]
+        }
+      ],
+      "error": null,
+      "meta": {
+        "provider": "GOV24",
+        "query_id": "376fa2cb66fe498fadeb20ab5c7f74d9",
+        "elapsed_ms": 312,
+        "retrieved_at": "2026-11-19T10:21:21.495202+09:00",
+        "count": 3,
+        "max_pages": 1,
+        "per_page": 100,
+        "pages_requested": [
+          1
+        ],
+        "pages_scanned": [
+          1
+        ],
+        "received_count": 100,
+        "excluded_missing_fields": 0,
+        "search_mode": "bounded_local_all_words",
+        "stop_reason": "result_limit",
+        "http_status": 200
+      }
+    }
+  },
+  {
+    "tool": "search_public_services",
+    "case": "gov24_bounded_no_results",
+    "query": "qzxv_no_result_20261119_94027",
+    "result": {
+      "ok": false,
+      "data": null,
+      "error": {
+        "code": "NO_RESULTS",
+        "safe_message": "조회한 페이지 범위에서 ID·제목·출처를 갖춘 일치 후보를 찾지 못했습니다.",
+        "retryable": false
+      },
+      "meta": {
+        "provider": "GOV24",
+        "query_id": "feb4159dbb664971ab7741c5fc85f779",
+        "elapsed_ms": 344,
+        "retrieved_at": "2026-11-19T10:21:21.801513+09:00",
+        "count": 0,
+        "failure_stage": "normalize",
+        "partial": false,
+        "max_pages": 1,
+        "per_page": 100,
+        "pages_requested": [
+          1
+        ],
+        "pages_scanned": [
+          1
+        ],
+        "received_count": 100,
+        "excluded_missing_fields": 0,
+        "search_mode": "bounded_local_all_words",
+        "stop_reason": "page_limit",
+        "http_status": 200
+      }
+    }
+  },
+  {
+    "tool": "search_research",
+    "case": "kci_search",
+    "result": {
+      "ok": true,
+      "data": [
+        {
+          "article_id": "ART003150183",
+          "title": "한국광복군의 고려시대 인식과 활용: 기관지 『光復』 · 『韓國靑年』에 수록된 글의 역사서술을 중심으로",
+          "source_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003150183",
+          "publication_date": "2024-12",
+          "date_precision": "month",
+          "journal": "군사연구",
+          "publisher": "육군군사연구소",
+          "doi": null,
+          "limitations": [
+            "논문 메타데이터이며 연구 결론·품질을 검증한 결과가 아닙니다.",
+            "초록 본문은 저장·전송 범위 확인 전이라 반환하지 않습니다."
+          ]
+        },
+        {
+          "article_id": "ART002858243",
+          "title": "살아있는 ‘불령선인’의 일본어 말하기 - 『청년조선』, 『흑도』, 『후토이센진』, 『현사회』를 중심으로",
+          "source_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002858243",
+          "publication_date": "2022-06",
+          "date_precision": "month",
+          "journal": "현대문학의 연구",
+          "publisher": "한국문학연구학회",
+          "doi": "http://dx.doi.org/10.35419/kmlit.2022..77.008",
+          "limitations": [
+            "논문 메타데이터이며 연구 결론·품질을 검증한 결과가 아닙니다.",
+            "초록 본문은 저장·전송 범위 확인 전이라 반환하지 않습니다."
+          ]
+        },
+        {
+          "article_id": "ART003095920",
+          "title": "The Impact of Youth Unemployment on Burnout : Microscopic Evidence From South Korea",
+          "source_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003095920",
+          "publication_date": "2024-07",
+          "date_precision": "month",
+          "journal": "통계연구",
+          "publisher": "국가데이터연구원",
+          "doi": "http://dx.doi.org/10.22886/jkos.2024.29.2.81",
+          "limitations": [
+            "논문 메타데이터이며 연구 결론·품질을 검증한 결과가 아닙니다.",
+            "초록 본문은 저장·전송 범위 확인 전이라 반환하지 않습니다."
+          ]
+        }
+      ],
+      "error": null,
+      "meta": {
+        "provider": "KCI",
+        "query_id": "d3febe7fd3cc4da980cfec0b5a5ab958",
+        "elapsed_ms": 406,
+        "retrieved_at": "2026-11-19T10:40:13.067036+09:00",
+        "count": 3,
+        "page": 1,
+        "requested_limit": 3,
+        "received_count": 10,
+        "provider_total": "4776"
+      }
+    }
+  },
+  {
+    "tool": "get_research_detail",
+    "case": "kci_detail",
+    "requested_id": "ART003150183",
+    "result": {
+      "ok": true,
+      "data": [
+        {
+          "article_id": "ART003150183",
+          "title": "한국광복군의 고려시대 인식과 활용: 기관지 『光復』 · 『韓國靑年』에 수록된 글의 역사서술을 중심으로",
+          "source_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003150183",
+          "publication_date": "2024-12",
+          "date_precision": "month",
+          "journal": "군사연구",
+          "publisher": "육군군사연구소",
+          "doi": null,
+          "limitations": [
+            "논문 메타데이터이며 연구 결론·품질을 검증한 결과가 아닙니다.",
+            "초록 본문은 저장·전송 범위 확인 전이라 반환하지 않습니다."
+          ],
+          "category": "인문학 > 역사학",
+          "abstract_available": true,
+          "abstract_metadata": [
+            {
+              "language": "original",
+              "characters": 728
+            },
+            {
+              "language": "english",
+              "characters": 1834
+            }
+          ]
+        }
+      ],
+      "error": null,
+      "meta": {
+        "provider": "KCI",
+        "query_id": "4d13b431d2b74c64b20ee1080a7501f4",
+        "elapsed_ms": 344,
+        "retrieved_at": "2026-11-19T10:40:13.471975+09:00",
+        "count": 1
+      }
+    }
+  },
+  {
+    "tool": "search_research",
+    "case": "kci_no_results",
+    "result": {
+      "ok": false,
+      "data": null,
+      "error": {
+        "code": "NO_RESULTS",
+        "safe_message": "해당 제목 검색에서 논문을 찾지 못했습니다.",
+        "retryable": false
+      },
+      "meta": {
+        "provider": "KCI",
+        "query_id": "dd8b0df61f264d94af5d9698e80efc36",
+        "elapsed_ms": 0,
+        "retrieved_at": "2026-11-19T10:47:40.007011+09:00",
+        "count": 0,
+        "failure_stage": "provider",
+        "partial": false
+      }
+    },
+    "response_shape": [
+      {
+        "tag": "MetaData",
+        "children": [
+          "outputData"
+        ],
+        "text_length": 0
+      },
+      {
+        "tag": "outputData",
+        "children": [
+          "result"
+        ],
+        "text_length": 0
+      },
+      {
+        "tag": "result",
+        "children": [
+          "resultMsg"
+        ],
+        "text_length": 0
+      },
+      {
+        "tag": "resultMsg",
+        "children": [],
+        "text_length": 7
+      }
+    ],
+    "previous_error_code": "API_ERROR",
+    "sanitized_empty_xml": "<MetaData>\n  <outputData>\n    <result>\n      <resultMsg>No Data</resultMsg>\n    </result>\n  </outputData>\n</MetaData>",
+    "verification_method": "captured_real_empty_response_replay_no_network"
+  }
+]

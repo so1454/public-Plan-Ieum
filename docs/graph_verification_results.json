@@ -1,0 +1,298 @@
+{
+  "recorded_at": "2026-11-19T13:14:19.529765+09:00",
+  "verification": "live GMS + KOSIS, no DB mutation",
+  "result": {
+    "run_id": "833cfcd461be4c628849eaea512378dc",
+    "project_id": "verification-only",
+    "session_id": "verification-only",
+    "status": "completed",
+    "response": "다음은 '청년 고용'으로 검색한 KOSIS 통계표 후보 2건입니다. 실제 수치는 포함하지 않고 후보 정보만 정리했습니다.\n\n1) 청년고용률(시/군/구)\n- 출처/기관: KOSIS (국가데이터처)\n- 수록기간: 2013년 ~ 2026년\n- 표 ID: INH_1ES3A03_A01S\n- 원문 링크: http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1ES3A03_A01S\n- 메타 특성 및 주의사항: 통계표 검색 정보이며 실제 수치는 조회하지 않았습니다. 자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다.\n- 비고: 시/군/구 단위의 연령별 고용률 데이터를 다루는 표로 보입니다.\n\n2) 청년고용률(시도)\n- 출처/기관: KOSIS (국가데이터처)\n- 수록기간: 1999년 ~ 2026년\n- 표 ID: INH_1DA7015S\n- 원문 링크: http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1DA7015S\n- 메타 특성 및 주의사항: 통계표 검색 정보이며 실제 수치는 조회하지 않았습니다. 자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다.\n- 비고: 시도 단위의 연령대별 고용률 데이터를 다루는 표로 보입니다.\n\n참고\n- 두 표 모두 실수치나 변화 추이를 제공하지 않으며, 후보 목록으로 제시됩니다.\n- 필요 시 각 표의 상세 메타데이터를 KOSIS에서 직접 확인해 보시고, 초록/요약 여부나 상세 정의(연령대 범위, 고용 정의 등)도 확인하실 수 있습니다.\n- 원문 URL을 통해 상세 페이지로 접근 가능합니다.",
+    "sources": [
+      {
+        "org_id": "101",
+        "table_id": "INH_1ES3A03_A01S",
+        "title": "청년고용률(시/군/구)",
+        "agency": "국가데이터처",
+        "period_start": "2013",
+        "period_end": "2026",
+        "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1ES3A03_A01S",
+        "contents": "행정구역별 연령별 고용률 (%) 인천 미추홀구 대전 중구 대전 유성구 울산 동구 평택시 오산시 화성시 연천군 삼척시 철원군 인제군 옥천군 음성군 서천군 익산시 남원시 진안군 여수시 구미시 영주시 상주시 경산시 칠곡군 통영시 남해군 거창군 제주시 서울 종로구 서울 강동구 부산 영도구 부산 부산진구 부산 강서구 인천 중구 광주 동구 광주 남구 대전 대덕구 울산 북구 의정부시 이천시 양평군 강릉시 진천군 괴산군 아산시 서산시 임실군 부안군 광양시 장흥군 포항시 문경시 고령군 밀양시 ...",
+        "limitations": [
+          "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+          "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+        ],
+        "source_id": "statistics:101:INH_1ES3A03_A01S",
+        "kind": "statistics"
+      },
+      {
+        "org_id": "101",
+        "table_id": "INH_1DA7015S",
+        "title": "청년고용률(시도)",
+        "agency": "국가데이터처",
+        "period_start": "1999",
+        "period_end": "2026",
+        "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1DA7015S",
+        "contents": "시도별 연령계층별 고용률 전라남도 강원특별자치도 제주특별자치도 서울특별시 대구광역시 부산광역시 경기도 충청북도 전북특별자치도 세종특별자치시 계 전남광주통합특별시 인천광역시 울산광역시 대전광역시 충청남도 경상북도 경상남도 광주광역시 15 - 29세",
+        "limitations": [
+          "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+          "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+        ],
+        "source_id": "statistics:101:INH_1DA7015S",
+        "kind": "statistics"
+      }
+    ],
+    "tool_results": [
+      {
+        "tool_name": "search_statistics",
+        "result": {
+          "ok": true,
+          "data": [
+            {
+              "org_id": "101",
+              "table_id": "INH_1ES3A03_A01S",
+              "title": "청년고용률(시/군/구)",
+              "agency": "국가데이터처",
+              "period_start": "2013",
+              "period_end": "2026",
+              "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1ES3A03_A01S",
+              "contents": "행정구역별 연령별 고용률 (%) 인천 미추홀구 대전 중구 대전 유성구 울산 동구 평택시 오산시 화성시 연천군 삼척시 철원군 인제군 옥천군 음성군 서천군 익산시 남원시 진안군 여수시 구미시 영주시 상주시 경산시 칠곡군 통영시 남해군 거창군 제주시 서울 종로구 서울 강동구 부산 영도구 부산 부산진구 부산 강서구 인천 중구 광주 동구 광주 남구 대전 대덕구 울산 북구 의정부시 이천시 양평군 강릉시 진천군 괴산군 아산시 서산시 임실군 부안군 광양시 장흥군 포항시 문경시 고령군 밀양시 ...",
+              "limitations": [
+                "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+                "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+              ]
+            },
+            {
+              "org_id": "101",
+              "table_id": "INH_1DA7015S",
+              "title": "청년고용률(시도)",
+              "agency": "국가데이터처",
+              "period_start": "1999",
+              "period_end": "2026",
+              "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1DA7015S",
+              "contents": "시도별 연령계층별 고용률 전라남도 강원특별자치도 제주특별자치도 서울특별시 대구광역시 부산광역시 경기도 충청북도 전북특별자치도 세종특별자치시 계 전남광주통합특별시 인천광역시 울산광역시 대전광역시 충청남도 경상북도 경상남도 광주광역시 15 - 29세",
+              "limitations": [
+                "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+                "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+              ]
+            }
+          ],
+          "error": null,
+          "meta": {
+            "provider": "KOSIS",
+            "query_id": "92827df589c14298a82c5b35c73da284",
+            "elapsed_ms": 375,
+            "retrieved_at": "2026-11-19T13:14:13.109456+09:00",
+            "count": 2,
+            "page": 1,
+            "requested_limit": 2,
+            "http_status": 200,
+            "received_count": 2,
+            "excluded_missing_fields": 0
+          }
+        }
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "analysis",
+        "replan_index": 0,
+        "constraints": {
+          "minimum_counts": {
+            "statistics": 2,
+            "public_services": 0,
+            "research": 0
+          },
+          "date_from": null,
+          "date_to": null,
+          "required_terms": [
+            "청년",
+            "고용"
+          ],
+          "fixed_queries": {
+            "statistics": "청년 고용"
+          },
+          "require_research_detail": false
+        },
+        "unverified_conditions": [],
+        "scope": "명시적 폼 조건 검증; 자연어 전체 조건 추출 미구현"
+      },
+      {
+        "step": 2,
+        "stage": "plan",
+        "replan_index": 0,
+        "round": 1
+      },
+      {
+        "step": 3,
+        "stage": "model",
+        "replan_index": 0,
+        "tool_names": [
+          "search_statistics"
+        ]
+      },
+      {
+        "step": 4,
+        "stage": "execute",
+        "replan_index": 0
+      },
+      {
+        "step": 5,
+        "stage": "tool",
+        "replan_index": 0,
+        "tool_name": "search_statistics",
+        "arguments": {
+          "query": "청년 고용",
+          "limit": 2
+        },
+        "ok": true,
+        "cache_hit": false,
+        "error_code": null
+      },
+      {
+        "step": 6,
+        "stage": "judge",
+        "replan_index": 0,
+        "passed": true,
+        "valid_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "missing_counts": {
+          "statistics": 0,
+          "public_services": 0,
+          "research": 0
+        },
+        "evaluations": [
+          {
+            "source_id": "statistics:101:INH_1ES3A03_A01S",
+            "kind": "statistics",
+            "valid": true,
+            "date_status": "not_requested",
+            "reasons": []
+          },
+          {
+            "source_id": "statistics:101:INH_1DA7015S",
+            "kind": "statistics",
+            "valid": true,
+            "date_status": "not_requested",
+            "reasons": []
+          }
+        ]
+      },
+      {
+        "step": 7,
+        "stage": "plan",
+        "replan_index": 0,
+        "round": 2
+      },
+      {
+        "step": 8,
+        "stage": "model",
+        "replan_index": 0,
+        "tool_names": []
+      },
+      {
+        "step": 9,
+        "stage": "judge",
+        "replan_index": 0,
+        "passed": true,
+        "valid_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "missing_counts": {
+          "statistics": 0,
+          "public_services": 0,
+          "research": 0
+        },
+        "evaluations": [
+          {
+            "source_id": "statistics:101:INH_1ES3A03_A01S",
+            "kind": "statistics",
+            "valid": true,
+            "date_status": "not_requested",
+            "reasons": []
+          },
+          {
+            "source_id": "statistics:101:INH_1DA7015S",
+            "kind": "statistics",
+            "valid": true,
+            "date_status": "not_requested",
+            "reasons": []
+          }
+        ]
+      },
+      {
+        "step": 10,
+        "stage": "response",
+        "replan_index": 0
+      }
+    ],
+    "errors": [],
+    "constraints": {
+      "minimum_counts": {
+        "statistics": 2,
+        "public_services": 0,
+        "research": 0
+      },
+      "date_from": null,
+      "date_to": null,
+      "required_terms": [
+        "청년",
+        "고용"
+      ],
+      "fixed_queries": {
+        "statistics": "청년 고용"
+      },
+      "require_research_detail": false
+    },
+    "checks": {
+      "passed": true,
+      "requested_counts": {
+        "statistics": 2,
+        "public_services": 0,
+        "research": 0
+      },
+      "valid_counts": {
+        "statistics": 2,
+        "public_services": 0,
+        "research": 0
+      },
+      "missing_counts": {
+        "statistics": 0,
+        "public_services": 0,
+        "research": 0
+      },
+      "evaluations": [
+        {
+          "source_id": "statistics:101:INH_1ES3A03_A01S",
+          "kind": "statistics",
+          "valid": true,
+          "date_status": "not_requested",
+          "reasons": []
+        },
+        {
+          "source_id": "statistics:101:INH_1DA7015S",
+          "kind": "statistics",
+          "valid": true,
+          "date_status": "not_requested",
+          "reasons": []
+        }
+      ],
+      "scope": "ID/출처/문자열 필수 단어/기간/고유 건수",
+      "semantic_review_required": true,
+      "unverified_project_conditions": []
+    },
+    "replan_count": 0,
+    "execution_budget": {
+      "model_calls": 2,
+      "logical_tool_calls": 1,
+      "tool_executions": 1,
+      "retry_count": 0,
+      "stop_reason": null
+    }
+  }
+}

@@ -1,0 +1,5091 @@
+[
+  {
+    "recorded_at": "2026-11-19T14:25:56.264162+09:00",
+    "scope": "live GMS task estimates; previously verified draft/evidence replayed into temporary SQLite; no new domain API call",
+    "result": {
+      "run_id": "83c5ab87b518431a999208bf211c0f3b",
+      "project_id": "b5f2be0f88c646e8ac5790d5f7472cc8",
+      "session_id": "ee8da5f4442b4e3ca4a469d89a48e4fd",
+      "status": "partial",
+      "response": "작업 예상시간 제안을 받지 못했습니다. 기존 초안은 유지됩니다.",
+      "sources": [
+        {
+          "org_id": "101",
+          "table_id": "INH_1ES3A03_A01S",
+          "title": "청년고용률(시/군/구)",
+          "agency": "국가데이터처",
+          "period_start": "2013",
+          "period_end": "2026",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1ES3A03_A01S",
+          "contents": "행정구역별 연령별 고용률 (%) 인천 미추홀구 대전 중구 대전 유성구 울산 동구 평택시 오산시 화성시 연천군 삼척시 철원군 인제군 옥천군 음성군 서천군 익산시 남원시 진안군 여수시 구미시 영주시 상주시 경산시 칠곡군 통영시 남해군 거창군 제주시 서울 종로구 서울 강동구 부산 영도구 부산 부산진구 부산 강서구 인천 중구 광주 동구 광주 남구 대전 대덕구 울산 북구 의정부시 이천시 양평군 강릉시 진천군 괴산군 아산시 서산시 임실군 부안군 광양시 장흥군 포항시 문경시 고령군 밀양시 ...",
+          "limitations": [
+            "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+            "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+          ],
+          "source_id": "statistics:101:INH_1ES3A03_A01S",
+          "kind": "statistics",
+          "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+        },
+        {
+          "org_id": "101",
+          "table_id": "INH_1DA7015S",
+          "title": "청년고용률(시도)",
+          "agency": "국가데이터처",
+          "period_start": "1999",
+          "period_end": "2026",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1DA7015S",
+          "contents": "시도별 연령계층별 고용률 전라남도 강원특별자치도 제주특별자치도 서울특별시 대구광역시 부산광역시 경기도 충청북도 전북특별자치도 세종특별자치시 계 전남광주통합특별시 인천광역시 울산광역시 대전광역시 충청남도 경상북도 경상남도 광주광역시 15 - 29세",
+          "limitations": [
+            "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+            "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+          ],
+          "source_id": "statistics:101:INH_1DA7015S",
+          "kind": "statistics",
+          "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+        }
+      ],
+      "tool_results": [],
+      "trace": [
+        {
+          "step": 1,
+          "stage": "analysis",
+          "replan_index": 0,
+          "constraints": {
+            "minimum_counts": {
+              "statistics": 2,
+              "public_services": 0,
+              "research": 0
+            },
+            "date_from": null,
+            "date_to": null,
+            "required_terms": [
+              "청년",
+              "고용"
+            ],
+            "fixed_queries": {
+              "statistics": "청년 고용"
+            },
+            "require_research_detail": false
+          },
+          "intent": "schedule",
+          "memory_turns": 1,
+          "memory_sources": 2,
+          "unverified_conditions": [],
+          "scope": "명시적 폼 조건 검증; 자연어 전체 조건 추출 미구현"
+        },
+        {
+          "step": 2,
+          "stage": "judge",
+          "replan_index": 0,
+          "passed": true,
+          "valid_counts": {
+            "statistics": 2,
+            "public_services": 0,
+            "research": 0
+          },
+          "missing_counts": {
+            "statistics": 0,
+            "public_services": 0,
+            "research": 0
+          },
+          "evaluations": [
+            {
+              "source_id": "statistics:101:INH_1ES3A03_A01S",
+              "kind": "statistics",
+              "valid": true,
+              "date_status": "not_requested",
+              "reasons": []
+            },
+            {
+              "source_id": "statistics:101:INH_1DA7015S",
+              "kind": "statistics",
+              "valid": true,
+              "date_status": "not_requested",
+              "reasons": []
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "stage": "response",
+          "replan_index": 0
+        }
+      ],
+      "errors": [
+        {
+          "code": "GMS_CONNECTION_ERROR",
+          "safe_message": "모델에 연결하지 못했습니다."
+        },
+        {
+          "code": "WBS_MODEL_ERROR",
+          "safe_message": "작업 예상시간 제안을 받지 못했습니다. 기존 초안은 유지됩니다."
+        }
+      ],
+      "checks": {
+        "passed": true,
+        "requested_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "valid_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "missing_counts": {
+          "statistics": 0,
+          "public_services": 0,
+          "research": 0
+        },
+        "evaluations": [
+          {
+            "source_id": "statistics:101:INH_1ES3A03_A01S",
+            "kind": "statistics",
+            "valid": true,
+            "date_status": "not_requested",
+            "reasons": []
+          },
+          {
+            "source_id": "statistics:101:INH_1DA7015S",
+            "kind": "statistics",
+            "valid": true,
+            "date_status": "not_requested",
+            "reasons": []
+          }
+        ],
+        "scope": "ID/출처/문자열 필수 단어/기간/고유 건수",
+        "semantic_review_required": true,
+        "unverified_project_conditions": []
+      },
+      "constraints": {
+        "minimum_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "date_from": null,
+        "date_to": null,
+        "required_terms": [
+          "청년",
+          "고용"
+        ],
+        "fixed_queries": {
+          "statistics": "청년 고용"
+        },
+        "require_research_detail": false
+      },
+      "replan_count": 0,
+      "execution_budget": {
+        "model_calls": 1,
+        "logical_tool_calls": 0,
+        "tool_executions": 0,
+        "retry_count": 0,
+        "stop_reason": "model_error"
+      },
+      "memory": {
+        "loaded_turns": 1,
+        "loaded_sources": 2,
+        "saved": false
+      },
+      "logging": {
+        "status": "saved",
+        "published_events": 14,
+        "saved_events": 14,
+        "subscriber_failures": 0,
+        "error_code": null
+      },
+      "draft": null,
+      "schedule": null
+    },
+    "log": {
+      "run_id": "83c5ab87b518431a999208bf211c0f3b",
+      "project_id": "b5f2be0f88c646e8ac5790d5f7472cc8",
+      "session_id": "ee8da5f4442b4e3ca4a469d89a48e4fd",
+      "status": "partial",
+      "created_at": "2026-11-19T14:25:56.158538+09:00",
+      "finished_at": "2026-11-19T14:25:56.251882+09:00",
+      "elapsed_ms": 94,
+      "event_count": 14,
+      "events": [
+        {
+          "event_id": "d4ccd62999454b3f89c913c8a4a415c0",
+          "project_id": "b5f2be0f88c646e8ac5790d5f7472cc8",
+          "session_id": "ee8da5f4442b4e3ca4a469d89a48e4fd",
+          "run_id": "83c5ab87b518431a999208bf211c0f3b",
+          "seq": 1,
+          "event_type": "REQUEST_RECEIVED",
+          "stage": "request",
+          "timestamp": "2026-11-19T14:25:56.158538+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": {
+            "message_length": 44,
+            "intent": "schedule"
+          },
+          "output_summary": null,
+          "decision_reason": "요청 원문 대신 길이만 기록",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "event_id": "a7cb8ba96a974e20abbd90a82e0352f1",
+          "project_id": "b5f2be0f88c646e8ac5790d5f7472cc8",
+          "session_id": "ee8da5f4442b4e3ca4a469d89a48e4fd",
+          "run_id": "83c5ab87b518431a999208bf211c0f3b",
+          "seq": 2,
+          "event_type": "STAGE_ENTER",
+          "stage": "analysis",
+          "timestamp": "2026-11-19T14:25:56.172416+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 15
+        },
+        {
+          "event_id": "8d52b47572204a9ea7ace148cfd05f2c",
+          "project_id": "b5f2be0f88c646e8ac5790d5f7472cc8",
+          "session_id": "ee8da5f4442b4e3ca4a469d89a48e4fd",
+          "run_id": "83c5ab87b518431a999208bf211c0f3b",
+          "seq": 3,
+          "event_type": "INTENT_ANALYZED",
+          "stage": "analysis",
+          "timestamp": "2026-11-19T14:25:56.176927+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "constraints": {
+              "minimum_counts": {
+                "statistics": 2,
+                "public_services": 0,
+                "research": 0
+              },
+              "date_from": null,
+              "date_to": null,
+              "required_terms": [
+                "청년",
+                "고용"
+              ],
+              "fixed_queries": {
+                "statistics": "청년 고용"
+              },
+              "require_research_detail": false
+            },
+            "intent": "schedule",
+            "memory_turns": 1,
+            "memory_sources": 2,
+            "unverified_conditions": [],
+            "scope": "명시적 폼 조건 검증; 자연어 전체 조건 추출 미구현"
+          },
+          "decision_reason": "명시적 조건과 Memory 수를 확인함. 자연어 전체 조건 추출은 미구현",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 15
+        },
+        {
+          "event_id": "ea837245ce9249668a78ed7b158d5162",
+          "project_id": "b5f2be0f88c646e8ac5790d5f7472cc8",
+          "session_id": "ee8da5f4442b4e3ca4a469d89a48e4fd",
+          "run_id": "83c5ab87b518431a999208bf211c0f3b",
+          "seq": 4,
+          "event_type": "STAGE_EXIT",
+          "stage": "analysis",
+          "timestamp": "2026-11-19T14:25:56.176927+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "event_id": "3aaec1ac6bba44c78c57500712f3141c",
+          "project_id": "b5f2be0f88c646e8ac5790d5f7472cc8",
+          "session_id": "ee8da5f4442b4e3ca4a469d89a48e4fd",
+          "run_id": "83c5ab87b518431a999208bf211c0f3b",
+          "seq": 5,
+          "event_type": "STAGE_ENTER",
+          "stage": "judge",
+          "timestamp": "2026-11-19T14:25:56.187636+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 31
+        },
+        {
+          "event_id": "97c05567f69b415dbf6147d2ec2095a3",
+          "project_id": "b5f2be0f88c646e8ac5790d5f7472cc8",
+          "session_id": "ee8da5f4442b4e3ca4a469d89a48e4fd",
+          "run_id": "83c5ab87b518431a999208bf211c0f3b",
+          "seq": 6,
+          "event_type": "CONSTRAINT_CHECKED",
+          "stage": "judge",
+          "timestamp": "2026-11-19T14:25:56.187636+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "passed": true,
+            "valid_counts": {
+              "statistics": 2,
+              "public_services": 0,
+              "research": 0
+            },
+            "missing_counts": {
+              "statistics": 0,
+              "public_services": 0,
+              "research": 0
+            },
+            "evaluations": [
+              {
+                "source_id": "statistics:101:INH_1ES3A03_A01S",
+                "kind": "statistics",
+                "valid": true,
+                "date_status": "not_requested",
+                "reasons": []
+              },
+              {
+                "source_id": "statistics:101:INH_1DA7015S",
+                "kind": "statistics",
+                "valid": true,
+                "date_status": "not_requested",
+                "reasons": []
+              }
+            ]
+          },
+          "decision_reason": "출처·고유 개수·문자열·기간 규칙 검사. 의미적 관련성은 별도 검토",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 31
+        },
+        {
+          "event_id": "6725499f8a3d40f58437c798ef339984",
+          "project_id": "b5f2be0f88c646e8ac5790d5f7472cc8",
+          "session_id": "ee8da5f4442b4e3ca4a469d89a48e4fd",
+          "run_id": "83c5ab87b518431a999208bf211c0f3b",
+          "seq": 7,
+          "event_type": "STAGE_EXIT",
+          "stage": "judge",
+          "timestamp": "2026-11-19T14:25:56.201311+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 16
+        },
+        {
+          "event_id": "08e71ae6f0654e8287d3ad644cd0b3b4",
+          "project_id": "b5f2be0f88c646e8ac5790d5f7472cc8",
+          "session_id": "ee8da5f4442b4e3ca4a469d89a48e4fd",
+          "run_id": "83c5ab87b518431a999208bf211c0f3b",
+          "seq": 8,
+          "event_type": "STAGE_ENTER",
+          "stage": "respond",
+          "timestamp": "2026-11-19T14:25:56.207058+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 47
+        },
+        {
+          "event_id": "8e64ead3c85f4fde92034ce3d4d16b94",
+          "project_id": "b5f2be0f88c646e8ac5790d5f7472cc8",
+          "session_id": "ee8da5f4442b4e3ca4a469d89a48e4fd",
+          "run_id": "83c5ab87b518431a999208bf211c0f3b",
+          "seq": 9,
+          "event_type": "SCHEDULE_STARTED",
+          "stage": "schedule",
+          "timestamp": "2026-11-19T14:25:56.212709+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": {
+            "available_slots": [
+              {
+                "start_at": "2026-11-20T11:00:00+09:00",
+                "end_at": "2026-11-20T12:20:00+09:00"
+              },
+              {
+                "start_at": "2026-11-20T13:30:00+09:00",
+                "end_at": "2026-11-20T14:40:00+09:00"
+              },
+              {
+                "start_at": "2026-11-21T11:00:00+09:00",
+                "end_at": "2026-11-21T12:20:00+09:00"
+              },
+              {
+                "start_at": "2026-11-21T13:30:00+09:00",
+                "end_at": "2026-11-21T14:40:00+09:00"
+              },
+              {
+                "start_at": "2026-11-22T11:00:00+09:00",
+                "end_at": "2026-11-22T12:20:00+09:00"
+              },
+              {
+                "start_at": "2026-11-22T13:30:00+09:00",
+                "end_at": "2026-11-22T14:40:00+09:00"
+              }
+            ],
+            "daily_limit_minutes": 150,
+            "tasks_provided": false
+          },
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 47
+        },
+        {
+          "event_id": "19d87b721d0249c0b426f8626dd5076f",
+          "project_id": "b5f2be0f88c646e8ac5790d5f7472cc8",
+          "session_id": "ee8da5f4442b4e3ca4a469d89a48e4fd",
+          "run_id": "83c5ab87b518431a999208bf211c0f3b",
+          "seq": 10,
+          "event_type": "MODEL_FAILED",
+          "stage": "model",
+          "timestamp": "2026-11-19T14:25:56.233793+09:00",
+          "status": "failed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": "모델에 연결하지 못했습니다.",
+          "error_code": "GMS_CONNECTION_ERROR",
+          "replan_index": 0,
+          "elapsed_ms": 78
+        },
+        {
+          "event_id": "1ecb131dec7a4c03aaca50bb3fc2f5aa",
+          "project_id": "b5f2be0f88c646e8ac5790d5f7472cc8",
+          "session_id": "ee8da5f4442b4e3ca4a469d89a48e4fd",
+          "run_id": "83c5ab87b518431a999208bf211c0f3b",
+          "seq": 11,
+          "event_type": "SCHEDULE_FAILED",
+          "stage": "schedule",
+          "timestamp": "2026-11-19T14:25:56.239301+09:00",
+          "status": "failed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": "작업 예상시간 제안을 받지 못했습니다. 기존 초안은 유지됩니다.",
+          "error_code": "WBS_MODEL_ERROR",
+          "replan_index": 0,
+          "elapsed_ms": 78
+        },
+        {
+          "event_id": "5427da99863747c08e0337b960b46d9a",
+          "project_id": "b5f2be0f88c646e8ac5790d5f7472cc8",
+          "session_id": "ee8da5f4442b4e3ca4a469d89a48e4fd",
+          "run_id": "83c5ab87b518431a999208bf211c0f3b",
+          "seq": 12,
+          "event_type": "RESPONSE_GENERATED",
+          "stage": "response",
+          "timestamp": "2026-11-19T14:25:56.244308+09:00",
+          "status": "partial",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "source_ids": [
+              "statistics:101:INH_1ES3A03_A01S",
+              "statistics:101:INH_1DA7015S"
+            ],
+            "execution_budget": {
+              "model_calls": 1,
+              "logical_tool_calls": 0,
+              "tool_executions": 0,
+              "retry_count": 0,
+              "stop_reason": "model_error"
+            },
+            "error_codes": [
+              "GMS_CONNECTION_ERROR",
+              "WBS_MODEL_ERROR"
+            ]
+          },
+          "decision_reason": "조회 근거와 규칙 검사 결과를 바탕으로 최종 상태를 반환",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 78
+        },
+        {
+          "event_id": "34ddff40b3304564ab3ec52b22487525",
+          "project_id": "b5f2be0f88c646e8ac5790d5f7472cc8",
+          "session_id": "ee8da5f4442b4e3ca4a469d89a48e4fd",
+          "run_id": "83c5ab87b518431a999208bf211c0f3b",
+          "seq": 13,
+          "event_type": "STAGE_EXIT",
+          "stage": "respond",
+          "timestamp": "2026-11-19T14:25:56.249070+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 47
+        },
+        {
+          "event_id": "e5b4bf112d6e42bb84a2caff5a016fe9",
+          "project_id": "b5f2be0f88c646e8ac5790d5f7472cc8",
+          "session_id": "ee8da5f4442b4e3ca4a469d89a48e4fd",
+          "run_id": "83c5ab87b518431a999208bf211c0f3b",
+          "seq": 14,
+          "event_type": "RUN_FINISHED",
+          "stage": "run",
+          "timestamp": "2026-11-19T14:25:56.251882+09:00",
+          "status": "partial",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "model_calls": 1,
+            "logical_tool_calls": 0,
+            "tool_executions": 0,
+            "retry_count": 0,
+            "stop_reason": "model_error"
+          },
+          "decision_reason": "Main Agent 실행 종료. Memory 저장은 API에서 이어서 처리",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 94
+        }
+      ],
+      "problems": [
+        {
+          "seq": 10,
+          "stage": "model",
+          "event_type": "MODEL_FAILED",
+          "error_code": "GMS_CONNECTION_ERROR",
+          "decision_reason": "모델에 연결하지 못했습니다."
+        },
+        {
+          "seq": 11,
+          "stage": "schedule",
+          "event_type": "SCHEDULE_FAILED",
+          "error_code": "WBS_MODEL_ERROR",
+          "decision_reason": "작업 예상시간 제안을 받지 못했습니다. 기존 초안은 유지됩니다."
+        }
+      ],
+      "complete": true
+    }
+  },
+  {
+    "recorded_at": "2026-11-19T14:26:17.578405+09:00",
+    "scope": "live GMS task estimates; previously verified draft/evidence replayed into temporary SQLite; no new domain API call",
+    "result": {
+      "run_id": "7d8279e565b34bce831e5ac75caebce2",
+      "project_id": "d515c66655c548d6ba4b80322f622bb7",
+      "session_id": "2c01d8bfeaa24bba9e47c47ef4c0cbcb",
+      "status": "partial",
+      "response": "사전기획 예상 900분, 가용 450분으로 450분이 부족합니다. 가용 시간이나 작업 범위를 검토해 주세요.",
+      "sources": [
+        {
+          "org_id": "101",
+          "table_id": "INH_1ES3A03_A01S",
+          "title": "청년고용률(시/군/구)",
+          "agency": "국가데이터처",
+          "period_start": "2013",
+          "period_end": "2026",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1ES3A03_A01S",
+          "contents": "행정구역별 연령별 고용률 (%) 인천 미추홀구 대전 중구 대전 유성구 울산 동구 평택시 오산시 화성시 연천군 삼척시 철원군 인제군 옥천군 음성군 서천군 익산시 남원시 진안군 여수시 구미시 영주시 상주시 경산시 칠곡군 통영시 남해군 거창군 제주시 서울 종로구 서울 강동구 부산 영도구 부산 부산진구 부산 강서구 인천 중구 광주 동구 광주 남구 대전 대덕구 울산 북구 의정부시 이천시 양평군 강릉시 진천군 괴산군 아산시 서산시 임실군 부안군 광양시 장흥군 포항시 문경시 고령군 밀양시 ...",
+          "limitations": [
+            "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+            "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+          ],
+          "source_id": "statistics:101:INH_1ES3A03_A01S",
+          "kind": "statistics",
+          "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+        },
+        {
+          "org_id": "101",
+          "table_id": "INH_1DA7015S",
+          "title": "청년고용률(시도)",
+          "agency": "국가데이터처",
+          "period_start": "1999",
+          "period_end": "2026",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1DA7015S",
+          "contents": "시도별 연령계층별 고용률 전라남도 강원특별자치도 제주특별자치도 서울특별시 대구광역시 부산광역시 경기도 충청북도 전북특별자치도 세종특별자치시 계 전남광주통합특별시 인천광역시 울산광역시 대전광역시 충청남도 경상북도 경상남도 광주광역시 15 - 29세",
+          "limitations": [
+            "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+            "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+          ],
+          "source_id": "statistics:101:INH_1DA7015S",
+          "kind": "statistics",
+          "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+        }
+      ],
+      "tool_results": [],
+      "trace": [
+        {
+          "step": 1,
+          "stage": "analysis",
+          "replan_index": 0,
+          "constraints": {
+            "minimum_counts": {
+              "statistics": 2,
+              "public_services": 0,
+              "research": 0
+            },
+            "date_from": null,
+            "date_to": null,
+            "required_terms": [
+              "청년",
+              "고용"
+            ],
+            "fixed_queries": {
+              "statistics": "청년 고용"
+            },
+            "require_research_detail": false
+          },
+          "intent": "schedule",
+          "memory_turns": 1,
+          "memory_sources": 2,
+          "unverified_conditions": [],
+          "scope": "명시적 폼 조건 검증; 자연어 전체 조건 추출 미구현"
+        },
+        {
+          "step": 2,
+          "stage": "judge",
+          "replan_index": 0,
+          "passed": true,
+          "valid_counts": {
+            "statistics": 2,
+            "public_services": 0,
+            "research": 0
+          },
+          "missing_counts": {
+            "statistics": 0,
+            "public_services": 0,
+            "research": 0
+          },
+          "evaluations": [
+            {
+              "source_id": "statistics:101:INH_1ES3A03_A01S",
+              "kind": "statistics",
+              "valid": true,
+              "date_status": "not_requested",
+              "reasons": []
+            },
+            {
+              "source_id": "statistics:101:INH_1DA7015S",
+              "kind": "statistics",
+              "valid": true,
+              "date_status": "not_requested",
+              "reasons": []
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "stage": "response",
+          "replan_index": 0
+        }
+      ],
+      "errors": [
+        {
+          "code": "WBS_TIME_SHORTAGE",
+          "safe_message": "사전기획 예상 900분, 가용 450분으로 450분이 부족합니다. 가용 시간이나 작업 범위를 검토해 주세요."
+        }
+      ],
+      "checks": {
+        "passed": true,
+        "requested_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "valid_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "missing_counts": {
+          "statistics": 0,
+          "public_services": 0,
+          "research": 0
+        },
+        "evaluations": [
+          {
+            "source_id": "statistics:101:INH_1ES3A03_A01S",
+            "kind": "statistics",
+            "valid": true,
+            "date_status": "not_requested",
+            "reasons": []
+          },
+          {
+            "source_id": "statistics:101:INH_1DA7015S",
+            "kind": "statistics",
+            "valid": true,
+            "date_status": "not_requested",
+            "reasons": []
+          }
+        ],
+        "scope": "ID/출처/문자열 필수 단어/기간/고유 건수",
+        "semantic_review_required": true,
+        "unverified_project_conditions": []
+      },
+      "constraints": {
+        "minimum_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "date_from": null,
+        "date_to": null,
+        "required_terms": [
+          "청년",
+          "고용"
+        ],
+        "fixed_queries": {
+          "statistics": "청년 고용"
+        },
+        "require_research_detail": false
+      },
+      "replan_count": 0,
+      "execution_budget": {
+        "model_calls": 1,
+        "logical_tool_calls": 0,
+        "tool_executions": 0,
+        "retry_count": 0,
+        "stop_reason": null
+      },
+      "memory": {
+        "loaded_turns": 1,
+        "loaded_sources": 2,
+        "saved": true
+      },
+      "logging": {
+        "status": "saved",
+        "published_events": 13,
+        "saved_events": 13,
+        "subscriber_failures": 0,
+        "error_code": null
+      },
+      "draft": null,
+      "schedule": {
+        "status": "insufficient_time",
+        "required_minutes": 900,
+        "available_minutes": 450,
+        "shortage_minutes": 450,
+        "unused_minutes": 0,
+        "estimate_origin": "model",
+        "estimates_are_provisional": true,
+        "scope": "1인 순차 사전기획 예상 일정; 개발 견적이 아님",
+        "task_estimates": [
+          {
+            "task_id": "TD01",
+            "phase": "문제 정의",
+            "task_name": "문제 정의 및 성공 기준 수립",
+            "estimated_minutes": 180,
+            "dependency": [],
+            "deliverable": "문제 정의서 초안 및 성공 기준 목록"
+          },
+          {
+            "task_id": "TD02",
+            "phase": "자료 조사",
+            "task_name": "관련 데이터 소스 및 현행 초안 분석",
+            "estimated_minutes": 180,
+            "dependency": [
+              "TD01"
+            ],
+            "deliverable": "참고 데이터 목록과 메타데이터 요약"
+          },
+          {
+            "task_id": "TD03",
+            "phase": "아이디어 비교·선정",
+            "task_name": "아이디어 후보 비교 및 선정",
+            "estimated_minutes": 120,
+            "dependency": [
+              "TD02"
+            ],
+            "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거"
+          },
+          {
+            "task_id": "TD04",
+            "phase": "요구사항 작성",
+            "task_name": "교육용 기획 요소 상세 요구사항 작성",
+            "estimated_minutes": 240,
+            "dependency": [
+              "TD03"
+            ],
+            "deliverable": "FR/NFR 목록 및 검증 기준 정리"
+          },
+          {
+            "task_id": "TD05",
+            "phase": "기획 검증",
+            "task_name": "사전 기획 검증 및 피드백 반영",
+            "estimated_minutes": 180,
+            "dependency": [
+              "TD04"
+            ],
+            "deliverable": "기획 검증 결과 보고서 및 개선 사항"
+          }
+        ],
+        "daily_limit_minutes": 150,
+        "available_slots": [
+          {
+            "start_at": "2026-11-20T11:00:00+09:00",
+            "end_at": "2026-11-20T12:20:00+09:00"
+          },
+          {
+            "start_at": "2026-11-20T13:30:00+09:00",
+            "end_at": "2026-11-20T14:40:00+09:00"
+          },
+          {
+            "start_at": "2026-11-21T11:00:00+09:00",
+            "end_at": "2026-11-21T12:20:00+09:00"
+          },
+          {
+            "start_at": "2026-11-21T13:30:00+09:00",
+            "end_at": "2026-11-21T14:40:00+09:00"
+          },
+          {
+            "start_at": "2026-11-22T11:00:00+09:00",
+            "end_at": "2026-11-22T12:20:00+09:00"
+          },
+          {
+            "start_at": "2026-11-22T13:30:00+09:00",
+            "end_at": "2026-11-22T14:40:00+09:00"
+          }
+        ],
+        "wbs": [],
+        "plan_payload": null,
+        "next_action": "부족한 분만큼 가용 시간을 추가하거나, 작업 범위와 예상 소요시간을 검토해 다시 요청하세요."
+      }
+    },
+    "log": {
+      "run_id": "7d8279e565b34bce831e5ac75caebce2",
+      "project_id": "d515c66655c548d6ba4b80322f622bb7",
+      "session_id": "2c01d8bfeaa24bba9e47c47ef4c0cbcb",
+      "status": "partial",
+      "created_at": "2026-11-19T14:26:13.276774+09:00",
+      "finished_at": "2026-11-19T14:26:17.568308+09:00",
+      "elapsed_ms": 4297,
+      "event_count": 13,
+      "events": [
+        {
+          "event_id": "c35ce1bf4f494204bfb2ffcfe1b48317",
+          "project_id": "d515c66655c548d6ba4b80322f622bb7",
+          "session_id": "2c01d8bfeaa24bba9e47c47ef4c0cbcb",
+          "run_id": "7d8279e565b34bce831e5ac75caebce2",
+          "seq": 1,
+          "event_type": "REQUEST_RECEIVED",
+          "stage": "request",
+          "timestamp": "2026-11-19T14:26:13.276774+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": {
+            "message_length": 44,
+            "intent": "schedule"
+          },
+          "output_summary": null,
+          "decision_reason": "요청 원문 대신 길이만 기록",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "event_id": "18ddd9ffead244fc8a8af268dd194a79",
+          "project_id": "d515c66655c548d6ba4b80322f622bb7",
+          "session_id": "2c01d8bfeaa24bba9e47c47ef4c0cbcb",
+          "run_id": "7d8279e565b34bce831e5ac75caebce2",
+          "seq": 2,
+          "event_type": "STAGE_ENTER",
+          "stage": "analysis",
+          "timestamp": "2026-11-19T14:26:13.286157+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 16
+        },
+        {
+          "event_id": "6463b4c404344080a735e0dcb2df9cec",
+          "project_id": "d515c66655c548d6ba4b80322f622bb7",
+          "session_id": "2c01d8bfeaa24bba9e47c47ef4c0cbcb",
+          "run_id": "7d8279e565b34bce831e5ac75caebce2",
+          "seq": 3,
+          "event_type": "INTENT_ANALYZED",
+          "stage": "analysis",
+          "timestamp": "2026-11-19T14:26:13.296251+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "constraints": {
+              "minimum_counts": {
+                "statistics": 2,
+                "public_services": 0,
+                "research": 0
+              },
+              "date_from": null,
+              "date_to": null,
+              "required_terms": [
+                "청년",
+                "고용"
+              ],
+              "fixed_queries": {
+                "statistics": "청년 고용"
+              },
+              "require_research_detail": false
+            },
+            "intent": "schedule",
+            "memory_turns": 1,
+            "memory_sources": 2,
+            "unverified_conditions": [],
+            "scope": "명시적 폼 조건 검증; 자연어 전체 조건 추출 미구현"
+          },
+          "decision_reason": "명시적 조건과 Memory 수를 확인함. 자연어 전체 조건 추출은 미구현",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 31
+        },
+        {
+          "event_id": "6e6a222bdb644c089c0d498538d9d3e7",
+          "project_id": "d515c66655c548d6ba4b80322f622bb7",
+          "session_id": "2c01d8bfeaa24bba9e47c47ef4c0cbcb",
+          "run_id": "7d8279e565b34bce831e5ac75caebce2",
+          "seq": 4,
+          "event_type": "STAGE_EXIT",
+          "stage": "analysis",
+          "timestamp": "2026-11-19T14:26:13.301405+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 15
+        },
+        {
+          "event_id": "c66b2ce07fcc46bf83dddb9e63bef112",
+          "project_id": "d515c66655c548d6ba4b80322f622bb7",
+          "session_id": "2c01d8bfeaa24bba9e47c47ef4c0cbcb",
+          "run_id": "7d8279e565b34bce831e5ac75caebce2",
+          "seq": 5,
+          "event_type": "STAGE_ENTER",
+          "stage": "judge",
+          "timestamp": "2026-11-19T14:26:13.306460+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 31
+        },
+        {
+          "event_id": "e018e98b9a8141f7b3204936d90b7dc6",
+          "project_id": "d515c66655c548d6ba4b80322f622bb7",
+          "session_id": "2c01d8bfeaa24bba9e47c47ef4c0cbcb",
+          "run_id": "7d8279e565b34bce831e5ac75caebce2",
+          "seq": 6,
+          "event_type": "CONSTRAINT_CHECKED",
+          "stage": "judge",
+          "timestamp": "2026-11-19T14:26:13.306460+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "passed": true,
+            "valid_counts": {
+              "statistics": 2,
+              "public_services": 0,
+              "research": 0
+            },
+            "missing_counts": {
+              "statistics": 0,
+              "public_services": 0,
+              "research": 0
+            },
+            "evaluations": [
+              {
+                "source_id": "statistics:101:INH_1ES3A03_A01S",
+                "kind": "statistics",
+                "valid": true,
+                "date_status": "not_requested",
+                "reasons": []
+              },
+              {
+                "source_id": "statistics:101:INH_1DA7015S",
+                "kind": "statistics",
+                "valid": true,
+                "date_status": "not_requested",
+                "reasons": []
+              }
+            ]
+          },
+          "decision_reason": "출처·고유 개수·문자열·기간 규칙 검사. 의미적 관련성은 별도 검토",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 31
+        },
+        {
+          "event_id": "510487d52be34b1aaa697290dfc3c3cd",
+          "project_id": "d515c66655c548d6ba4b80322f622bb7",
+          "session_id": "2c01d8bfeaa24bba9e47c47ef4c0cbcb",
+          "run_id": "7d8279e565b34bce831e5ac75caebce2",
+          "seq": 7,
+          "event_type": "STAGE_EXIT",
+          "stage": "judge",
+          "timestamp": "2026-11-19T14:26:13.316092+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 16
+        },
+        {
+          "event_id": "1a351111ca3143fe9dddc021e35fd04a",
+          "project_id": "d515c66655c548d6ba4b80322f622bb7",
+          "session_id": "2c01d8bfeaa24bba9e47c47ef4c0cbcb",
+          "run_id": "7d8279e565b34bce831e5ac75caebce2",
+          "seq": 8,
+          "event_type": "STAGE_ENTER",
+          "stage": "respond",
+          "timestamp": "2026-11-19T14:26:13.316092+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 47
+        },
+        {
+          "event_id": "10fa7eb33651450bb15471a8a5978fab",
+          "project_id": "d515c66655c548d6ba4b80322f622bb7",
+          "session_id": "2c01d8bfeaa24bba9e47c47ef4c0cbcb",
+          "run_id": "7d8279e565b34bce831e5ac75caebce2",
+          "seq": 9,
+          "event_type": "SCHEDULE_STARTED",
+          "stage": "schedule",
+          "timestamp": "2026-11-19T14:26:13.326234+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": {
+            "available_slots": [
+              {
+                "start_at": "2026-11-20T11:00:00+09:00",
+                "end_at": "2026-11-20T12:20:00+09:00"
+              },
+              {
+                "start_at": "2026-11-20T13:30:00+09:00",
+                "end_at": "2026-11-20T14:40:00+09:00"
+              },
+              {
+                "start_at": "2026-11-21T11:00:00+09:00",
+                "end_at": "2026-11-21T12:20:00+09:00"
+              },
+              {
+                "start_at": "2026-11-21T13:30:00+09:00",
+                "end_at": "2026-11-21T14:40:00+09:00"
+              },
+              {
+                "start_at": "2026-11-22T11:00:00+09:00",
+                "end_at": "2026-11-22T12:20:00+09:00"
+              },
+              {
+                "start_at": "2026-11-22T13:30:00+09:00",
+                "end_at": "2026-11-22T14:40:00+09:00"
+              }
+            ],
+            "daily_limit_minutes": 150,
+            "tasks_provided": false
+          },
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 63
+        },
+        {
+          "event_id": "8ccbc6f292ff4d78bebf89ed8e106981",
+          "project_id": "d515c66655c548d6ba4b80322f622bb7",
+          "session_id": "2c01d8bfeaa24bba9e47c47ef4c0cbcb",
+          "run_id": "7d8279e565b34bce831e5ac75caebce2",
+          "seq": 10,
+          "event_type": "SCHEDULE_CHECKED",
+          "stage": "schedule",
+          "timestamp": "2026-11-19T14:26:17.548290+09:00",
+          "status": "unmet",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "required_minutes": 900,
+            "available_minutes": 450,
+            "shortage_minutes": 450,
+            "estimate_origin": "model",
+            "task_estimates": [
+              {
+                "task_id": "TD01",
+                "estimated_minutes": 180,
+                "dependency": []
+              },
+              {
+                "task_id": "TD02",
+                "estimated_minutes": 180,
+                "dependency": [
+                  "TD01"
+                ]
+              },
+              {
+                "task_id": "TD03",
+                "estimated_minutes": 120,
+                "dependency": [
+                  "TD02"
+                ]
+              },
+              {
+                "task_id": "TD04",
+                "estimated_minutes": 240,
+                "dependency": [
+                  "TD03"
+                ]
+              },
+              {
+                "task_id": "TD05",
+                "estimated_minutes": 180,
+                "dependency": [
+                  "TD04"
+                ]
+              }
+            ]
+          },
+          "decision_reason": "예상 소요시간 합계와 가용 슬롯 합계를 분 단위로 비교; 자동 범위 축소 없음",
+          "error_code": "WBS_TIME_SHORTAGE",
+          "replan_index": 0,
+          "elapsed_ms": 4281
+        },
+        {
+          "event_id": "1424480621224d0ea5dc947b39a6fa6c",
+          "project_id": "d515c66655c548d6ba4b80322f622bb7",
+          "session_id": "2c01d8bfeaa24bba9e47c47ef4c0cbcb",
+          "run_id": "7d8279e565b34bce831e5ac75caebce2",
+          "seq": 11,
+          "event_type": "RESPONSE_GENERATED",
+          "stage": "response",
+          "timestamp": "2026-11-19T14:26:17.558674+09:00",
+          "status": "partial",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "source_ids": [
+              "statistics:101:INH_1ES3A03_A01S",
+              "statistics:101:INH_1DA7015S"
+            ],
+            "execution_budget": {
+              "model_calls": 1,
+              "logical_tool_calls": 0,
+              "tool_executions": 0,
+              "retry_count": 0,
+              "stop_reason": null
+            },
+            "error_codes": [
+              "WBS_TIME_SHORTAGE"
+            ]
+          },
+          "decision_reason": "조회 근거와 규칙 검사 결과를 바탕으로 최종 상태를 반환",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 4281
+        },
+        {
+          "event_id": "acac7371e5d4492c8592719fb9932f19",
+          "project_id": "d515c66655c548d6ba4b80322f622bb7",
+          "session_id": "2c01d8bfeaa24bba9e47c47ef4c0cbcb",
+          "run_id": "7d8279e565b34bce831e5ac75caebce2",
+          "seq": 12,
+          "event_type": "STAGE_EXIT",
+          "stage": "respond",
+          "timestamp": "2026-11-19T14:26:17.563685+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 4250
+        },
+        {
+          "event_id": "38d04841a4d04c96b44e9235bddeb587",
+          "project_id": "d515c66655c548d6ba4b80322f622bb7",
+          "session_id": "2c01d8bfeaa24bba9e47c47ef4c0cbcb",
+          "run_id": "7d8279e565b34bce831e5ac75caebce2",
+          "seq": 13,
+          "event_type": "RUN_FINISHED",
+          "stage": "run",
+          "timestamp": "2026-11-19T14:26:17.568308+09:00",
+          "status": "partial",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "model_calls": 1,
+            "logical_tool_calls": 0,
+            "tool_executions": 0,
+            "retry_count": 0,
+            "stop_reason": null
+          },
+          "decision_reason": "Main Agent 실행 종료. Memory 저장은 API에서 이어서 처리",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 4297
+        }
+      ],
+      "problems": [
+        {
+          "seq": 10,
+          "stage": "schedule",
+          "event_type": "SCHEDULE_CHECKED",
+          "error_code": "WBS_TIME_SHORTAGE",
+          "decision_reason": "예상 소요시간 합계와 가용 슬롯 합계를 분 단위로 비교; 자동 범위 축소 없음"
+        }
+      ],
+      "complete": true
+    }
+  },
+  {
+    "recorded_at": "2026-11-19T14:27:39.312768+09:00",
+    "scope": "previous live GMS estimates resubmitted explicitly with 6 test days (900 available minutes); no new LLM call, temporary SQLite",
+    "note": "test fixture changes availability explicitly; does not extend the user learning schedule or modify user DB",
+    "result": {
+      "run_id": "1920dce926664cada228b3e371339add",
+      "project_id": "7c8a8e5b3939443e9c1a99d7e392d90b",
+      "session_id": "6668d68d39834903916093ec6d0dfbe6",
+      "status": "completed",
+      "response": "사전기획 예상 900분을 가용 900분 안에 배치했습니다. schedule.wbs를 검토하고 plan_payload를 POST /plans로 보내면 저장됩니다.",
+      "sources": [
+        {
+          "org_id": "101",
+          "table_id": "INH_1ES3A03_A01S",
+          "title": "청년고용률(시/군/구)",
+          "agency": "국가데이터처",
+          "period_start": "2013",
+          "period_end": "2026",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1ES3A03_A01S",
+          "contents": "행정구역별 연령별 고용률 (%) 인천 미추홀구 대전 중구 대전 유성구 울산 동구 평택시 오산시 화성시 연천군 삼척시 철원군 인제군 옥천군 음성군 서천군 익산시 남원시 진안군 여수시 구미시 영주시 상주시 경산시 칠곡군 통영시 남해군 거창군 제주시 서울 종로구 서울 강동구 부산 영도구 부산 부산진구 부산 강서구 인천 중구 광주 동구 광주 남구 대전 대덕구 울산 북구 의정부시 이천시 양평군 강릉시 진천군 괴산군 아산시 서산시 임실군 부안군 광양시 장흥군 포항시 문경시 고령군 밀양시 ...",
+          "limitations": [
+            "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+            "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+          ],
+          "source_id": "statistics:101:INH_1ES3A03_A01S",
+          "kind": "statistics",
+          "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+        },
+        {
+          "org_id": "101",
+          "table_id": "INH_1DA7015S",
+          "title": "청년고용률(시도)",
+          "agency": "국가데이터처",
+          "period_start": "1999",
+          "period_end": "2026",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1DA7015S",
+          "contents": "시도별 연령계층별 고용률 전라남도 강원특별자치도 제주특별자치도 서울특별시 대구광역시 부산광역시 경기도 충청북도 전북특별자치도 세종특별자치시 계 전남광주통합특별시 인천광역시 울산광역시 대전광역시 충청남도 경상북도 경상남도 광주광역시 15 - 29세",
+          "limitations": [
+            "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+            "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+          ],
+          "source_id": "statistics:101:INH_1DA7015S",
+          "kind": "statistics",
+          "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+        }
+      ],
+      "tool_results": [],
+      "trace": [
+        {
+          "step": 1,
+          "stage": "analysis",
+          "replan_index": 0,
+          "constraints": {
+            "minimum_counts": {
+              "statistics": 2,
+              "public_services": 0,
+              "research": 0
+            },
+            "date_from": null,
+            "date_to": null,
+            "required_terms": [
+              "청년",
+              "고용"
+            ],
+            "fixed_queries": {
+              "statistics": "청년 고용"
+            },
+            "require_research_detail": false
+          },
+          "intent": "schedule",
+          "memory_turns": 1,
+          "memory_sources": 2,
+          "unverified_conditions": [],
+          "scope": "명시적 폼 조건 검증; 자연어 전체 조건 추출 미구현"
+        },
+        {
+          "step": 2,
+          "stage": "judge",
+          "replan_index": 0,
+          "passed": true,
+          "valid_counts": {
+            "statistics": 2,
+            "public_services": 0,
+            "research": 0
+          },
+          "missing_counts": {
+            "statistics": 0,
+            "public_services": 0,
+            "research": 0
+          },
+          "evaluations": [
+            {
+              "source_id": "statistics:101:INH_1ES3A03_A01S",
+              "kind": "statistics",
+              "valid": true,
+              "date_status": "not_requested",
+              "reasons": []
+            },
+            {
+              "source_id": "statistics:101:INH_1DA7015S",
+              "kind": "statistics",
+              "valid": true,
+              "date_status": "not_requested",
+              "reasons": []
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "stage": "response",
+          "replan_index": 0
+        }
+      ],
+      "errors": [],
+      "checks": {
+        "passed": true,
+        "requested_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "valid_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "missing_counts": {
+          "statistics": 0,
+          "public_services": 0,
+          "research": 0
+        },
+        "evaluations": [
+          {
+            "source_id": "statistics:101:INH_1ES3A03_A01S",
+            "kind": "statistics",
+            "valid": true,
+            "date_status": "not_requested",
+            "reasons": []
+          },
+          {
+            "source_id": "statistics:101:INH_1DA7015S",
+            "kind": "statistics",
+            "valid": true,
+            "date_status": "not_requested",
+            "reasons": []
+          }
+        ],
+        "scope": "ID/출처/문자열 필수 단어/기간/고유 건수",
+        "semantic_review_required": true,
+        "unverified_project_conditions": []
+      },
+      "constraints": {
+        "minimum_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "date_from": null,
+        "date_to": null,
+        "required_terms": [
+          "청년",
+          "고용"
+        ],
+        "fixed_queries": {
+          "statistics": "청년 고용"
+        },
+        "require_research_detail": false
+      },
+      "replan_count": 0,
+      "execution_budget": {
+        "model_calls": 0,
+        "logical_tool_calls": 0,
+        "tool_executions": 0,
+        "retry_count": 0,
+        "stop_reason": null
+      },
+      "memory": {
+        "loaded_turns": 1,
+        "loaded_sources": 2,
+        "saved": true
+      },
+      "logging": {
+        "status": "saved",
+        "published_events": 14,
+        "saved_events": 14,
+        "subscriber_failures": 0,
+        "error_code": null
+      },
+      "draft": null,
+      "schedule": {
+        "status": "ready",
+        "required_minutes": 900,
+        "available_minutes": 900,
+        "shortage_minutes": 0,
+        "unused_minutes": 0,
+        "estimate_origin": "user",
+        "estimates_are_provisional": true,
+        "scope": "1인 순차 사전기획 예상 일정; 개발 견적이 아님",
+        "task_estimates": [
+          {
+            "task_id": "TD01",
+            "phase": "문제 정의",
+            "task_name": "문제 정의 및 성공 기준 수립",
+            "estimated_minutes": 180,
+            "dependency": [],
+            "deliverable": "문제 정의서 초안 및 성공 기준 목록"
+          },
+          {
+            "task_id": "TD02",
+            "phase": "자료 조사",
+            "task_name": "관련 데이터 소스 및 현행 초안 분석",
+            "estimated_minutes": 180,
+            "dependency": [
+              "TD01"
+            ],
+            "deliverable": "참고 데이터 목록과 메타데이터 요약"
+          },
+          {
+            "task_id": "TD03",
+            "phase": "아이디어 비교·선정",
+            "task_name": "아이디어 후보 비교 및 선정",
+            "estimated_minutes": 120,
+            "dependency": [
+              "TD02"
+            ],
+            "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거"
+          },
+          {
+            "task_id": "TD04",
+            "phase": "요구사항 작성",
+            "task_name": "교육용 기획 요소 상세 요구사항 작성",
+            "estimated_minutes": 240,
+            "dependency": [
+              "TD03"
+            ],
+            "deliverable": "FR/NFR 목록 및 검증 기준 정리"
+          },
+          {
+            "task_id": "TD05",
+            "phase": "기획 검증",
+            "task_name": "사전 기획 검증 및 피드백 반영",
+            "estimated_minutes": 180,
+            "dependency": [
+              "TD04"
+            ],
+            "deliverable": "기획 검증 결과 보고서 및 개선 사항"
+          }
+        ],
+        "daily_limit_minutes": 150,
+        "available_slots": [
+          {
+            "start_at": "2026-11-20T11:00:00+09:00",
+            "end_at": "2026-11-20T12:20:00+09:00"
+          },
+          {
+            "start_at": "2026-11-20T13:30:00+09:00",
+            "end_at": "2026-11-20T14:40:00+09:00"
+          },
+          {
+            "start_at": "2026-11-21T11:00:00+09:00",
+            "end_at": "2026-11-21T12:20:00+09:00"
+          },
+          {
+            "start_at": "2026-11-21T13:30:00+09:00",
+            "end_at": "2026-11-21T14:40:00+09:00"
+          },
+          {
+            "start_at": "2026-11-22T11:00:00+09:00",
+            "end_at": "2026-11-22T12:20:00+09:00"
+          },
+          {
+            "start_at": "2026-11-22T13:30:00+09:00",
+            "end_at": "2026-11-22T14:40:00+09:00"
+          },
+          {
+            "start_at": "2026-11-23T11:00:00+09:00",
+            "end_at": "2026-11-23T12:20:00+09:00"
+          },
+          {
+            "start_at": "2026-11-23T13:30:00+09:00",
+            "end_at": "2026-11-23T14:40:00+09:00"
+          },
+          {
+            "start_at": "2026-11-24T11:00:00+09:00",
+            "end_at": "2026-11-24T12:20:00+09:00"
+          },
+          {
+            "start_at": "2026-11-24T13:30:00+09:00",
+            "end_at": "2026-11-24T14:40:00+09:00"
+          },
+          {
+            "start_at": "2026-11-25T11:00:00+09:00",
+            "end_at": "2026-11-25T12:20:00+09:00"
+          },
+          {
+            "start_at": "2026-11-25T13:30:00+09:00",
+            "end_at": "2026-11-25T14:40:00+09:00"
+          }
+        ],
+        "wbs": [
+          {
+            "task_id": "TD01__S01",
+            "phase": "문제 정의",
+            "task_name": "문제 정의 및 성공 기준 수립 (1/3)",
+            "start_at": "2026-11-20T11:00:00+09:00",
+            "end_at": "2026-11-20T12:20:00+09:00",
+            "estimated_minutes": 80,
+            "dependency": [],
+            "deliverable": "문제 정의서 초안 및 성공 기준 목록",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD01__S02",
+            "phase": "문제 정의",
+            "task_name": "문제 정의 및 성공 기준 수립 (2/3)",
+            "start_at": "2026-11-20T13:30:00+09:00",
+            "end_at": "2026-11-20T14:40:00+09:00",
+            "estimated_minutes": 70,
+            "dependency": [
+              "TD01__S01"
+            ],
+            "deliverable": "문제 정의서 초안 및 성공 기준 목록",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD01__S03",
+            "phase": "문제 정의",
+            "task_name": "문제 정의 및 성공 기준 수립 (3/3)",
+            "start_at": "2026-11-21T11:00:00+09:00",
+            "end_at": "2026-11-21T11:30:00+09:00",
+            "estimated_minutes": 30,
+            "dependency": [
+              "TD01__S02"
+            ],
+            "deliverable": "문제 정의서 초안 및 성공 기준 목록",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD02__S01",
+            "phase": "자료 조사",
+            "task_name": "관련 데이터 소스 및 현행 초안 분석 (1/3)",
+            "start_at": "2026-11-21T11:30:00+09:00",
+            "end_at": "2026-11-21T12:20:00+09:00",
+            "estimated_minutes": 50,
+            "dependency": [
+              "TD01__S03"
+            ],
+            "deliverable": "참고 데이터 목록과 메타데이터 요약",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD02__S02",
+            "phase": "자료 조사",
+            "task_name": "관련 데이터 소스 및 현행 초안 분석 (2/3)",
+            "start_at": "2026-11-21T13:30:00+09:00",
+            "end_at": "2026-11-21T14:40:00+09:00",
+            "estimated_minutes": 70,
+            "dependency": [
+              "TD02__S01"
+            ],
+            "deliverable": "참고 데이터 목록과 메타데이터 요약",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD02__S03",
+            "phase": "자료 조사",
+            "task_name": "관련 데이터 소스 및 현행 초안 분석 (3/3)",
+            "start_at": "2026-11-22T11:00:00+09:00",
+            "end_at": "2026-11-22T12:00:00+09:00",
+            "estimated_minutes": 60,
+            "dependency": [
+              "TD02__S02"
+            ],
+            "deliverable": "참고 데이터 목록과 메타데이터 요약",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD03__S01",
+            "phase": "아이디어 비교·선정",
+            "task_name": "아이디어 후보 비교 및 선정 (1/3)",
+            "start_at": "2026-11-22T12:00:00+09:00",
+            "end_at": "2026-11-22T12:20:00+09:00",
+            "estimated_minutes": 20,
+            "dependency": [
+              "TD02__S03"
+            ],
+            "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD03__S02",
+            "phase": "아이디어 비교·선정",
+            "task_name": "아이디어 후보 비교 및 선정 (2/3)",
+            "start_at": "2026-11-22T13:30:00+09:00",
+            "end_at": "2026-11-22T14:40:00+09:00",
+            "estimated_minutes": 70,
+            "dependency": [
+              "TD03__S01"
+            ],
+            "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD03__S03",
+            "phase": "아이디어 비교·선정",
+            "task_name": "아이디어 후보 비교 및 선정 (3/3)",
+            "start_at": "2026-11-23T11:00:00+09:00",
+            "end_at": "2026-11-23T11:30:00+09:00",
+            "estimated_minutes": 30,
+            "dependency": [
+              "TD03__S02"
+            ],
+            "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD04__S01",
+            "phase": "요구사항 작성",
+            "task_name": "교육용 기획 요소 상세 요구사항 작성 (1/4)",
+            "start_at": "2026-11-23T11:30:00+09:00",
+            "end_at": "2026-11-23T12:20:00+09:00",
+            "estimated_minutes": 50,
+            "dependency": [
+              "TD03__S03"
+            ],
+            "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD04__S02",
+            "phase": "요구사항 작성",
+            "task_name": "교육용 기획 요소 상세 요구사항 작성 (2/4)",
+            "start_at": "2026-11-23T13:30:00+09:00",
+            "end_at": "2026-11-23T14:40:00+09:00",
+            "estimated_minutes": 70,
+            "dependency": [
+              "TD04__S01"
+            ],
+            "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD04__S03",
+            "phase": "요구사항 작성",
+            "task_name": "교육용 기획 요소 상세 요구사항 작성 (3/4)",
+            "start_at": "2026-11-24T11:00:00+09:00",
+            "end_at": "2026-11-24T12:20:00+09:00",
+            "estimated_minutes": 80,
+            "dependency": [
+              "TD04__S02"
+            ],
+            "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD04__S04",
+            "phase": "요구사항 작성",
+            "task_name": "교육용 기획 요소 상세 요구사항 작성 (4/4)",
+            "start_at": "2026-11-24T13:30:00+09:00",
+            "end_at": "2026-11-24T14:10:00+09:00",
+            "estimated_minutes": 40,
+            "dependency": [
+              "TD04__S03"
+            ],
+            "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD05__S01",
+            "phase": "기획 검증",
+            "task_name": "사전 기획 검증 및 피드백 반영 (1/3)",
+            "start_at": "2026-11-24T14:10:00+09:00",
+            "end_at": "2026-11-24T14:40:00+09:00",
+            "estimated_minutes": 30,
+            "dependency": [
+              "TD04__S04"
+            ],
+            "deliverable": "기획 검증 결과 보고서 및 개선 사항",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD05__S02",
+            "phase": "기획 검증",
+            "task_name": "사전 기획 검증 및 피드백 반영 (2/3)",
+            "start_at": "2026-11-25T11:00:00+09:00",
+            "end_at": "2026-11-25T12:20:00+09:00",
+            "estimated_minutes": 80,
+            "dependency": [
+              "TD05__S01"
+            ],
+            "deliverable": "기획 검증 결과 보고서 및 개선 사항",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD05__S03",
+            "phase": "기획 검증",
+            "task_name": "사전 기획 검증 및 피드백 반영 (3/3)",
+            "start_at": "2026-11-25T13:30:00+09:00",
+            "end_at": "2026-11-25T14:40:00+09:00",
+            "estimated_minutes": 70,
+            "dependency": [
+              "TD05__S02"
+            ],
+            "deliverable": "기획 검증 결과 보고서 및 개선 사항",
+            "status": "예정"
+          }
+        ],
+        "plan_payload": {
+          "start_at": "2026-11-20T11:00:00+09:00",
+          "end_at": "2026-11-25T14:40:00+09:00",
+          "project_id": "7c8a8e5b3939443e9c1a99d7e392d90b",
+          "title": "청년 고용 사전기획 사전기획",
+          "document": {
+            "title": "청년 고용 사전기획",
+            "overview": "청년 고용 관련 공공데이터를 교육용으로 기획하여 학습자들이 데이터의 구조와 트렌드를 빠르게 이해하도록 지원하는 교육용 프로토타입 제안.",
+            "problem_hypothesis": "청년 고용 데이터의 산재한 포맷과 지표 정의로 인해 교육 대상자가 데이터 해석에 어려움을 겪는다.",
+            "target_hypothesis": "교육 참가자들이 표의 구조를 이해하고 시각화를 통해 시점별 추세를 직관적으로 파악할 수 있다.",
+            "ideas": [
+              {
+                "idea_id": "I01",
+                "title": "청년 고용 데이터 비주얼 탐색 툴",
+                "description": "시군구/시도 단위의 고용률 데이터를 시각화하고 핵심 지표를 빠르게 파악하는 브라우저 기반 도구를 교육용으로 제공한다.",
+                "source_ids": [
+                  "statistics:101:INH_1ES3A03_A01S",
+                  "statistics:101:INH_1DA7015S"
+                ]
+              },
+              {
+                "idea_id": "I02",
+                "title": "데이터 정의 매핑 모듈",
+                "description": "연령대, 고용 정의 등 표의 핵심 용어를 매핑하고 용어 사전을 제공하여 데이터 해석의 일관성을 높인다.",
+                "source_ids": [
+                  "statistics:101:INH_1ES3A03_A01S",
+                  "statistics:101:INH_1DA7015S"
+                ]
+              },
+              {
+                "idea_id": "I03",
+                "title": "맞춤형 교육 콘텐츠 추천 대시보드",
+                "description": "학습자의 목표(예: 지역 정책 기획, 교육 커리큘럼 설계)에 따라 관련 지표와 예제를 자동 추천하는 대시보드를 제안한다.",
+                "source_ids": [
+                  "statistics:101:INH_1ES3A03_A01S",
+                  "statistics:101:INH_1DA7015S"
+                ]
+              }
+            ],
+            "selected_idea_id": "I01",
+            "selection_reason": "초기 교육효과를 가장 빠르게 반영할 수 있는 시각화 중심 도구로서 학습자 친화성이 높고, 두 표의 메타데이터를 한 화면에서 비교·해석하도록 구성하기 용이함.",
+            "requirements": [
+              {
+                "requirement_id": "FR-01",
+                "description": "학습자가 데이터 표의 정의를 이해하도록 용어 사전과 자동 맵핑을 제공한다.",
+                "priority": "높음",
+                "source_ids": [
+                  "statistics:101:INH_1ES3A03_A01S",
+                  "statistics:101:INH_1DA7015S"
+                ],
+                "acceptance": "용어 매핑 기능이 교육용 Demo에 작동하며, 예시 데이터에 대해 자동 매핑이 정상적으로 표시된다."
+              },
+              {
+                "requirement_id": "FR-02",
+                "description": "데이터 시각화 도구가 기본 차트(라인, 바, 맵)로 제공되며, 교육용 튜토리얼과 예제가 함께 제공된다.",
+                "priority": "높음",
+                "source_ids": [
+                  "statistics:101:INH_1ES3A03_A01S",
+                  "statistics:101:INH_1DA7015S"
+                ],
+                "acceptance": "튜토리얼 따라하기로 3개 차트를 완성하고, 학습자는 차트를 해석하는 간단한 질문에 올바르게 답한다."
+              },
+              {
+                "requirement_id": "NFR-01",
+                "description": "응답 속도는 2초 이내로 유지되며, 기본 기능은 오프라인에서도 샘플 데이터로 작동한다.",
+                "priority": "중간",
+                "source_ids": [
+                  "statistics:101:INH_1ES3A03_A01S",
+                  "statistics:101:INH_1DA7015S"
+                ],
+                "acceptance": "데모 페이지 로딩 및 차트 렌더링 시간이 2초 이내로 측정된다."
+              },
+              {
+                "requirement_id": "NFR-02",
+                "description": "데이터 프라이버시 및 저작권 준수를 위한 샘플 데이터 사용 및 비식별화된 교육용 데이터 세트를 제공한다.",
+                "priority": "중간",
+                "source_ids": [
+                  "statistics:101:INH_1ES3A03_A01S",
+                  "statistics:101:INH_1DA7015S"
+                ],
+                "acceptance": "교육용 데이터 세트가 비식별화되어 있으며, 학습 중 개인 식별 가능 정보가 노출되지 않는다."
+              }
+            ],
+            "follow_up": [
+              "실제 학습자의 피드백을 통한 문제점 도출 및 문제 정의 재정의",
+              "데이터 정의 매핑 모듈의 용어 해석 정확성 검증 및 보완"
+            ],
+            "source_ids": [
+              "statistics:101:INH_1DA7015S",
+              "statistics:101:INH_1ES3A03_A01S"
+            ],
+            "scope": "교육용 부분 기획 초안과 사전기획 예상 일정",
+            "user_confirmed": false,
+            "schedule_basis": {
+              "estimate_origin": "user",
+              "required_minutes": 900
+            }
+          },
+          "sources": [
+            {
+              "org_id": "101",
+              "table_id": "INH_1ES3A03_A01S",
+              "title": "청년고용률(시/군/구)",
+              "agency": "국가데이터처",
+              "period_start": "2013",
+              "period_end": "2026",
+              "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1ES3A03_A01S",
+              "contents": "행정구역별 연령별 고용률 (%) 인천 미추홀구 대전 중구 대전 유성구 울산 동구 평택시 오산시 화성시 연천군 삼척시 철원군 인제군 옥천군 음성군 서천군 익산시 남원시 진안군 여수시 구미시 영주시 상주시 경산시 칠곡군 통영시 남해군 거창군 제주시 서울 종로구 서울 강동구 부산 영도구 부산 부산진구 부산 강서구 인천 중구 광주 동구 광주 남구 대전 대덕구 울산 북구 의정부시 이천시 양평군 강릉시 진천군 괴산군 아산시 서산시 임실군 부안군 광양시 장흥군 포항시 문경시 고령군 밀양시 ...",
+              "limitations": [
+                "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+                "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+              ],
+              "source_id": "statistics:101:INH_1ES3A03_A01S",
+              "kind": "statistics",
+              "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+            },
+            {
+              "org_id": "101",
+              "table_id": "INH_1DA7015S",
+              "title": "청년고용률(시도)",
+              "agency": "국가데이터처",
+              "period_start": "1999",
+              "period_end": "2026",
+              "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1DA7015S",
+              "contents": "시도별 연령계층별 고용률 전라남도 강원특별자치도 제주특별자치도 서울특별시 대구광역시 부산광역시 경기도 충청북도 전북특별자치도 세종특별자치시 계 전남광주통합특별시 인천광역시 울산광역시 대전광역시 충청남도 경상북도 경상남도 광주광역시 15 - 29세",
+              "limitations": [
+                "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+                "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+              ],
+              "source_id": "statistics:101:INH_1DA7015S",
+              "kind": "statistics",
+              "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+            }
+          ],
+          "wbs": [
+            {
+              "start_at": "2026-11-20T11:00:00+09:00",
+              "end_at": "2026-11-20T12:20:00+09:00",
+              "task_id": "TD01__S01",
+              "phase": "문제 정의",
+              "task_name": "문제 정의 및 성공 기준 수립 (1/3)",
+              "estimated_minutes": 80,
+              "dependency": [],
+              "deliverable": "문제 정의서 초안 및 성공 기준 목록",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-20T13:30:00+09:00",
+              "end_at": "2026-11-20T14:40:00+09:00",
+              "task_id": "TD01__S02",
+              "phase": "문제 정의",
+              "task_name": "문제 정의 및 성공 기준 수립 (2/3)",
+              "estimated_minutes": 70,
+              "dependency": [
+                "TD01__S01"
+              ],
+              "deliverable": "문제 정의서 초안 및 성공 기준 목록",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-21T11:00:00+09:00",
+              "end_at": "2026-11-21T11:30:00+09:00",
+              "task_id": "TD01__S03",
+              "phase": "문제 정의",
+              "task_name": "문제 정의 및 성공 기준 수립 (3/3)",
+              "estimated_minutes": 30,
+              "dependency": [
+                "TD01__S02"
+              ],
+              "deliverable": "문제 정의서 초안 및 성공 기준 목록",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-21T11:30:00+09:00",
+              "end_at": "2026-11-21T12:20:00+09:00",
+              "task_id": "TD02__S01",
+              "phase": "자료 조사",
+              "task_name": "관련 데이터 소스 및 현행 초안 분석 (1/3)",
+              "estimated_minutes": 50,
+              "dependency": [
+                "TD01__S03"
+              ],
+              "deliverable": "참고 데이터 목록과 메타데이터 요약",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-21T13:30:00+09:00",
+              "end_at": "2026-11-21T14:40:00+09:00",
+              "task_id": "TD02__S02",
+              "phase": "자료 조사",
+              "task_name": "관련 데이터 소스 및 현행 초안 분석 (2/3)",
+              "estimated_minutes": 70,
+              "dependency": [
+                "TD02__S01"
+              ],
+              "deliverable": "참고 데이터 목록과 메타데이터 요약",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-22T11:00:00+09:00",
+              "end_at": "2026-11-22T12:00:00+09:00",
+              "task_id": "TD02__S03",
+              "phase": "자료 조사",
+              "task_name": "관련 데이터 소스 및 현행 초안 분석 (3/3)",
+              "estimated_minutes": 60,
+              "dependency": [
+                "TD02__S02"
+              ],
+              "deliverable": "참고 데이터 목록과 메타데이터 요약",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-22T12:00:00+09:00",
+              "end_at": "2026-11-22T12:20:00+09:00",
+              "task_id": "TD03__S01",
+              "phase": "아이디어 비교·선정",
+              "task_name": "아이디어 후보 비교 및 선정 (1/3)",
+              "estimated_minutes": 20,
+              "dependency": [
+                "TD02__S03"
+              ],
+              "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-22T13:30:00+09:00",
+              "end_at": "2026-11-22T14:40:00+09:00",
+              "task_id": "TD03__S02",
+              "phase": "아이디어 비교·선정",
+              "task_name": "아이디어 후보 비교 및 선정 (2/3)",
+              "estimated_minutes": 70,
+              "dependency": [
+                "TD03__S01"
+              ],
+              "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-23T11:00:00+09:00",
+              "end_at": "2026-11-23T11:30:00+09:00",
+              "task_id": "TD03__S03",
+              "phase": "아이디어 비교·선정",
+              "task_name": "아이디어 후보 비교 및 선정 (3/3)",
+              "estimated_minutes": 30,
+              "dependency": [
+                "TD03__S02"
+              ],
+              "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-23T11:30:00+09:00",
+              "end_at": "2026-11-23T12:20:00+09:00",
+              "task_id": "TD04__S01",
+              "phase": "요구사항 작성",
+              "task_name": "교육용 기획 요소 상세 요구사항 작성 (1/4)",
+              "estimated_minutes": 50,
+              "dependency": [
+                "TD03__S03"
+              ],
+              "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-23T13:30:00+09:00",
+              "end_at": "2026-11-23T14:40:00+09:00",
+              "task_id": "TD04__S02",
+              "phase": "요구사항 작성",
+              "task_name": "교육용 기획 요소 상세 요구사항 작성 (2/4)",
+              "estimated_minutes": 70,
+              "dependency": [
+                "TD04__S01"
+              ],
+              "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-24T11:00:00+09:00",
+              "end_at": "2026-11-24T12:20:00+09:00",
+              "task_id": "TD04__S03",
+              "phase": "요구사항 작성",
+              "task_name": "교육용 기획 요소 상세 요구사항 작성 (3/4)",
+              "estimated_minutes": 80,
+              "dependency": [
+                "TD04__S02"
+              ],
+              "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-24T13:30:00+09:00",
+              "end_at": "2026-11-24T14:10:00+09:00",
+              "task_id": "TD04__S04",
+              "phase": "요구사항 작성",
+              "task_name": "교육용 기획 요소 상세 요구사항 작성 (4/4)",
+              "estimated_minutes": 40,
+              "dependency": [
+                "TD04__S03"
+              ],
+              "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-24T14:10:00+09:00",
+              "end_at": "2026-11-24T14:40:00+09:00",
+              "task_id": "TD05__S01",
+              "phase": "기획 검증",
+              "task_name": "사전 기획 검증 및 피드백 반영 (1/3)",
+              "estimated_minutes": 30,
+              "dependency": [
+                "TD04__S04"
+              ],
+              "deliverable": "기획 검증 결과 보고서 및 개선 사항",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-25T11:00:00+09:00",
+              "end_at": "2026-11-25T12:20:00+09:00",
+              "task_id": "TD05__S02",
+              "phase": "기획 검증",
+              "task_name": "사전 기획 검증 및 피드백 반영 (2/3)",
+              "estimated_minutes": 80,
+              "dependency": [
+                "TD05__S01"
+              ],
+              "deliverable": "기획 검증 결과 보고서 및 개선 사항",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-25T13:30:00+09:00",
+              "end_at": "2026-11-25T14:40:00+09:00",
+              "task_id": "TD05__S03",
+              "phase": "기획 검증",
+              "task_name": "사전 기획 검증 및 피드백 반영 (3/3)",
+              "estimated_minutes": 70,
+              "dependency": [
+                "TD05__S02"
+              ],
+              "deliverable": "기획 검증 결과 보고서 및 개선 사항",
+              "status": "예정"
+            }
+          ]
+        },
+        "next_action": "일정과 초안을 검토한 뒤 plan_payload를 POST /plans에 보내 저장하세요."
+      }
+    },
+    "log": {
+      "run_id": "1920dce926664cada228b3e371339add",
+      "project_id": "7c8a8e5b3939443e9c1a99d7e392d90b",
+      "session_id": "6668d68d39834903916093ec6d0dfbe6",
+      "status": "completed",
+      "created_at": "2026-11-19T14:27:39.129389+09:00",
+      "finished_at": "2026-11-19T14:27:39.206731+09:00",
+      "elapsed_ms": 78,
+      "event_count": 14,
+      "events": [
+        {
+          "event_id": "98f69a1248f040a4a8e3a2e2f26bc108",
+          "project_id": "7c8a8e5b3939443e9c1a99d7e392d90b",
+          "session_id": "6668d68d39834903916093ec6d0dfbe6",
+          "run_id": "1920dce926664cada228b3e371339add",
+          "seq": 1,
+          "event_type": "REQUEST_RECEIVED",
+          "stage": "request",
+          "timestamp": "2026-11-19T14:27:39.129389+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": {
+            "message_length": 26,
+            "intent": "schedule"
+          },
+          "output_summary": null,
+          "decision_reason": "요청 원문 대신 길이만 기록",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "event_id": "5a7bfaab184247c0bf0067b938aa79de",
+          "project_id": "7c8a8e5b3939443e9c1a99d7e392d90b",
+          "session_id": "6668d68d39834903916093ec6d0dfbe6",
+          "run_id": "1920dce926664cada228b3e371339add",
+          "seq": 2,
+          "event_type": "STAGE_ENTER",
+          "stage": "analysis",
+          "timestamp": "2026-11-19T14:27:39.142220+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 15
+        },
+        {
+          "event_id": "d232d89d03454f1f85a6304f86f1b284",
+          "project_id": "7c8a8e5b3939443e9c1a99d7e392d90b",
+          "session_id": "6668d68d39834903916093ec6d0dfbe6",
+          "run_id": "1920dce926664cada228b3e371339add",
+          "seq": 3,
+          "event_type": "INTENT_ANALYZED",
+          "stage": "analysis",
+          "timestamp": "2026-11-19T14:27:39.142220+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "constraints": {
+              "minimum_counts": {
+                "statistics": 2,
+                "public_services": 0,
+                "research": 0
+              },
+              "date_from": null,
+              "date_to": null,
+              "required_terms": [
+                "청년",
+                "고용"
+              ],
+              "fixed_queries": {
+                "statistics": "청년 고용"
+              },
+              "require_research_detail": false
+            },
+            "intent": "schedule",
+            "memory_turns": 1,
+            "memory_sources": 2,
+            "unverified_conditions": [],
+            "scope": "명시적 폼 조건 검증; 자연어 전체 조건 추출 미구현"
+          },
+          "decision_reason": "명시적 조건과 Memory 수를 확인함. 자연어 전체 조건 추출은 미구현",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 15
+        },
+        {
+          "event_id": "83f045bae57f4470854f401812433503",
+          "project_id": "7c8a8e5b3939443e9c1a99d7e392d90b",
+          "session_id": "6668d68d39834903916093ec6d0dfbe6",
+          "run_id": "1920dce926664cada228b3e371339add",
+          "seq": 4,
+          "event_type": "STAGE_EXIT",
+          "stage": "analysis",
+          "timestamp": "2026-11-19T14:27:39.151956+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "event_id": "1960cfcadd7b4e48b4bfad9323e72efa",
+          "project_id": "7c8a8e5b3939443e9c1a99d7e392d90b",
+          "session_id": "6668d68d39834903916093ec6d0dfbe6",
+          "run_id": "1920dce926664cada228b3e371339add",
+          "seq": 5,
+          "event_type": "STAGE_ENTER",
+          "stage": "judge",
+          "timestamp": "2026-11-19T14:27:39.151956+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 15
+        },
+        {
+          "event_id": "d15ef30ce7fd4719b0f8e7dd02c32ddc",
+          "project_id": "7c8a8e5b3939443e9c1a99d7e392d90b",
+          "session_id": "6668d68d39834903916093ec6d0dfbe6",
+          "run_id": "1920dce926664cada228b3e371339add",
+          "seq": 6,
+          "event_type": "CONSTRAINT_CHECKED",
+          "stage": "judge",
+          "timestamp": "2026-11-19T14:27:39.164103+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "passed": true,
+            "valid_counts": {
+              "statistics": 2,
+              "public_services": 0,
+              "research": 0
+            },
+            "missing_counts": {
+              "statistics": 0,
+              "public_services": 0,
+              "research": 0
+            },
+            "evaluations": [
+              {
+                "source_id": "statistics:101:INH_1ES3A03_A01S",
+                "kind": "statistics",
+                "valid": true,
+                "date_status": "not_requested",
+                "reasons": []
+              },
+              {
+                "source_id": "statistics:101:INH_1DA7015S",
+                "kind": "statistics",
+                "valid": true,
+                "date_status": "not_requested",
+                "reasons": []
+              }
+            ]
+          },
+          "decision_reason": "출처·고유 개수·문자열·기간 규칙 검사. 의미적 관련성은 별도 검토",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 31
+        },
+        {
+          "event_id": "0437c252b55d49018e07d8cf0e2ab604",
+          "project_id": "7c8a8e5b3939443e9c1a99d7e392d90b",
+          "session_id": "6668d68d39834903916093ec6d0dfbe6",
+          "run_id": "1920dce926664cada228b3e371339add",
+          "seq": 7,
+          "event_type": "STAGE_EXIT",
+          "stage": "judge",
+          "timestamp": "2026-11-19T14:27:39.169595+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 31
+        },
+        {
+          "event_id": "36997aee35bc4ea08025a7129eb7a582",
+          "project_id": "7c8a8e5b3939443e9c1a99d7e392d90b",
+          "session_id": "6668d68d39834903916093ec6d0dfbe6",
+          "run_id": "1920dce926664cada228b3e371339add",
+          "seq": 8,
+          "event_type": "STAGE_ENTER",
+          "stage": "respond",
+          "timestamp": "2026-11-19T14:27:39.174048+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 46
+        },
+        {
+          "event_id": "ea8957ea63674469af64f70cb9ebe9ad",
+          "project_id": "7c8a8e5b3939443e9c1a99d7e392d90b",
+          "session_id": "6668d68d39834903916093ec6d0dfbe6",
+          "run_id": "1920dce926664cada228b3e371339add",
+          "seq": 9,
+          "event_type": "SCHEDULE_STARTED",
+          "stage": "schedule",
+          "timestamp": "2026-11-19T14:27:39.180036+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": {
+            "available_slots": [
+              {
+                "start_at": "2026-11-20T11:00:00+09:00",
+                "end_at": "2026-11-20T12:20:00+09:00"
+              },
+              {
+                "start_at": "2026-11-20T13:30:00+09:00",
+                "end_at": "2026-11-20T14:40:00+09:00"
+              },
+              {
+                "start_at": "2026-11-21T11:00:00+09:00",
+                "end_at": "2026-11-21T12:20:00+09:00"
+              },
+              {
+                "start_at": "2026-11-21T13:30:00+09:00",
+                "end_at": "2026-11-21T14:40:00+09:00"
+              },
+              {
+                "start_at": "2026-11-22T11:00:00+09:00",
+                "end_at": "2026-11-22T12:20:00+09:00"
+              },
+              {
+                "start_at": "2026-11-22T13:30:00+09:00",
+                "end_at": "2026-11-22T14:40:00+09:00"
+              },
+              {
+                "start_at": "2026-11-23T11:00:00+09:00",
+                "end_at": "2026-11-23T12:20:00+09:00"
+              },
+              {
+                "start_at": "2026-11-23T13:30:00+09:00",
+                "end_at": "2026-11-23T14:40:00+09:00"
+              },
+              {
+                "start_at": "2026-11-24T11:00:00+09:00",
+                "end_at": "2026-11-24T12:20:00+09:00"
+              },
+              {
+                "start_at": "2026-11-24T13:30:00+09:00",
+                "end_at": "2026-11-24T14:40:00+09:00"
+              },
+              {
+                "start_at": "2026-11-25T11:00:00+09:00",
+                "end_at": "2026-11-25T12:20:00+09:00"
+              },
+              {
+                "start_at": "2026-11-25T13:30:00+09:00",
+                "end_at": "2026-11-25T14:40:00+09:00"
+              }
+            ],
+            "daily_limit_minutes": 150,
+            "tasks_provided": true
+          },
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 46
+        },
+        {
+          "event_id": "e57cf637aba24e9cbf96c425c8b2df66",
+          "project_id": "7c8a8e5b3939443e9c1a99d7e392d90b",
+          "session_id": "6668d68d39834903916093ec6d0dfbe6",
+          "run_id": "1920dce926664cada228b3e371339add",
+          "seq": 10,
+          "event_type": "SCHEDULE_CHECKED",
+          "stage": "schedule",
+          "timestamp": "2026-11-19T14:27:39.183892+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "required_minutes": 900,
+            "available_minutes": 900,
+            "shortage_minutes": 0,
+            "estimate_origin": "user",
+            "task_estimates": [
+              {
+                "task_id": "TD01",
+                "estimated_minutes": 180,
+                "dependency": []
+              },
+              {
+                "task_id": "TD02",
+                "estimated_minutes": 180,
+                "dependency": [
+                  "TD01"
+                ]
+              },
+              {
+                "task_id": "TD03",
+                "estimated_minutes": 120,
+                "dependency": [
+                  "TD02"
+                ]
+              },
+              {
+                "task_id": "TD04",
+                "estimated_minutes": 240,
+                "dependency": [
+                  "TD03"
+                ]
+              },
+              {
+                "task_id": "TD05",
+                "estimated_minutes": 180,
+                "dependency": [
+                  "TD04"
+                ]
+              }
+            ]
+          },
+          "decision_reason": "예상 소요시간 합계와 가용 슬롯 합계를 분 단위로 비교; 자동 범위 축소 없음",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 46
+        },
+        {
+          "event_id": "a620e4aab0f34f2fbada166e5dfd1dae",
+          "project_id": "7c8a8e5b3939443e9c1a99d7e392d90b",
+          "session_id": "6668d68d39834903916093ec6d0dfbe6",
+          "run_id": "1920dce926664cada228b3e371339add",
+          "seq": 11,
+          "event_type": "SCHEDULE_GENERATED",
+          "stage": "schedule",
+          "timestamp": "2026-11-19T14:27:39.191815+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "wbs_rows": 16
+          },
+          "decision_reason": "슬롯 밖·중복 없는 순차 배치와 기존 PlanIn 검증 완료",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 62
+        },
+        {
+          "event_id": "4a4727f5a57d40dc927cdc249617f786",
+          "project_id": "7c8a8e5b3939443e9c1a99d7e392d90b",
+          "session_id": "6668d68d39834903916093ec6d0dfbe6",
+          "run_id": "1920dce926664cada228b3e371339add",
+          "seq": 12,
+          "event_type": "RESPONSE_GENERATED",
+          "stage": "response",
+          "timestamp": "2026-11-19T14:27:39.197430+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "source_ids": [
+              "statistics:101:INH_1ES3A03_A01S",
+              "statistics:101:INH_1DA7015S"
+            ],
+            "execution_budget": {
+              "model_calls": 0,
+              "logical_tool_calls": 0,
+              "tool_executions": 0,
+              "retry_count": 0,
+              "stop_reason": null
+            },
+            "error_codes": []
+          },
+          "decision_reason": "조회 근거와 규칙 검사 결과를 바탕으로 최종 상태를 반환",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 62
+        },
+        {
+          "event_id": "c80c4ab515bf4f629119ba3039684f42",
+          "project_id": "7c8a8e5b3939443e9c1a99d7e392d90b",
+          "session_id": "6668d68d39834903916093ec6d0dfbe6",
+          "run_id": "1920dce926664cada228b3e371339add",
+          "seq": 13,
+          "event_type": "STAGE_EXIT",
+          "stage": "respond",
+          "timestamp": "2026-11-19T14:27:39.202426+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 32
+        },
+        {
+          "event_id": "22472901bc4d4c6ebe506d6991575070",
+          "project_id": "7c8a8e5b3939443e9c1a99d7e392d90b",
+          "session_id": "6668d68d39834903916093ec6d0dfbe6",
+          "run_id": "1920dce926664cada228b3e371339add",
+          "seq": 14,
+          "event_type": "RUN_FINISHED",
+          "stage": "run",
+          "timestamp": "2026-11-19T14:27:39.206731+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "model_calls": 0,
+            "logical_tool_calls": 0,
+            "tool_executions": 0,
+            "retry_count": 0,
+            "stop_reason": null
+          },
+          "decision_reason": "Main Agent 실행 종료. Memory 저장은 API에서 이어서 처리",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 78
+        }
+      ],
+      "problems": [],
+      "complete": true
+    },
+    "saved_status": 201,
+    "saved_plan": {
+      "plan": {
+        "start_at": "2026-11-20T11:00:00+09:00",
+        "end_at": "2026-11-25T14:40:00+09:00",
+        "project_id": "7c8a8e5b3939443e9c1a99d7e392d90b",
+        "title": "청년 고용 사전기획 사전기획",
+        "document": {
+          "title": "청년 고용 사전기획",
+          "overview": "청년 고용 관련 공공데이터를 교육용으로 기획하여 학습자들이 데이터의 구조와 트렌드를 빠르게 이해하도록 지원하는 교육용 프로토타입 제안.",
+          "problem_hypothesis": "청년 고용 데이터의 산재한 포맷과 지표 정의로 인해 교육 대상자가 데이터 해석에 어려움을 겪는다.",
+          "target_hypothesis": "교육 참가자들이 표의 구조를 이해하고 시각화를 통해 시점별 추세를 직관적으로 파악할 수 있다.",
+          "ideas": [
+            {
+              "idea_id": "I01",
+              "title": "청년 고용 데이터 비주얼 탐색 툴",
+              "description": "시군구/시도 단위의 고용률 데이터를 시각화하고 핵심 지표를 빠르게 파악하는 브라우저 기반 도구를 교육용으로 제공한다.",
+              "source_ids": [
+                "statistics:101:INH_1ES3A03_A01S",
+                "statistics:101:INH_1DA7015S"
+              ]
+            },
+            {
+              "idea_id": "I02",
+              "title": "데이터 정의 매핑 모듈",
+              "description": "연령대, 고용 정의 등 표의 핵심 용어를 매핑하고 용어 사전을 제공하여 데이터 해석의 일관성을 높인다.",
+              "source_ids": [
+                "statistics:101:INH_1ES3A03_A01S",
+                "statistics:101:INH_1DA7015S"
+              ]
+            },
+            {
+              "idea_id": "I03",
+              "title": "맞춤형 교육 콘텐츠 추천 대시보드",
+              "description": "학습자의 목표(예: 지역 정책 기획, 교육 커리큘럼 설계)에 따라 관련 지표와 예제를 자동 추천하는 대시보드를 제안한다.",
+              "source_ids": [
+                "statistics:101:INH_1ES3A03_A01S",
+                "statistics:101:INH_1DA7015S"
+              ]
+            }
+          ],
+          "selected_idea_id": "I01",
+          "selection_reason": "초기 교육효과를 가장 빠르게 반영할 수 있는 시각화 중심 도구로서 학습자 친화성이 높고, 두 표의 메타데이터를 한 화면에서 비교·해석하도록 구성하기 용이함.",
+          "requirements": [
+            {
+              "requirement_id": "FR-01",
+              "description": "학습자가 데이터 표의 정의를 이해하도록 용어 사전과 자동 맵핑을 제공한다.",
+              "priority": "높음",
+              "source_ids": [
+                "statistics:101:INH_1ES3A03_A01S",
+                "statistics:101:INH_1DA7015S"
+              ],
+              "acceptance": "용어 매핑 기능이 교육용 Demo에 작동하며, 예시 데이터에 대해 자동 매핑이 정상적으로 표시된다."
+            },
+            {
+              "requirement_id": "FR-02",
+              "description": "데이터 시각화 도구가 기본 차트(라인, 바, 맵)로 제공되며, 교육용 튜토리얼과 예제가 함께 제공된다.",
+              "priority": "높음",
+              "source_ids": [
+                "statistics:101:INH_1ES3A03_A01S",
+                "statistics:101:INH_1DA7015S"
+              ],
+              "acceptance": "튜토리얼 따라하기로 3개 차트를 완성하고, 학습자는 차트를 해석하는 간단한 질문에 올바르게 답한다."
+            },
+            {
+              "requirement_id": "NFR-01",
+              "description": "응답 속도는 2초 이내로 유지되며, 기본 기능은 오프라인에서도 샘플 데이터로 작동한다.",
+              "priority": "중간",
+              "source_ids": [
+                "statistics:101:INH_1ES3A03_A01S",
+                "statistics:101:INH_1DA7015S"
+              ],
+              "acceptance": "데모 페이지 로딩 및 차트 렌더링 시간이 2초 이내로 측정된다."
+            },
+            {
+              "requirement_id": "NFR-02",
+              "description": "데이터 프라이버시 및 저작권 준수를 위한 샘플 데이터 사용 및 비식별화된 교육용 데이터 세트를 제공한다.",
+              "priority": "중간",
+              "source_ids": [
+                "statistics:101:INH_1ES3A03_A01S",
+                "statistics:101:INH_1DA7015S"
+              ],
+              "acceptance": "교육용 데이터 세트가 비식별화되어 있으며, 학습 중 개인 식별 가능 정보가 노출되지 않는다."
+            }
+          ],
+          "follow_up": [
+            "실제 학습자의 피드백을 통한 문제점 도출 및 문제 정의 재정의",
+            "데이터 정의 매핑 모듈의 용어 해석 정확성 검증 및 보완"
+          ],
+          "source_ids": [
+            "statistics:101:INH_1DA7015S",
+            "statistics:101:INH_1ES3A03_A01S"
+          ],
+          "scope": "교육용 부분 기획 초안과 사전기획 예상 일정",
+          "user_confirmed": false,
+          "schedule_basis": {
+            "estimate_origin": "user",
+            "required_minutes": 900
+          }
+        },
+        "sources": [
+          {
+            "org_id": "101",
+            "table_id": "INH_1ES3A03_A01S",
+            "title": "청년고용률(시/군/구)",
+            "agency": "국가데이터처",
+            "period_start": "2013",
+            "period_end": "2026",
+            "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1ES3A03_A01S",
+            "contents": "행정구역별 연령별 고용률 (%) 인천 미추홀구 대전 중구 대전 유성구 울산 동구 평택시 오산시 화성시 연천군 삼척시 철원군 인제군 옥천군 음성군 서천군 익산시 남원시 진안군 여수시 구미시 영주시 상주시 경산시 칠곡군 통영시 남해군 거창군 제주시 서울 종로구 서울 강동구 부산 영도구 부산 부산진구 부산 강서구 인천 중구 광주 동구 광주 남구 대전 대덕구 울산 북구 의정부시 이천시 양평군 강릉시 진천군 괴산군 아산시 서산시 임실군 부안군 광양시 장흥군 포항시 문경시 고령군 밀양시 ...",
+            "limitations": [
+              "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+              "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+            ],
+            "source_id": "statistics:101:INH_1ES3A03_A01S",
+            "kind": "statistics",
+            "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+          },
+          {
+            "org_id": "101",
+            "table_id": "INH_1DA7015S",
+            "title": "청년고용률(시도)",
+            "agency": "국가데이터처",
+            "period_start": "1999",
+            "period_end": "2026",
+            "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1DA7015S",
+            "contents": "시도별 연령계층별 고용률 전라남도 강원특별자치도 제주특별자치도 서울특별시 대구광역시 부산광역시 경기도 충청북도 전북특별자치도 세종특별자치시 계 전남광주통합특별시 인천광역시 울산광역시 대전광역시 충청남도 경상북도 경상남도 광주광역시 15 - 29세",
+            "limitations": [
+              "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+              "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+            ],
+            "source_id": "statistics:101:INH_1DA7015S",
+            "kind": "statistics",
+            "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+          }
+        ],
+        "wbs": [
+          {
+            "start_at": "2026-11-20T11:00:00+09:00",
+            "end_at": "2026-11-20T12:20:00+09:00",
+            "task_id": "TD01__S01",
+            "phase": "문제 정의",
+            "task_name": "문제 정의 및 성공 기준 수립 (1/3)",
+            "estimated_minutes": 80,
+            "dependency": [],
+            "deliverable": "문제 정의서 초안 및 성공 기준 목록",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-20T13:30:00+09:00",
+            "end_at": "2026-11-20T14:40:00+09:00",
+            "task_id": "TD01__S02",
+            "phase": "문제 정의",
+            "task_name": "문제 정의 및 성공 기준 수립 (2/3)",
+            "estimated_minutes": 70,
+            "dependency": [
+              "TD01__S01"
+            ],
+            "deliverable": "문제 정의서 초안 및 성공 기준 목록",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-21T11:00:00+09:00",
+            "end_at": "2026-11-21T11:30:00+09:00",
+            "task_id": "TD01__S03",
+            "phase": "문제 정의",
+            "task_name": "문제 정의 및 성공 기준 수립 (3/3)",
+            "estimated_minutes": 30,
+            "dependency": [
+              "TD01__S02"
+            ],
+            "deliverable": "문제 정의서 초안 및 성공 기준 목록",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-21T11:30:00+09:00",
+            "end_at": "2026-11-21T12:20:00+09:00",
+            "task_id": "TD02__S01",
+            "phase": "자료 조사",
+            "task_name": "관련 데이터 소스 및 현행 초안 분석 (1/3)",
+            "estimated_minutes": 50,
+            "dependency": [
+              "TD01__S03"
+            ],
+            "deliverable": "참고 데이터 목록과 메타데이터 요약",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-21T13:30:00+09:00",
+            "end_at": "2026-11-21T14:40:00+09:00",
+            "task_id": "TD02__S02",
+            "phase": "자료 조사",
+            "task_name": "관련 데이터 소스 및 현행 초안 분석 (2/3)",
+            "estimated_minutes": 70,
+            "dependency": [
+              "TD02__S01"
+            ],
+            "deliverable": "참고 데이터 목록과 메타데이터 요약",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-22T11:00:00+09:00",
+            "end_at": "2026-11-22T12:00:00+09:00",
+            "task_id": "TD02__S03",
+            "phase": "자료 조사",
+            "task_name": "관련 데이터 소스 및 현행 초안 분석 (3/3)",
+            "estimated_minutes": 60,
+            "dependency": [
+              "TD02__S02"
+            ],
+            "deliverable": "참고 데이터 목록과 메타데이터 요약",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-22T12:00:00+09:00",
+            "end_at": "2026-11-22T12:20:00+09:00",
+            "task_id": "TD03__S01",
+            "phase": "아이디어 비교·선정",
+            "task_name": "아이디어 후보 비교 및 선정 (1/3)",
+            "estimated_minutes": 20,
+            "dependency": [
+              "TD02__S03"
+            ],
+            "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-22T13:30:00+09:00",
+            "end_at": "2026-11-22T14:40:00+09:00",
+            "task_id": "TD03__S02",
+            "phase": "아이디어 비교·선정",
+            "task_name": "아이디어 후보 비교 및 선정 (2/3)",
+            "estimated_minutes": 70,
+            "dependency": [
+              "TD03__S01"
+            ],
+            "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-23T11:00:00+09:00",
+            "end_at": "2026-11-23T11:30:00+09:00",
+            "task_id": "TD03__S03",
+            "phase": "아이디어 비교·선정",
+            "task_name": "아이디어 후보 비교 및 선정 (3/3)",
+            "estimated_minutes": 30,
+            "dependency": [
+              "TD03__S02"
+            ],
+            "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-23T11:30:00+09:00",
+            "end_at": "2026-11-23T12:20:00+09:00",
+            "task_id": "TD04__S01",
+            "phase": "요구사항 작성",
+            "task_name": "교육용 기획 요소 상세 요구사항 작성 (1/4)",
+            "estimated_minutes": 50,
+            "dependency": [
+              "TD03__S03"
+            ],
+            "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-23T13:30:00+09:00",
+            "end_at": "2026-11-23T14:40:00+09:00",
+            "task_id": "TD04__S02",
+            "phase": "요구사항 작성",
+            "task_name": "교육용 기획 요소 상세 요구사항 작성 (2/4)",
+            "estimated_minutes": 70,
+            "dependency": [
+              "TD04__S01"
+            ],
+            "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-24T11:00:00+09:00",
+            "end_at": "2026-11-24T12:20:00+09:00",
+            "task_id": "TD04__S03",
+            "phase": "요구사항 작성",
+            "task_name": "교육용 기획 요소 상세 요구사항 작성 (3/4)",
+            "estimated_minutes": 80,
+            "dependency": [
+              "TD04__S02"
+            ],
+            "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-24T13:30:00+09:00",
+            "end_at": "2026-11-24T14:10:00+09:00",
+            "task_id": "TD04__S04",
+            "phase": "요구사항 작성",
+            "task_name": "교육용 기획 요소 상세 요구사항 작성 (4/4)",
+            "estimated_minutes": 40,
+            "dependency": [
+              "TD04__S03"
+            ],
+            "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-24T14:10:00+09:00",
+            "end_at": "2026-11-24T14:40:00+09:00",
+            "task_id": "TD05__S01",
+            "phase": "기획 검증",
+            "task_name": "사전 기획 검증 및 피드백 반영 (1/3)",
+            "estimated_minutes": 30,
+            "dependency": [
+              "TD04__S04"
+            ],
+            "deliverable": "기획 검증 결과 보고서 및 개선 사항",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-25T11:00:00+09:00",
+            "end_at": "2026-11-25T12:20:00+09:00",
+            "task_id": "TD05__S02",
+            "phase": "기획 검증",
+            "task_name": "사전 기획 검증 및 피드백 반영 (2/3)",
+            "estimated_minutes": 80,
+            "dependency": [
+              "TD05__S01"
+            ],
+            "deliverable": "기획 검증 결과 보고서 및 개선 사항",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-25T13:30:00+09:00",
+            "end_at": "2026-11-25T14:40:00+09:00",
+            "task_id": "TD05__S03",
+            "phase": "기획 검증",
+            "task_name": "사전 기획 검증 및 피드백 반영 (3/3)",
+            "estimated_minutes": 70,
+            "dependency": [
+              "TD05__S02"
+            ],
+            "deliverable": "기획 검증 결과 보고서 및 개선 사항",
+            "status": "예정"
+          }
+        ],
+        "plan_id": "6d0f88d010184a028fb94ec1d9bcf41a",
+        "created_at": "2026-11-19T14:27:39.220965+09:00",
+        "updated_at": "2026-11-19T14:27:39.220965+09:00"
+      },
+      "overlap_warnings": []
+    },
+    "shortage_result": {
+      "run_id": "840b424420da4a5591611232151596a0",
+      "project_id": "7c8a8e5b3939443e9c1a99d7e392d90b",
+      "session_id": "6668d68d39834903916093ec6d0dfbe6",
+      "status": "partial",
+      "response": "사전기획 예상 900분, 가용 5분으로 895분이 부족합니다. 가용 시간이나 작업 범위를 검토해 주세요.",
+      "sources": [
+        {
+          "org_id": "101",
+          "table_id": "INH_1ES3A03_A01S",
+          "title": "청년고용률(시/군/구)",
+          "agency": "국가데이터처",
+          "period_start": "2013",
+          "period_end": "2026",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1ES3A03_A01S",
+          "contents": "행정구역별 연령별 고용률 (%) 인천 미추홀구 대전 중구 대전 유성구 울산 동구 평택시 오산시 화성시 연천군 삼척시 철원군 인제군 옥천군 음성군 서천군 익산시 남원시 진안군 여수시 구미시 영주시 상주시 경산시 칠곡군 통영시 남해군 거창군 제주시 서울 종로구 서울 강동구 부산 영도구 부산 부산진구 부산 강서구 인천 중구 광주 동구 광주 남구 대전 대덕구 울산 북구 의정부시 이천시 양평군 강릉시 진천군 괴산군 아산시 서산시 임실군 부안군 광양시 장흥군 포항시 문경시 고령군 밀양시 ...",
+          "limitations": [
+            "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+            "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+          ],
+          "source_id": "statistics:101:INH_1ES3A03_A01S",
+          "kind": "statistics",
+          "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+        },
+        {
+          "org_id": "101",
+          "table_id": "INH_1DA7015S",
+          "title": "청년고용률(시도)",
+          "agency": "국가데이터처",
+          "period_start": "1999",
+          "period_end": "2026",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1DA7015S",
+          "contents": "시도별 연령계층별 고용률 전라남도 강원특별자치도 제주특별자치도 서울특별시 대구광역시 부산광역시 경기도 충청북도 전북특별자치도 세종특별자치시 계 전남광주통합특별시 인천광역시 울산광역시 대전광역시 충청남도 경상북도 경상남도 광주광역시 15 - 29세",
+          "limitations": [
+            "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+            "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+          ],
+          "source_id": "statistics:101:INH_1DA7015S",
+          "kind": "statistics",
+          "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+        }
+      ],
+      "tool_results": [],
+      "trace": [
+        {
+          "step": 1,
+          "stage": "analysis",
+          "replan_index": 0,
+          "constraints": {
+            "minimum_counts": {
+              "statistics": 2,
+              "public_services": 0,
+              "research": 0
+            },
+            "date_from": null,
+            "date_to": null,
+            "required_terms": [
+              "청년",
+              "고용"
+            ],
+            "fixed_queries": {
+              "statistics": "청년 고용"
+            },
+            "require_research_detail": false
+          },
+          "intent": "schedule",
+          "memory_turns": 2,
+          "memory_sources": 2,
+          "unverified_conditions": [],
+          "scope": "명시적 폼 조건 검증; 자연어 전체 조건 추출 미구현"
+        },
+        {
+          "step": 2,
+          "stage": "judge",
+          "replan_index": 0,
+          "passed": true,
+          "valid_counts": {
+            "statistics": 2,
+            "public_services": 0,
+            "research": 0
+          },
+          "missing_counts": {
+            "statistics": 0,
+            "public_services": 0,
+            "research": 0
+          },
+          "evaluations": [
+            {
+              "source_id": "statistics:101:INH_1ES3A03_A01S",
+              "kind": "statistics",
+              "valid": true,
+              "date_status": "not_requested",
+              "reasons": []
+            },
+            {
+              "source_id": "statistics:101:INH_1DA7015S",
+              "kind": "statistics",
+              "valid": true,
+              "date_status": "not_requested",
+              "reasons": []
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "stage": "response",
+          "replan_index": 0
+        }
+      ],
+      "errors": [
+        {
+          "code": "WBS_TIME_SHORTAGE",
+          "safe_message": "사전기획 예상 900분, 가용 5분으로 895분이 부족합니다. 가용 시간이나 작업 범위를 검토해 주세요."
+        }
+      ],
+      "checks": {
+        "passed": true,
+        "requested_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "valid_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "missing_counts": {
+          "statistics": 0,
+          "public_services": 0,
+          "research": 0
+        },
+        "evaluations": [
+          {
+            "source_id": "statistics:101:INH_1ES3A03_A01S",
+            "kind": "statistics",
+            "valid": true,
+            "date_status": "not_requested",
+            "reasons": []
+          },
+          {
+            "source_id": "statistics:101:INH_1DA7015S",
+            "kind": "statistics",
+            "valid": true,
+            "date_status": "not_requested",
+            "reasons": []
+          }
+        ],
+        "scope": "ID/출처/문자열 필수 단어/기간/고유 건수",
+        "semantic_review_required": true,
+        "unverified_project_conditions": []
+      },
+      "constraints": {
+        "minimum_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "date_from": null,
+        "date_to": null,
+        "required_terms": [
+          "청년",
+          "고용"
+        ],
+        "fixed_queries": {
+          "statistics": "청년 고용"
+        },
+        "require_research_detail": false
+      },
+      "replan_count": 0,
+      "execution_budget": {
+        "model_calls": 0,
+        "logical_tool_calls": 0,
+        "tool_executions": 0,
+        "retry_count": 0,
+        "stop_reason": null
+      },
+      "memory": {
+        "loaded_turns": 2,
+        "loaded_sources": 2,
+        "saved": true
+      },
+      "logging": {
+        "status": "saved",
+        "published_events": 13,
+        "saved_events": 13,
+        "subscriber_failures": 0,
+        "error_code": null
+      },
+      "draft": null,
+      "schedule": {
+        "status": "insufficient_time",
+        "required_minutes": 900,
+        "available_minutes": 5,
+        "shortage_minutes": 895,
+        "unused_minutes": 0,
+        "estimate_origin": "user",
+        "estimates_are_provisional": true,
+        "scope": "1인 순차 사전기획 예상 일정; 개발 견적이 아님",
+        "task_estimates": [
+          {
+            "task_id": "TD01",
+            "phase": "문제 정의",
+            "task_name": "문제 정의 및 성공 기준 수립",
+            "estimated_minutes": 180,
+            "dependency": [],
+            "deliverable": "문제 정의서 초안 및 성공 기준 목록"
+          },
+          {
+            "task_id": "TD02",
+            "phase": "자료 조사",
+            "task_name": "관련 데이터 소스 및 현행 초안 분석",
+            "estimated_minutes": 180,
+            "dependency": [
+              "TD01"
+            ],
+            "deliverable": "참고 데이터 목록과 메타데이터 요약"
+          },
+          {
+            "task_id": "TD03",
+            "phase": "아이디어 비교·선정",
+            "task_name": "아이디어 후보 비교 및 선정",
+            "estimated_minutes": 120,
+            "dependency": [
+              "TD02"
+            ],
+            "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거"
+          },
+          {
+            "task_id": "TD04",
+            "phase": "요구사항 작성",
+            "task_name": "교육용 기획 요소 상세 요구사항 작성",
+            "estimated_minutes": 240,
+            "dependency": [
+              "TD03"
+            ],
+            "deliverable": "FR/NFR 목록 및 검증 기준 정리"
+          },
+          {
+            "task_id": "TD05",
+            "phase": "기획 검증",
+            "task_name": "사전 기획 검증 및 피드백 반영",
+            "estimated_minutes": 180,
+            "dependency": [
+              "TD04"
+            ],
+            "deliverable": "기획 검증 결과 보고서 및 개선 사항"
+          }
+        ],
+        "daily_limit_minutes": 180,
+        "available_slots": [
+          {
+            "start_at": "2026-11-20T11:00:00+09:00",
+            "end_at": "2026-11-20T11:05:00+09:00"
+          }
+        ],
+        "wbs": [],
+        "plan_payload": null,
+        "next_action": "부족한 분만큼 가용 시간을 추가하거나, 작업 범위와 예상 소요시간을 검토해 다시 요청하세요."
+      }
+    },
+    "checks": {
+      "no_model_or_tool": true,
+      "all_rows_inside_slots": true,
+      "minutes_conserved": true,
+      "saved_and_fetched": true,
+      "shortage_exact": true,
+      "shortage_not_saved": true,
+      "shortage_no_model": true,
+      "log_complete": true
+    }
+  },
+  {
+    "recorded_at": "2026-11-19T14:30:35.216205+09:00",
+    "scope": "previous live GMS estimates resubmitted explicitly with 6 test days (900 available minutes); no new LLM call, temporary SQLite",
+    "note": "test fixture changes availability explicitly; does not extend the user learning schedule or modify user DB",
+    "result": {
+      "run_id": "705f4ce64b1749eb9530d41dc740dd03",
+      "project_id": "d30edf7abb854ffa9f37ad931ab7caa6",
+      "session_id": "7bbcdca58417432b8ce5b1a8ee7118e4",
+      "status": "completed",
+      "response": "사전기획 예상 900분을 가용 900분 안에 배치했습니다. schedule.wbs를 검토하고 plan_payload를 POST /plans로 보내면 저장됩니다.",
+      "sources": [
+        {
+          "org_id": "101",
+          "table_id": "INH_1ES3A03_A01S",
+          "title": "청년고용률(시/군/구)",
+          "agency": "국가데이터처",
+          "period_start": "2013",
+          "period_end": "2026",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1ES3A03_A01S",
+          "contents": "행정구역별 연령별 고용률 (%) 인천 미추홀구 대전 중구 대전 유성구 울산 동구 평택시 오산시 화성시 연천군 삼척시 철원군 인제군 옥천군 음성군 서천군 익산시 남원시 진안군 여수시 구미시 영주시 상주시 경산시 칠곡군 통영시 남해군 거창군 제주시 서울 종로구 서울 강동구 부산 영도구 부산 부산진구 부산 강서구 인천 중구 광주 동구 광주 남구 대전 대덕구 울산 북구 의정부시 이천시 양평군 강릉시 진천군 괴산군 아산시 서산시 임실군 부안군 광양시 장흥군 포항시 문경시 고령군 밀양시 ...",
+          "limitations": [
+            "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+            "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+          ],
+          "source_id": "statistics:101:INH_1ES3A03_A01S",
+          "kind": "statistics",
+          "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+        },
+        {
+          "org_id": "101",
+          "table_id": "INH_1DA7015S",
+          "title": "청년고용률(시도)",
+          "agency": "국가데이터처",
+          "period_start": "1999",
+          "period_end": "2026",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1DA7015S",
+          "contents": "시도별 연령계층별 고용률 전라남도 강원특별자치도 제주특별자치도 서울특별시 대구광역시 부산광역시 경기도 충청북도 전북특별자치도 세종특별자치시 계 전남광주통합특별시 인천광역시 울산광역시 대전광역시 충청남도 경상북도 경상남도 광주광역시 15 - 29세",
+          "limitations": [
+            "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+            "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+          ],
+          "source_id": "statistics:101:INH_1DA7015S",
+          "kind": "statistics",
+          "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+        }
+      ],
+      "tool_results": [],
+      "trace": [
+        {
+          "step": 1,
+          "stage": "analysis",
+          "replan_index": 0,
+          "constraints": {
+            "minimum_counts": {
+              "statistics": 2,
+              "public_services": 0,
+              "research": 0
+            },
+            "date_from": null,
+            "date_to": null,
+            "required_terms": [
+              "청년",
+              "고용"
+            ],
+            "fixed_queries": {
+              "statistics": "청년 고용"
+            },
+            "require_research_detail": false
+          },
+          "intent": "schedule",
+          "memory_turns": 1,
+          "memory_sources": 2,
+          "unverified_conditions": [],
+          "scope": "명시적 폼 조건 검증; 자연어 전체 조건 추출 미구현"
+        },
+        {
+          "step": 2,
+          "stage": "judge",
+          "replan_index": 0,
+          "passed": true,
+          "valid_counts": {
+            "statistics": 2,
+            "public_services": 0,
+            "research": 0
+          },
+          "missing_counts": {
+            "statistics": 0,
+            "public_services": 0,
+            "research": 0
+          },
+          "evaluations": [
+            {
+              "source_id": "statistics:101:INH_1ES3A03_A01S",
+              "kind": "statistics",
+              "valid": true,
+              "date_status": "not_requested",
+              "reasons": []
+            },
+            {
+              "source_id": "statistics:101:INH_1DA7015S",
+              "kind": "statistics",
+              "valid": true,
+              "date_status": "not_requested",
+              "reasons": []
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "stage": "response",
+          "replan_index": 0
+        }
+      ],
+      "errors": [],
+      "checks": {
+        "passed": true,
+        "requested_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "valid_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "missing_counts": {
+          "statistics": 0,
+          "public_services": 0,
+          "research": 0
+        },
+        "evaluations": [
+          {
+            "source_id": "statistics:101:INH_1ES3A03_A01S",
+            "kind": "statistics",
+            "valid": true,
+            "date_status": "not_requested",
+            "reasons": []
+          },
+          {
+            "source_id": "statistics:101:INH_1DA7015S",
+            "kind": "statistics",
+            "valid": true,
+            "date_status": "not_requested",
+            "reasons": []
+          }
+        ],
+        "scope": "ID/출처/문자열 필수 단어/기간/고유 건수",
+        "semantic_review_required": true,
+        "unverified_project_conditions": []
+      },
+      "constraints": {
+        "minimum_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "date_from": null,
+        "date_to": null,
+        "required_terms": [
+          "청년",
+          "고용"
+        ],
+        "fixed_queries": {
+          "statistics": "청년 고용"
+        },
+        "require_research_detail": false
+      },
+      "replan_count": 0,
+      "execution_budget": {
+        "model_calls": 0,
+        "logical_tool_calls": 0,
+        "tool_executions": 0,
+        "retry_count": 0,
+        "stop_reason": null
+      },
+      "memory": {
+        "loaded_turns": 1,
+        "loaded_sources": 2,
+        "saved": true
+      },
+      "logging": {
+        "status": "saved",
+        "published_events": 14,
+        "saved_events": 14,
+        "subscriber_failures": 0,
+        "error_code": null
+      },
+      "draft": null,
+      "schedule": {
+        "status": "ready",
+        "required_minutes": 900,
+        "available_minutes": 900,
+        "shortage_minutes": 0,
+        "unused_minutes": 0,
+        "estimate_origin": "user",
+        "estimates_are_provisional": true,
+        "scope": "1인 순차 사전기획 예상 일정; 개발 견적이 아님",
+        "task_estimates": [
+          {
+            "task_id": "TD01",
+            "phase": "문제 정의",
+            "task_name": "문제 정의 및 성공 기준 수립",
+            "estimated_minutes": 180,
+            "dependency": [],
+            "deliverable": "문제 정의서 초안 및 성공 기준 목록"
+          },
+          {
+            "task_id": "TD02",
+            "phase": "자료 조사",
+            "task_name": "관련 데이터 소스 및 현행 초안 분석",
+            "estimated_minutes": 180,
+            "dependency": [
+              "TD01"
+            ],
+            "deliverable": "참고 데이터 목록과 메타데이터 요약"
+          },
+          {
+            "task_id": "TD03",
+            "phase": "아이디어 비교·선정",
+            "task_name": "아이디어 후보 비교 및 선정",
+            "estimated_minutes": 120,
+            "dependency": [
+              "TD02"
+            ],
+            "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거"
+          },
+          {
+            "task_id": "TD04",
+            "phase": "요구사항 작성",
+            "task_name": "교육용 기획 요소 상세 요구사항 작성",
+            "estimated_minutes": 240,
+            "dependency": [
+              "TD03"
+            ],
+            "deliverable": "FR/NFR 목록 및 검증 기준 정리"
+          },
+          {
+            "task_id": "TD05",
+            "phase": "기획 검증",
+            "task_name": "사전 기획 검증 및 피드백 반영",
+            "estimated_minutes": 180,
+            "dependency": [
+              "TD04"
+            ],
+            "deliverable": "기획 검증 결과 보고서 및 개선 사항"
+          }
+        ],
+        "daily_limit_minutes": 150,
+        "available_slots": [
+          {
+            "start_at": "2026-11-20T11:00:00+09:00",
+            "end_at": "2026-11-20T12:20:00+09:00"
+          },
+          {
+            "start_at": "2026-11-20T13:30:00+09:00",
+            "end_at": "2026-11-20T14:40:00+09:00"
+          },
+          {
+            "start_at": "2026-11-21T11:00:00+09:00",
+            "end_at": "2026-11-21T12:20:00+09:00"
+          },
+          {
+            "start_at": "2026-11-21T13:30:00+09:00",
+            "end_at": "2026-11-21T14:40:00+09:00"
+          },
+          {
+            "start_at": "2026-11-22T11:00:00+09:00",
+            "end_at": "2026-11-22T12:20:00+09:00"
+          },
+          {
+            "start_at": "2026-11-22T13:30:00+09:00",
+            "end_at": "2026-11-22T14:40:00+09:00"
+          },
+          {
+            "start_at": "2026-11-23T11:00:00+09:00",
+            "end_at": "2026-11-23T12:20:00+09:00"
+          },
+          {
+            "start_at": "2026-11-23T13:30:00+09:00",
+            "end_at": "2026-11-23T14:40:00+09:00"
+          },
+          {
+            "start_at": "2026-11-24T11:00:00+09:00",
+            "end_at": "2026-11-24T12:20:00+09:00"
+          },
+          {
+            "start_at": "2026-11-24T13:30:00+09:00",
+            "end_at": "2026-11-24T14:40:00+09:00"
+          },
+          {
+            "start_at": "2026-11-25T11:00:00+09:00",
+            "end_at": "2026-11-25T12:20:00+09:00"
+          },
+          {
+            "start_at": "2026-11-25T13:30:00+09:00",
+            "end_at": "2026-11-25T14:40:00+09:00"
+          }
+        ],
+        "wbs": [
+          {
+            "task_id": "TD01__S01",
+            "phase": "문제 정의",
+            "task_name": "문제 정의 및 성공 기준 수립 (1/3)",
+            "start_at": "2026-11-20T11:00:00+09:00",
+            "end_at": "2026-11-20T12:20:00+09:00",
+            "estimated_minutes": 80,
+            "dependency": [],
+            "deliverable": "문제 정의서 초안 및 성공 기준 목록",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD01__S02",
+            "phase": "문제 정의",
+            "task_name": "문제 정의 및 성공 기준 수립 (2/3)",
+            "start_at": "2026-11-20T13:30:00+09:00",
+            "end_at": "2026-11-20T14:40:00+09:00",
+            "estimated_minutes": 70,
+            "dependency": [
+              "TD01__S01"
+            ],
+            "deliverable": "문제 정의서 초안 및 성공 기준 목록",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD01__S03",
+            "phase": "문제 정의",
+            "task_name": "문제 정의 및 성공 기준 수립 (3/3)",
+            "start_at": "2026-11-21T11:00:00+09:00",
+            "end_at": "2026-11-21T11:30:00+09:00",
+            "estimated_minutes": 30,
+            "dependency": [
+              "TD01__S02"
+            ],
+            "deliverable": "문제 정의서 초안 및 성공 기준 목록",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD02__S01",
+            "phase": "자료 조사",
+            "task_name": "관련 데이터 소스 및 현행 초안 분석 (1/3)",
+            "start_at": "2026-11-21T11:30:00+09:00",
+            "end_at": "2026-11-21T12:20:00+09:00",
+            "estimated_minutes": 50,
+            "dependency": [
+              "TD01__S03"
+            ],
+            "deliverable": "참고 데이터 목록과 메타데이터 요약",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD02__S02",
+            "phase": "자료 조사",
+            "task_name": "관련 데이터 소스 및 현행 초안 분석 (2/3)",
+            "start_at": "2026-11-21T13:30:00+09:00",
+            "end_at": "2026-11-21T14:40:00+09:00",
+            "estimated_minutes": 70,
+            "dependency": [
+              "TD02__S01"
+            ],
+            "deliverable": "참고 데이터 목록과 메타데이터 요약",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD02__S03",
+            "phase": "자료 조사",
+            "task_name": "관련 데이터 소스 및 현행 초안 분석 (3/3)",
+            "start_at": "2026-11-22T11:00:00+09:00",
+            "end_at": "2026-11-22T12:00:00+09:00",
+            "estimated_minutes": 60,
+            "dependency": [
+              "TD02__S02"
+            ],
+            "deliverable": "참고 데이터 목록과 메타데이터 요약",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD03__S01",
+            "phase": "아이디어 비교·선정",
+            "task_name": "아이디어 후보 비교 및 선정 (1/3)",
+            "start_at": "2026-11-22T12:00:00+09:00",
+            "end_at": "2026-11-22T12:20:00+09:00",
+            "estimated_minutes": 20,
+            "dependency": [
+              "TD02__S03"
+            ],
+            "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD03__S02",
+            "phase": "아이디어 비교·선정",
+            "task_name": "아이디어 후보 비교 및 선정 (2/3)",
+            "start_at": "2026-11-22T13:30:00+09:00",
+            "end_at": "2026-11-22T14:40:00+09:00",
+            "estimated_minutes": 70,
+            "dependency": [
+              "TD03__S01"
+            ],
+            "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD03__S03",
+            "phase": "아이디어 비교·선정",
+            "task_name": "아이디어 후보 비교 및 선정 (3/3)",
+            "start_at": "2026-11-23T11:00:00+09:00",
+            "end_at": "2026-11-23T11:30:00+09:00",
+            "estimated_minutes": 30,
+            "dependency": [
+              "TD03__S02"
+            ],
+            "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD04__S01",
+            "phase": "요구사항 작성",
+            "task_name": "교육용 기획 요소 상세 요구사항 작성 (1/4)",
+            "start_at": "2026-11-23T11:30:00+09:00",
+            "end_at": "2026-11-23T12:20:00+09:00",
+            "estimated_minutes": 50,
+            "dependency": [
+              "TD03__S03"
+            ],
+            "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD04__S02",
+            "phase": "요구사항 작성",
+            "task_name": "교육용 기획 요소 상세 요구사항 작성 (2/4)",
+            "start_at": "2026-11-23T13:30:00+09:00",
+            "end_at": "2026-11-23T14:40:00+09:00",
+            "estimated_minutes": 70,
+            "dependency": [
+              "TD04__S01"
+            ],
+            "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD04__S03",
+            "phase": "요구사항 작성",
+            "task_name": "교육용 기획 요소 상세 요구사항 작성 (3/4)",
+            "start_at": "2026-11-24T11:00:00+09:00",
+            "end_at": "2026-11-24T12:20:00+09:00",
+            "estimated_minutes": 80,
+            "dependency": [
+              "TD04__S02"
+            ],
+            "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD04__S04",
+            "phase": "요구사항 작성",
+            "task_name": "교육용 기획 요소 상세 요구사항 작성 (4/4)",
+            "start_at": "2026-11-24T13:30:00+09:00",
+            "end_at": "2026-11-24T14:10:00+09:00",
+            "estimated_minutes": 40,
+            "dependency": [
+              "TD04__S03"
+            ],
+            "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD05__S01",
+            "phase": "기획 검증",
+            "task_name": "사전 기획 검증 및 피드백 반영 (1/3)",
+            "start_at": "2026-11-24T14:10:00+09:00",
+            "end_at": "2026-11-24T14:40:00+09:00",
+            "estimated_minutes": 30,
+            "dependency": [
+              "TD04__S04"
+            ],
+            "deliverable": "기획 검증 결과 보고서 및 개선 사항",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD05__S02",
+            "phase": "기획 검증",
+            "task_name": "사전 기획 검증 및 피드백 반영 (2/3)",
+            "start_at": "2026-11-25T11:00:00+09:00",
+            "end_at": "2026-11-25T12:20:00+09:00",
+            "estimated_minutes": 80,
+            "dependency": [
+              "TD05__S01"
+            ],
+            "deliverable": "기획 검증 결과 보고서 및 개선 사항",
+            "status": "예정"
+          },
+          {
+            "task_id": "TD05__S03",
+            "phase": "기획 검증",
+            "task_name": "사전 기획 검증 및 피드백 반영 (3/3)",
+            "start_at": "2026-11-25T13:30:00+09:00",
+            "end_at": "2026-11-25T14:40:00+09:00",
+            "estimated_minutes": 70,
+            "dependency": [
+              "TD05__S02"
+            ],
+            "deliverable": "기획 검증 결과 보고서 및 개선 사항",
+            "status": "예정"
+          }
+        ],
+        "plan_payload": {
+          "start_at": "2026-11-20T11:00:00+09:00",
+          "end_at": "2026-11-25T14:40:00+09:00",
+          "project_id": "d30edf7abb854ffa9f37ad931ab7caa6",
+          "title": "청년 고용 사전기획 사전기획",
+          "document": {
+            "title": "청년 고용 사전기획",
+            "overview": "청년 고용 관련 공공데이터를 교육용으로 기획하여 학습자들이 데이터의 구조와 트렌드를 빠르게 이해하도록 지원하는 교육용 프로토타입 제안.",
+            "problem_hypothesis": "청년 고용 데이터의 산재한 포맷과 지표 정의로 인해 교육 대상자가 데이터 해석에 어려움을 겪는다.",
+            "target_hypothesis": "교육 참가자들이 표의 구조를 이해하고 시각화를 통해 시점별 추세를 직관적으로 파악할 수 있다.",
+            "ideas": [
+              {
+                "idea_id": "I01",
+                "title": "청년 고용 데이터 비주얼 탐색 툴",
+                "description": "시군구/시도 단위의 고용률 데이터를 시각화하고 핵심 지표를 빠르게 파악하는 브라우저 기반 도구를 교육용으로 제공한다.",
+                "source_ids": [
+                  "statistics:101:INH_1ES3A03_A01S",
+                  "statistics:101:INH_1DA7015S"
+                ]
+              },
+              {
+                "idea_id": "I02",
+                "title": "데이터 정의 매핑 모듈",
+                "description": "연령대, 고용 정의 등 표의 핵심 용어를 매핑하고 용어 사전을 제공하여 데이터 해석의 일관성을 높인다.",
+                "source_ids": [
+                  "statistics:101:INH_1ES3A03_A01S",
+                  "statistics:101:INH_1DA7015S"
+                ]
+              },
+              {
+                "idea_id": "I03",
+                "title": "맞춤형 교육 콘텐츠 추천 대시보드",
+                "description": "학습자의 목표(예: 지역 정책 기획, 교육 커리큘럼 설계)에 따라 관련 지표와 예제를 자동 추천하는 대시보드를 제안한다.",
+                "source_ids": [
+                  "statistics:101:INH_1ES3A03_A01S",
+                  "statistics:101:INH_1DA7015S"
+                ]
+              }
+            ],
+            "selected_idea_id": "I01",
+            "selection_reason": "초기 교육효과를 가장 빠르게 반영할 수 있는 시각화 중심 도구로서 학습자 친화성이 높고, 두 표의 메타데이터를 한 화면에서 비교·해석하도록 구성하기 용이함.",
+            "requirements": [
+              {
+                "requirement_id": "FR-01",
+                "description": "학습자가 데이터 표의 정의를 이해하도록 용어 사전과 자동 맵핑을 제공한다.",
+                "priority": "높음",
+                "source_ids": [
+                  "statistics:101:INH_1ES3A03_A01S",
+                  "statistics:101:INH_1DA7015S"
+                ],
+                "acceptance": "용어 매핑 기능이 교육용 Demo에 작동하며, 예시 데이터에 대해 자동 매핑이 정상적으로 표시된다."
+              },
+              {
+                "requirement_id": "FR-02",
+                "description": "데이터 시각화 도구가 기본 차트(라인, 바, 맵)로 제공되며, 교육용 튜토리얼과 예제가 함께 제공된다.",
+                "priority": "높음",
+                "source_ids": [
+                  "statistics:101:INH_1ES3A03_A01S",
+                  "statistics:101:INH_1DA7015S"
+                ],
+                "acceptance": "튜토리얼 따라하기로 3개 차트를 완성하고, 학습자는 차트를 해석하는 간단한 질문에 올바르게 답한다."
+              },
+              {
+                "requirement_id": "NFR-01",
+                "description": "응답 속도는 2초 이내로 유지되며, 기본 기능은 오프라인에서도 샘플 데이터로 작동한다.",
+                "priority": "중간",
+                "source_ids": [
+                  "statistics:101:INH_1ES3A03_A01S",
+                  "statistics:101:INH_1DA7015S"
+                ],
+                "acceptance": "데모 페이지 로딩 및 차트 렌더링 시간이 2초 이내로 측정된다."
+              },
+              {
+                "requirement_id": "NFR-02",
+                "description": "데이터 프라이버시 및 저작권 준수를 위한 샘플 데이터 사용 및 비식별화된 교육용 데이터 세트를 제공한다.",
+                "priority": "중간",
+                "source_ids": [
+                  "statistics:101:INH_1ES3A03_A01S",
+                  "statistics:101:INH_1DA7015S"
+                ],
+                "acceptance": "교육용 데이터 세트가 비식별화되어 있으며, 학습 중 개인 식별 가능 정보가 노출되지 않는다."
+              }
+            ],
+            "follow_up": [
+              "실제 학습자의 피드백을 통한 문제점 도출 및 문제 정의 재정의",
+              "데이터 정의 매핑 모듈의 용어 해석 정확성 검증 및 보완"
+            ],
+            "source_ids": [
+              "statistics:101:INH_1DA7015S",
+              "statistics:101:INH_1ES3A03_A01S"
+            ],
+            "scope": "교육용 부분 기획 초안과 사전기획 예상 일정",
+            "user_confirmed": false,
+            "schedule_basis": {
+              "estimate_origin": "user",
+              "required_minutes": 900
+            }
+          },
+          "sources": [
+            {
+              "org_id": "101",
+              "table_id": "INH_1ES3A03_A01S",
+              "title": "청년고용률(시/군/구)",
+              "agency": "국가데이터처",
+              "period_start": "2013",
+              "period_end": "2026",
+              "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1ES3A03_A01S",
+              "contents": "행정구역별 연령별 고용률 (%) 인천 미추홀구 대전 중구 대전 유성구 울산 동구 평택시 오산시 화성시 연천군 삼척시 철원군 인제군 옥천군 음성군 서천군 익산시 남원시 진안군 여수시 구미시 영주시 상주시 경산시 칠곡군 통영시 남해군 거창군 제주시 서울 종로구 서울 강동구 부산 영도구 부산 부산진구 부산 강서구 인천 중구 광주 동구 광주 남구 대전 대덕구 울산 북구 의정부시 이천시 양평군 강릉시 진천군 괴산군 아산시 서산시 임실군 부안군 광양시 장흥군 포항시 문경시 고령군 밀양시 ...",
+              "limitations": [
+                "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+                "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+              ],
+              "source_id": "statistics:101:INH_1ES3A03_A01S",
+              "kind": "statistics",
+              "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+            },
+            {
+              "org_id": "101",
+              "table_id": "INH_1DA7015S",
+              "title": "청년고용률(시도)",
+              "agency": "국가데이터처",
+              "period_start": "1999",
+              "period_end": "2026",
+              "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1DA7015S",
+              "contents": "시도별 연령계층별 고용률 전라남도 강원특별자치도 제주특별자치도 서울특별시 대구광역시 부산광역시 경기도 충청북도 전북특별자치도 세종특별자치시 계 전남광주통합특별시 인천광역시 울산광역시 대전광역시 충청남도 경상북도 경상남도 광주광역시 15 - 29세",
+              "limitations": [
+                "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+                "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+              ],
+              "source_id": "statistics:101:INH_1DA7015S",
+              "kind": "statistics",
+              "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+            }
+          ],
+          "wbs": [
+            {
+              "start_at": "2026-11-20T11:00:00+09:00",
+              "end_at": "2026-11-20T12:20:00+09:00",
+              "task_id": "TD01__S01",
+              "phase": "문제 정의",
+              "task_name": "문제 정의 및 성공 기준 수립 (1/3)",
+              "estimated_minutes": 80,
+              "dependency": [],
+              "deliverable": "문제 정의서 초안 및 성공 기준 목록",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-20T13:30:00+09:00",
+              "end_at": "2026-11-20T14:40:00+09:00",
+              "task_id": "TD01__S02",
+              "phase": "문제 정의",
+              "task_name": "문제 정의 및 성공 기준 수립 (2/3)",
+              "estimated_minutes": 70,
+              "dependency": [
+                "TD01__S01"
+              ],
+              "deliverable": "문제 정의서 초안 및 성공 기준 목록",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-21T11:00:00+09:00",
+              "end_at": "2026-11-21T11:30:00+09:00",
+              "task_id": "TD01__S03",
+              "phase": "문제 정의",
+              "task_name": "문제 정의 및 성공 기준 수립 (3/3)",
+              "estimated_minutes": 30,
+              "dependency": [
+                "TD01__S02"
+              ],
+              "deliverable": "문제 정의서 초안 및 성공 기준 목록",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-21T11:30:00+09:00",
+              "end_at": "2026-11-21T12:20:00+09:00",
+              "task_id": "TD02__S01",
+              "phase": "자료 조사",
+              "task_name": "관련 데이터 소스 및 현행 초안 분석 (1/3)",
+              "estimated_minutes": 50,
+              "dependency": [
+                "TD01__S03"
+              ],
+              "deliverable": "참고 데이터 목록과 메타데이터 요약",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-21T13:30:00+09:00",
+              "end_at": "2026-11-21T14:40:00+09:00",
+              "task_id": "TD02__S02",
+              "phase": "자료 조사",
+              "task_name": "관련 데이터 소스 및 현행 초안 분석 (2/3)",
+              "estimated_minutes": 70,
+              "dependency": [
+                "TD02__S01"
+              ],
+              "deliverable": "참고 데이터 목록과 메타데이터 요약",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-22T11:00:00+09:00",
+              "end_at": "2026-11-22T12:00:00+09:00",
+              "task_id": "TD02__S03",
+              "phase": "자료 조사",
+              "task_name": "관련 데이터 소스 및 현행 초안 분석 (3/3)",
+              "estimated_minutes": 60,
+              "dependency": [
+                "TD02__S02"
+              ],
+              "deliverable": "참고 데이터 목록과 메타데이터 요약",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-22T12:00:00+09:00",
+              "end_at": "2026-11-22T12:20:00+09:00",
+              "task_id": "TD03__S01",
+              "phase": "아이디어 비교·선정",
+              "task_name": "아이디어 후보 비교 및 선정 (1/3)",
+              "estimated_minutes": 20,
+              "dependency": [
+                "TD02__S03"
+              ],
+              "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-22T13:30:00+09:00",
+              "end_at": "2026-11-22T14:40:00+09:00",
+              "task_id": "TD03__S02",
+              "phase": "아이디어 비교·선정",
+              "task_name": "아이디어 후보 비교 및 선정 (2/3)",
+              "estimated_minutes": 70,
+              "dependency": [
+                "TD03__S01"
+              ],
+              "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-23T11:00:00+09:00",
+              "end_at": "2026-11-23T11:30:00+09:00",
+              "task_id": "TD03__S03",
+              "phase": "아이디어 비교·선정",
+              "task_name": "아이디어 후보 비교 및 선정 (3/3)",
+              "estimated_minutes": 30,
+              "dependency": [
+                "TD03__S02"
+              ],
+              "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-23T11:30:00+09:00",
+              "end_at": "2026-11-23T12:20:00+09:00",
+              "task_id": "TD04__S01",
+              "phase": "요구사항 작성",
+              "task_name": "교육용 기획 요소 상세 요구사항 작성 (1/4)",
+              "estimated_minutes": 50,
+              "dependency": [
+                "TD03__S03"
+              ],
+              "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-23T13:30:00+09:00",
+              "end_at": "2026-11-23T14:40:00+09:00",
+              "task_id": "TD04__S02",
+              "phase": "요구사항 작성",
+              "task_name": "교육용 기획 요소 상세 요구사항 작성 (2/4)",
+              "estimated_minutes": 70,
+              "dependency": [
+                "TD04__S01"
+              ],
+              "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-24T11:00:00+09:00",
+              "end_at": "2026-11-24T12:20:00+09:00",
+              "task_id": "TD04__S03",
+              "phase": "요구사항 작성",
+              "task_name": "교육용 기획 요소 상세 요구사항 작성 (3/4)",
+              "estimated_minutes": 80,
+              "dependency": [
+                "TD04__S02"
+              ],
+              "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-24T13:30:00+09:00",
+              "end_at": "2026-11-24T14:10:00+09:00",
+              "task_id": "TD04__S04",
+              "phase": "요구사항 작성",
+              "task_name": "교육용 기획 요소 상세 요구사항 작성 (4/4)",
+              "estimated_minutes": 40,
+              "dependency": [
+                "TD04__S03"
+              ],
+              "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-24T14:10:00+09:00",
+              "end_at": "2026-11-24T14:40:00+09:00",
+              "task_id": "TD05__S01",
+              "phase": "기획 검증",
+              "task_name": "사전 기획 검증 및 피드백 반영 (1/3)",
+              "estimated_minutes": 30,
+              "dependency": [
+                "TD04__S04"
+              ],
+              "deliverable": "기획 검증 결과 보고서 및 개선 사항",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-25T11:00:00+09:00",
+              "end_at": "2026-11-25T12:20:00+09:00",
+              "task_id": "TD05__S02",
+              "phase": "기획 검증",
+              "task_name": "사전 기획 검증 및 피드백 반영 (2/3)",
+              "estimated_minutes": 80,
+              "dependency": [
+                "TD05__S01"
+              ],
+              "deliverable": "기획 검증 결과 보고서 및 개선 사항",
+              "status": "예정"
+            },
+            {
+              "start_at": "2026-11-25T13:30:00+09:00",
+              "end_at": "2026-11-25T14:40:00+09:00",
+              "task_id": "TD05__S03",
+              "phase": "기획 검증",
+              "task_name": "사전 기획 검증 및 피드백 반영 (3/3)",
+              "estimated_minutes": 70,
+              "dependency": [
+                "TD05__S02"
+              ],
+              "deliverable": "기획 검증 결과 보고서 및 개선 사항",
+              "status": "예정"
+            }
+          ]
+        },
+        "next_action": "일정과 초안을 검토한 뒤 plan_payload를 POST /plans에 보내 저장하세요."
+      }
+    },
+    "log": {
+      "run_id": "705f4ce64b1749eb9530d41dc740dd03",
+      "project_id": "d30edf7abb854ffa9f37ad931ab7caa6",
+      "session_id": "7bbcdca58417432b8ce5b1a8ee7118e4",
+      "status": "completed",
+      "created_at": "2026-11-19T14:30:35.025984+09:00",
+      "finished_at": "2026-11-19T14:30:35.116056+09:00",
+      "elapsed_ms": 94,
+      "event_count": 14,
+      "events": [
+        {
+          "event_id": "1e829f6f532f4217abb3aa4229c183a5",
+          "project_id": "d30edf7abb854ffa9f37ad931ab7caa6",
+          "session_id": "7bbcdca58417432b8ce5b1a8ee7118e4",
+          "run_id": "705f4ce64b1749eb9530d41dc740dd03",
+          "seq": 1,
+          "event_type": "REQUEST_RECEIVED",
+          "stage": "request",
+          "timestamp": "2026-11-19T14:30:35.025984+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": {
+            "message_length": 26,
+            "intent": "schedule"
+          },
+          "output_summary": null,
+          "decision_reason": "요청 원문 대신 길이만 기록",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "event_id": "4c6b72ac8cba41139c5c3e6901f2b6e6",
+          "project_id": "d30edf7abb854ffa9f37ad931ab7caa6",
+          "session_id": "7bbcdca58417432b8ce5b1a8ee7118e4",
+          "run_id": "705f4ce64b1749eb9530d41dc740dd03",
+          "seq": 2,
+          "event_type": "STAGE_ENTER",
+          "stage": "analysis",
+          "timestamp": "2026-11-19T14:30:35.043349+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 16
+        },
+        {
+          "event_id": "aa63257348d34c5481dbe0dec0d89792",
+          "project_id": "d30edf7abb854ffa9f37ad931ab7caa6",
+          "session_id": "7bbcdca58417432b8ce5b1a8ee7118e4",
+          "run_id": "705f4ce64b1749eb9530d41dc740dd03",
+          "seq": 3,
+          "event_type": "INTENT_ANALYZED",
+          "stage": "analysis",
+          "timestamp": "2026-11-19T14:30:35.046121+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "constraints": {
+              "minimum_counts": {
+                "statistics": 2,
+                "public_services": 0,
+                "research": 0
+              },
+              "date_from": null,
+              "date_to": null,
+              "required_terms": [
+                "청년",
+                "고용"
+              ],
+              "fixed_queries": {
+                "statistics": "청년 고용"
+              },
+              "require_research_detail": false
+            },
+            "intent": "schedule",
+            "memory_turns": 1,
+            "memory_sources": 2,
+            "unverified_conditions": [],
+            "scope": "명시적 폼 조건 검증; 자연어 전체 조건 추출 미구현"
+          },
+          "decision_reason": "명시적 조건과 Memory 수를 확인함. 자연어 전체 조건 추출은 미구현",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 31
+        },
+        {
+          "event_id": "533774e9107340ca8eeb6a139ad5e57b",
+          "project_id": "d30edf7abb854ffa9f37ad931ab7caa6",
+          "session_id": "7bbcdca58417432b8ce5b1a8ee7118e4",
+          "run_id": "705f4ce64b1749eb9530d41dc740dd03",
+          "seq": 4,
+          "event_type": "STAGE_EXIT",
+          "stage": "analysis",
+          "timestamp": "2026-11-19T14:30:35.046121+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 15
+        },
+        {
+          "event_id": "14291977b3a8445093e6eb7d299e38a8",
+          "project_id": "d30edf7abb854ffa9f37ad931ab7caa6",
+          "session_id": "7bbcdca58417432b8ce5b1a8ee7118e4",
+          "run_id": "705f4ce64b1749eb9530d41dc740dd03",
+          "seq": 5,
+          "event_type": "STAGE_ENTER",
+          "stage": "judge",
+          "timestamp": "2026-11-19T14:30:35.060865+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 47
+        },
+        {
+          "event_id": "a2bb9f91434549129b8727dd131c63ff",
+          "project_id": "d30edf7abb854ffa9f37ad931ab7caa6",
+          "session_id": "7bbcdca58417432b8ce5b1a8ee7118e4",
+          "run_id": "705f4ce64b1749eb9530d41dc740dd03",
+          "seq": 6,
+          "event_type": "CONSTRAINT_CHECKED",
+          "stage": "judge",
+          "timestamp": "2026-11-19T14:30:35.065473+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "passed": true,
+            "valid_counts": {
+              "statistics": 2,
+              "public_services": 0,
+              "research": 0
+            },
+            "missing_counts": {
+              "statistics": 0,
+              "public_services": 0,
+              "research": 0
+            },
+            "evaluations": [
+              {
+                "source_id": "statistics:101:INH_1ES3A03_A01S",
+                "kind": "statistics",
+                "valid": true,
+                "date_status": "not_requested",
+                "reasons": []
+              },
+              {
+                "source_id": "statistics:101:INH_1DA7015S",
+                "kind": "statistics",
+                "valid": true,
+                "date_status": "not_requested",
+                "reasons": []
+              }
+            ]
+          },
+          "decision_reason": "출처·고유 개수·문자열·기간 규칙 검사. 의미적 관련성은 별도 검토",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 47
+        },
+        {
+          "event_id": "6c02fda949f94bfda3905a81c1418464",
+          "project_id": "d30edf7abb854ffa9f37ad931ab7caa6",
+          "session_id": "7bbcdca58417432b8ce5b1a8ee7118e4",
+          "run_id": "705f4ce64b1749eb9530d41dc740dd03",
+          "seq": 7,
+          "event_type": "STAGE_EXIT",
+          "stage": "judge",
+          "timestamp": "2026-11-19T14:30:35.072888+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "event_id": "b33896c3d8704188baddd95608f29a44",
+          "project_id": "d30edf7abb854ffa9f37ad931ab7caa6",
+          "session_id": "7bbcdca58417432b8ce5b1a8ee7118e4",
+          "run_id": "705f4ce64b1749eb9530d41dc740dd03",
+          "seq": 8,
+          "event_type": "STAGE_ENTER",
+          "stage": "respond",
+          "timestamp": "2026-11-19T14:30:35.075726+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 63
+        },
+        {
+          "event_id": "4b0870afbf8d4411b88d77fbd45de6e8",
+          "project_id": "d30edf7abb854ffa9f37ad931ab7caa6",
+          "session_id": "7bbcdca58417432b8ce5b1a8ee7118e4",
+          "run_id": "705f4ce64b1749eb9530d41dc740dd03",
+          "seq": 9,
+          "event_type": "SCHEDULE_STARTED",
+          "stage": "schedule",
+          "timestamp": "2026-11-19T14:30:35.085591+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": {
+            "available_slots": [
+              {
+                "start_at": "2026-11-20T11:00:00+09:00",
+                "end_at": "2026-11-20T12:20:00+09:00"
+              },
+              {
+                "start_at": "2026-11-20T13:30:00+09:00",
+                "end_at": "2026-11-20T14:40:00+09:00"
+              },
+              {
+                "start_at": "2026-11-21T11:00:00+09:00",
+                "end_at": "2026-11-21T12:20:00+09:00"
+              },
+              {
+                "start_at": "2026-11-21T13:30:00+09:00",
+                "end_at": "2026-11-21T14:40:00+09:00"
+              },
+              {
+                "start_at": "2026-11-22T11:00:00+09:00",
+                "end_at": "2026-11-22T12:20:00+09:00"
+              },
+              {
+                "start_at": "2026-11-22T13:30:00+09:00",
+                "end_at": "2026-11-22T14:40:00+09:00"
+              },
+              {
+                "start_at": "2026-11-23T11:00:00+09:00",
+                "end_at": "2026-11-23T12:20:00+09:00"
+              },
+              {
+                "start_at": "2026-11-23T13:30:00+09:00",
+                "end_at": "2026-11-23T14:40:00+09:00"
+              },
+              {
+                "start_at": "2026-11-24T11:00:00+09:00",
+                "end_at": "2026-11-24T12:20:00+09:00"
+              },
+              {
+                "start_at": "2026-11-24T13:30:00+09:00",
+                "end_at": "2026-11-24T14:40:00+09:00"
+              },
+              {
+                "start_at": "2026-11-25T11:00:00+09:00",
+                "end_at": "2026-11-25T12:20:00+09:00"
+              },
+              {
+                "start_at": "2026-11-25T13:30:00+09:00",
+                "end_at": "2026-11-25T14:40:00+09:00"
+              }
+            ],
+            "daily_limit_minutes": 150,
+            "tasks_provided": true
+          },
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 63
+        },
+        {
+          "event_id": "fc1dd5338c7f4b3cad204578a50bd7b1",
+          "project_id": "d30edf7abb854ffa9f37ad931ab7caa6",
+          "session_id": "7bbcdca58417432b8ce5b1a8ee7118e4",
+          "run_id": "705f4ce64b1749eb9530d41dc740dd03",
+          "seq": 10,
+          "event_type": "SCHEDULE_CHECKED",
+          "stage": "schedule",
+          "timestamp": "2026-11-19T14:30:35.085591+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "required_minutes": 900,
+            "available_minutes": 900,
+            "shortage_minutes": 0,
+            "estimate_origin": "user",
+            "task_estimates": [
+              {
+                "task_id": "TD01",
+                "estimated_minutes": 180,
+                "dependency": []
+              },
+              {
+                "task_id": "TD02",
+                "estimated_minutes": 180,
+                "dependency": [
+                  "TD01"
+                ]
+              },
+              {
+                "task_id": "TD03",
+                "estimated_minutes": 120,
+                "dependency": [
+                  "TD02"
+                ]
+              },
+              {
+                "task_id": "TD04",
+                "estimated_minutes": 240,
+                "dependency": [
+                  "TD03"
+                ]
+              },
+              {
+                "task_id": "TD05",
+                "estimated_minutes": 180,
+                "dependency": [
+                  "TD04"
+                ]
+              }
+            ]
+          },
+          "decision_reason": "예상 소요시간 합계와 가용 슬롯 합계를 분 단위로 비교; 자동 범위 축소 없음",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 63
+        },
+        {
+          "event_id": "c6ab90fc56544cf094870aa312d514fc",
+          "project_id": "d30edf7abb854ffa9f37ad931ab7caa6",
+          "session_id": "7bbcdca58417432b8ce5b1a8ee7118e4",
+          "run_id": "705f4ce64b1749eb9530d41dc740dd03",
+          "seq": 11,
+          "event_type": "SCHEDULE_GENERATED",
+          "stage": "schedule",
+          "timestamp": "2026-11-19T14:30:35.098845+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "wbs_rows": 16
+          },
+          "decision_reason": "슬롯 밖·중복 없는 순차 배치와 기존 PlanIn 검증 완료",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 78
+        },
+        {
+          "event_id": "e67e7df8329a44819f925b66f4dba3d2",
+          "project_id": "d30edf7abb854ffa9f37ad931ab7caa6",
+          "session_id": "7bbcdca58417432b8ce5b1a8ee7118e4",
+          "run_id": "705f4ce64b1749eb9530d41dc740dd03",
+          "seq": 12,
+          "event_type": "RESPONSE_GENERATED",
+          "stage": "response",
+          "timestamp": "2026-11-19T14:30:35.106121+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "source_ids": [
+              "statistics:101:INH_1ES3A03_A01S",
+              "statistics:101:INH_1DA7015S"
+            ],
+            "execution_budget": {
+              "model_calls": 0,
+              "logical_tool_calls": 0,
+              "tool_executions": 0,
+              "retry_count": 0,
+              "stop_reason": null
+            },
+            "error_codes": []
+          },
+          "decision_reason": "조회 근거와 규칙 검사 결과를 바탕으로 최종 상태를 반환",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 78
+        },
+        {
+          "event_id": "d784a331b77d491abd4437788199de0f",
+          "project_id": "d30edf7abb854ffa9f37ad931ab7caa6",
+          "session_id": "7bbcdca58417432b8ce5b1a8ee7118e4",
+          "run_id": "705f4ce64b1749eb9530d41dc740dd03",
+          "seq": 13,
+          "event_type": "STAGE_EXIT",
+          "stage": "respond",
+          "timestamp": "2026-11-19T14:30:35.111158+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 31
+        },
+        {
+          "event_id": "40f1e19a91804e18b35901c1e1d8382e",
+          "project_id": "d30edf7abb854ffa9f37ad931ab7caa6",
+          "session_id": "7bbcdca58417432b8ce5b1a8ee7118e4",
+          "run_id": "705f4ce64b1749eb9530d41dc740dd03",
+          "seq": 14,
+          "event_type": "RUN_FINISHED",
+          "stage": "run",
+          "timestamp": "2026-11-19T14:30:35.116056+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "model_calls": 0,
+            "logical_tool_calls": 0,
+            "tool_executions": 0,
+            "retry_count": 0,
+            "stop_reason": null
+          },
+          "decision_reason": "Main Agent 실행 종료. Memory 저장은 API에서 이어서 처리",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 94
+        }
+      ],
+      "problems": [],
+      "complete": true
+    },
+    "saved_status": 201,
+    "saved_plan": {
+      "plan": {
+        "start_at": "2026-11-20T11:00:00+09:00",
+        "end_at": "2026-11-25T14:40:00+09:00",
+        "project_id": "d30edf7abb854ffa9f37ad931ab7caa6",
+        "title": "청년 고용 사전기획 사전기획",
+        "document": {
+          "title": "청년 고용 사전기획",
+          "overview": "청년 고용 관련 공공데이터를 교육용으로 기획하여 학습자들이 데이터의 구조와 트렌드를 빠르게 이해하도록 지원하는 교육용 프로토타입 제안.",
+          "problem_hypothesis": "청년 고용 데이터의 산재한 포맷과 지표 정의로 인해 교육 대상자가 데이터 해석에 어려움을 겪는다.",
+          "target_hypothesis": "교육 참가자들이 표의 구조를 이해하고 시각화를 통해 시점별 추세를 직관적으로 파악할 수 있다.",
+          "ideas": [
+            {
+              "idea_id": "I01",
+              "title": "청년 고용 데이터 비주얼 탐색 툴",
+              "description": "시군구/시도 단위의 고용률 데이터를 시각화하고 핵심 지표를 빠르게 파악하는 브라우저 기반 도구를 교육용으로 제공한다.",
+              "source_ids": [
+                "statistics:101:INH_1ES3A03_A01S",
+                "statistics:101:INH_1DA7015S"
+              ]
+            },
+            {
+              "idea_id": "I02",
+              "title": "데이터 정의 매핑 모듈",
+              "description": "연령대, 고용 정의 등 표의 핵심 용어를 매핑하고 용어 사전을 제공하여 데이터 해석의 일관성을 높인다.",
+              "source_ids": [
+                "statistics:101:INH_1ES3A03_A01S",
+                "statistics:101:INH_1DA7015S"
+              ]
+            },
+            {
+              "idea_id": "I03",
+              "title": "맞춤형 교육 콘텐츠 추천 대시보드",
+              "description": "학습자의 목표(예: 지역 정책 기획, 교육 커리큘럼 설계)에 따라 관련 지표와 예제를 자동 추천하는 대시보드를 제안한다.",
+              "source_ids": [
+                "statistics:101:INH_1ES3A03_A01S",
+                "statistics:101:INH_1DA7015S"
+              ]
+            }
+          ],
+          "selected_idea_id": "I01",
+          "selection_reason": "초기 교육효과를 가장 빠르게 반영할 수 있는 시각화 중심 도구로서 학습자 친화성이 높고, 두 표의 메타데이터를 한 화면에서 비교·해석하도록 구성하기 용이함.",
+          "requirements": [
+            {
+              "requirement_id": "FR-01",
+              "description": "학습자가 데이터 표의 정의를 이해하도록 용어 사전과 자동 맵핑을 제공한다.",
+              "priority": "높음",
+              "source_ids": [
+                "statistics:101:INH_1ES3A03_A01S",
+                "statistics:101:INH_1DA7015S"
+              ],
+              "acceptance": "용어 매핑 기능이 교육용 Demo에 작동하며, 예시 데이터에 대해 자동 매핑이 정상적으로 표시된다."
+            },
+            {
+              "requirement_id": "FR-02",
+              "description": "데이터 시각화 도구가 기본 차트(라인, 바, 맵)로 제공되며, 교육용 튜토리얼과 예제가 함께 제공된다.",
+              "priority": "높음",
+              "source_ids": [
+                "statistics:101:INH_1ES3A03_A01S",
+                "statistics:101:INH_1DA7015S"
+              ],
+              "acceptance": "튜토리얼 따라하기로 3개 차트를 완성하고, 학습자는 차트를 해석하는 간단한 질문에 올바르게 답한다."
+            },
+            {
+              "requirement_id": "NFR-01",
+              "description": "응답 속도는 2초 이내로 유지되며, 기본 기능은 오프라인에서도 샘플 데이터로 작동한다.",
+              "priority": "중간",
+              "source_ids": [
+                "statistics:101:INH_1ES3A03_A01S",
+                "statistics:101:INH_1DA7015S"
+              ],
+              "acceptance": "데모 페이지 로딩 및 차트 렌더링 시간이 2초 이내로 측정된다."
+            },
+            {
+              "requirement_id": "NFR-02",
+              "description": "데이터 프라이버시 및 저작권 준수를 위한 샘플 데이터 사용 및 비식별화된 교육용 데이터 세트를 제공한다.",
+              "priority": "중간",
+              "source_ids": [
+                "statistics:101:INH_1ES3A03_A01S",
+                "statistics:101:INH_1DA7015S"
+              ],
+              "acceptance": "교육용 데이터 세트가 비식별화되어 있으며, 학습 중 개인 식별 가능 정보가 노출되지 않는다."
+            }
+          ],
+          "follow_up": [
+            "실제 학습자의 피드백을 통한 문제점 도출 및 문제 정의 재정의",
+            "데이터 정의 매핑 모듈의 용어 해석 정확성 검증 및 보완"
+          ],
+          "source_ids": [
+            "statistics:101:INH_1DA7015S",
+            "statistics:101:INH_1ES3A03_A01S"
+          ],
+          "scope": "교육용 부분 기획 초안과 사전기획 예상 일정",
+          "user_confirmed": false,
+          "schedule_basis": {
+            "estimate_origin": "user",
+            "required_minutes": 900
+          }
+        },
+        "sources": [
+          {
+            "org_id": "101",
+            "table_id": "INH_1ES3A03_A01S",
+            "title": "청년고용률(시/군/구)",
+            "agency": "국가데이터처",
+            "period_start": "2013",
+            "period_end": "2026",
+            "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1ES3A03_A01S",
+            "contents": "행정구역별 연령별 고용률 (%) 인천 미추홀구 대전 중구 대전 유성구 울산 동구 평택시 오산시 화성시 연천군 삼척시 철원군 인제군 옥천군 음성군 서천군 익산시 남원시 진안군 여수시 구미시 영주시 상주시 경산시 칠곡군 통영시 남해군 거창군 제주시 서울 종로구 서울 강동구 부산 영도구 부산 부산진구 부산 강서구 인천 중구 광주 동구 광주 남구 대전 대덕구 울산 북구 의정부시 이천시 양평군 강릉시 진천군 괴산군 아산시 서산시 임실군 부안군 광양시 장흥군 포항시 문경시 고령군 밀양시 ...",
+            "limitations": [
+              "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+              "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+            ],
+            "source_id": "statistics:101:INH_1ES3A03_A01S",
+            "kind": "statistics",
+            "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+          },
+          {
+            "org_id": "101",
+            "table_id": "INH_1DA7015S",
+            "title": "청년고용률(시도)",
+            "agency": "국가데이터처",
+            "period_start": "1999",
+            "period_end": "2026",
+            "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1DA7015S",
+            "contents": "시도별 연령계층별 고용률 전라남도 강원특별자치도 제주특별자치도 서울특별시 대구광역시 부산광역시 경기도 충청북도 전북특별자치도 세종특별자치시 계 전남광주통합특별시 인천광역시 울산광역시 대전광역시 충청남도 경상북도 경상남도 광주광역시 15 - 29세",
+            "limitations": [
+              "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+              "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+            ],
+            "source_id": "statistics:101:INH_1DA7015S",
+            "kind": "statistics",
+            "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+          }
+        ],
+        "wbs": [
+          {
+            "start_at": "2026-11-20T11:00:00+09:00",
+            "end_at": "2026-11-20T12:20:00+09:00",
+            "task_id": "TD01__S01",
+            "phase": "문제 정의",
+            "task_name": "문제 정의 및 성공 기준 수립 (1/3)",
+            "estimated_minutes": 80,
+            "dependency": [],
+            "deliverable": "문제 정의서 초안 및 성공 기준 목록",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-20T13:30:00+09:00",
+            "end_at": "2026-11-20T14:40:00+09:00",
+            "task_id": "TD01__S02",
+            "phase": "문제 정의",
+            "task_name": "문제 정의 및 성공 기준 수립 (2/3)",
+            "estimated_minutes": 70,
+            "dependency": [
+              "TD01__S01"
+            ],
+            "deliverable": "문제 정의서 초안 및 성공 기준 목록",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-21T11:00:00+09:00",
+            "end_at": "2026-11-21T11:30:00+09:00",
+            "task_id": "TD01__S03",
+            "phase": "문제 정의",
+            "task_name": "문제 정의 및 성공 기준 수립 (3/3)",
+            "estimated_minutes": 30,
+            "dependency": [
+              "TD01__S02"
+            ],
+            "deliverable": "문제 정의서 초안 및 성공 기준 목록",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-21T11:30:00+09:00",
+            "end_at": "2026-11-21T12:20:00+09:00",
+            "task_id": "TD02__S01",
+            "phase": "자료 조사",
+            "task_name": "관련 데이터 소스 및 현행 초안 분석 (1/3)",
+            "estimated_minutes": 50,
+            "dependency": [
+              "TD01__S03"
+            ],
+            "deliverable": "참고 데이터 목록과 메타데이터 요약",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-21T13:30:00+09:00",
+            "end_at": "2026-11-21T14:40:00+09:00",
+            "task_id": "TD02__S02",
+            "phase": "자료 조사",
+            "task_name": "관련 데이터 소스 및 현행 초안 분석 (2/3)",
+            "estimated_minutes": 70,
+            "dependency": [
+              "TD02__S01"
+            ],
+            "deliverable": "참고 데이터 목록과 메타데이터 요약",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-22T11:00:00+09:00",
+            "end_at": "2026-11-22T12:00:00+09:00",
+            "task_id": "TD02__S03",
+            "phase": "자료 조사",
+            "task_name": "관련 데이터 소스 및 현행 초안 분석 (3/3)",
+            "estimated_minutes": 60,
+            "dependency": [
+              "TD02__S02"
+            ],
+            "deliverable": "참고 데이터 목록과 메타데이터 요약",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-22T12:00:00+09:00",
+            "end_at": "2026-11-22T12:20:00+09:00",
+            "task_id": "TD03__S01",
+            "phase": "아이디어 비교·선정",
+            "task_name": "아이디어 후보 비교 및 선정 (1/3)",
+            "estimated_minutes": 20,
+            "dependency": [
+              "TD02__S03"
+            ],
+            "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-22T13:30:00+09:00",
+            "end_at": "2026-11-22T14:40:00+09:00",
+            "task_id": "TD03__S02",
+            "phase": "아이디어 비교·선정",
+            "task_name": "아이디어 후보 비교 및 선정 (2/3)",
+            "estimated_minutes": 70,
+            "dependency": [
+              "TD03__S01"
+            ],
+            "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-23T11:00:00+09:00",
+            "end_at": "2026-11-23T11:30:00+09:00",
+            "task_id": "TD03__S03",
+            "phase": "아이디어 비교·선정",
+            "task_name": "아이디어 후보 비교 및 선정 (3/3)",
+            "estimated_minutes": 30,
+            "dependency": [
+              "TD03__S02"
+            ],
+            "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-23T11:30:00+09:00",
+            "end_at": "2026-11-23T12:20:00+09:00",
+            "task_id": "TD04__S01",
+            "phase": "요구사항 작성",
+            "task_name": "교육용 기획 요소 상세 요구사항 작성 (1/4)",
+            "estimated_minutes": 50,
+            "dependency": [
+              "TD03__S03"
+            ],
+            "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-23T13:30:00+09:00",
+            "end_at": "2026-11-23T14:40:00+09:00",
+            "task_id": "TD04__S02",
+            "phase": "요구사항 작성",
+            "task_name": "교육용 기획 요소 상세 요구사항 작성 (2/4)",
+            "estimated_minutes": 70,
+            "dependency": [
+              "TD04__S01"
+            ],
+            "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-24T11:00:00+09:00",
+            "end_at": "2026-11-24T12:20:00+09:00",
+            "task_id": "TD04__S03",
+            "phase": "요구사항 작성",
+            "task_name": "교육용 기획 요소 상세 요구사항 작성 (3/4)",
+            "estimated_minutes": 80,
+            "dependency": [
+              "TD04__S02"
+            ],
+            "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-24T13:30:00+09:00",
+            "end_at": "2026-11-24T14:10:00+09:00",
+            "task_id": "TD04__S04",
+            "phase": "요구사항 작성",
+            "task_name": "교육용 기획 요소 상세 요구사항 작성 (4/4)",
+            "estimated_minutes": 40,
+            "dependency": [
+              "TD04__S03"
+            ],
+            "deliverable": "FR/NFR 목록 및 검증 기준 정리",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-24T14:10:00+09:00",
+            "end_at": "2026-11-24T14:40:00+09:00",
+            "task_id": "TD05__S01",
+            "phase": "기획 검증",
+            "task_name": "사전 기획 검증 및 피드백 반영 (1/3)",
+            "estimated_minutes": 30,
+            "dependency": [
+              "TD04__S04"
+            ],
+            "deliverable": "기획 검증 결과 보고서 및 개선 사항",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-25T11:00:00+09:00",
+            "end_at": "2026-11-25T12:20:00+09:00",
+            "task_id": "TD05__S02",
+            "phase": "기획 검증",
+            "task_name": "사전 기획 검증 및 피드백 반영 (2/3)",
+            "estimated_minutes": 80,
+            "dependency": [
+              "TD05__S01"
+            ],
+            "deliverable": "기획 검증 결과 보고서 및 개선 사항",
+            "status": "예정"
+          },
+          {
+            "start_at": "2026-11-25T13:30:00+09:00",
+            "end_at": "2026-11-25T14:40:00+09:00",
+            "task_id": "TD05__S03",
+            "phase": "기획 검증",
+            "task_name": "사전 기획 검증 및 피드백 반영 (3/3)",
+            "estimated_minutes": 70,
+            "dependency": [
+              "TD05__S02"
+            ],
+            "deliverable": "기획 검증 결과 보고서 및 개선 사항",
+            "status": "예정"
+          }
+        ],
+        "plan_id": "34e46d9354b5436681830bf5a1165d2c",
+        "created_at": "2026-11-19T14:30:35.132790+09:00",
+        "updated_at": "2026-11-19T14:30:35.132790+09:00"
+      },
+      "overlap_warnings": []
+    },
+    "shortage_result": {
+      "run_id": "bfd5642fdc354601a9ee56e37525ab34",
+      "project_id": "d30edf7abb854ffa9f37ad931ab7caa6",
+      "session_id": "7bbcdca58417432b8ce5b1a8ee7118e4",
+      "status": "partial",
+      "response": "사전기획 예상 900분, 가용 5분으로 895분이 부족합니다. 가용 시간이나 작업 범위를 검토해 주세요.",
+      "sources": [
+        {
+          "org_id": "101",
+          "table_id": "INH_1ES3A03_A01S",
+          "title": "청년고용률(시/군/구)",
+          "agency": "국가데이터처",
+          "period_start": "2013",
+          "period_end": "2026",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1ES3A03_A01S",
+          "contents": "행정구역별 연령별 고용률 (%) 인천 미추홀구 대전 중구 대전 유성구 울산 동구 평택시 오산시 화성시 연천군 삼척시 철원군 인제군 옥천군 음성군 서천군 익산시 남원시 진안군 여수시 구미시 영주시 상주시 경산시 칠곡군 통영시 남해군 거창군 제주시 서울 종로구 서울 강동구 부산 영도구 부산 부산진구 부산 강서구 인천 중구 광주 동구 광주 남구 대전 대덕구 울산 북구 의정부시 이천시 양평군 강릉시 진천군 괴산군 아산시 서산시 임실군 부안군 광양시 장흥군 포항시 문경시 고령군 밀양시 ...",
+          "limitations": [
+            "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+            "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+          ],
+          "source_id": "statistics:101:INH_1ES3A03_A01S",
+          "kind": "statistics",
+          "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+        },
+        {
+          "org_id": "101",
+          "table_id": "INH_1DA7015S",
+          "title": "청년고용률(시도)",
+          "agency": "국가데이터처",
+          "period_start": "1999",
+          "period_end": "2026",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1DA7015S",
+          "contents": "시도별 연령계층별 고용률 전라남도 강원특별자치도 제주특별자치도 서울특별시 대구광역시 부산광역시 경기도 충청북도 전북특별자치도 세종특별자치시 계 전남광주통합특별시 인천광역시 울산광역시 대전광역시 충청남도 경상북도 경상남도 광주광역시 15 - 29세",
+          "limitations": [
+            "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+            "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+          ],
+          "source_id": "statistics:101:INH_1DA7015S",
+          "kind": "statistics",
+          "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+        }
+      ],
+      "tool_results": [],
+      "trace": [
+        {
+          "step": 1,
+          "stage": "analysis",
+          "replan_index": 0,
+          "constraints": {
+            "minimum_counts": {
+              "statistics": 2,
+              "public_services": 0,
+              "research": 0
+            },
+            "date_from": null,
+            "date_to": null,
+            "required_terms": [
+              "청년",
+              "고용"
+            ],
+            "fixed_queries": {
+              "statistics": "청년 고용"
+            },
+            "require_research_detail": false
+          },
+          "intent": "schedule",
+          "memory_turns": 2,
+          "memory_sources": 2,
+          "unverified_conditions": [],
+          "scope": "명시적 폼 조건 검증; 자연어 전체 조건 추출 미구현"
+        },
+        {
+          "step": 2,
+          "stage": "judge",
+          "replan_index": 0,
+          "passed": true,
+          "valid_counts": {
+            "statistics": 2,
+            "public_services": 0,
+            "research": 0
+          },
+          "missing_counts": {
+            "statistics": 0,
+            "public_services": 0,
+            "research": 0
+          },
+          "evaluations": [
+            {
+              "source_id": "statistics:101:INH_1ES3A03_A01S",
+              "kind": "statistics",
+              "valid": true,
+              "date_status": "not_requested",
+              "reasons": []
+            },
+            {
+              "source_id": "statistics:101:INH_1DA7015S",
+              "kind": "statistics",
+              "valid": true,
+              "date_status": "not_requested",
+              "reasons": []
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "stage": "response",
+          "replan_index": 0
+        }
+      ],
+      "errors": [
+        {
+          "code": "WBS_TIME_SHORTAGE",
+          "safe_message": "사전기획 예상 900분, 가용 5분으로 895분이 부족합니다. 가용 시간이나 작업 범위를 검토해 주세요."
+        }
+      ],
+      "checks": {
+        "passed": true,
+        "requested_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "valid_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "missing_counts": {
+          "statistics": 0,
+          "public_services": 0,
+          "research": 0
+        },
+        "evaluations": [
+          {
+            "source_id": "statistics:101:INH_1ES3A03_A01S",
+            "kind": "statistics",
+            "valid": true,
+            "date_status": "not_requested",
+            "reasons": []
+          },
+          {
+            "source_id": "statistics:101:INH_1DA7015S",
+            "kind": "statistics",
+            "valid": true,
+            "date_status": "not_requested",
+            "reasons": []
+          }
+        ],
+        "scope": "ID/출처/문자열 필수 단어/기간/고유 건수",
+        "semantic_review_required": true,
+        "unverified_project_conditions": []
+      },
+      "constraints": {
+        "minimum_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "date_from": null,
+        "date_to": null,
+        "required_terms": [
+          "청년",
+          "고용"
+        ],
+        "fixed_queries": {
+          "statistics": "청년 고용"
+        },
+        "require_research_detail": false
+      },
+      "replan_count": 0,
+      "execution_budget": {
+        "model_calls": 0,
+        "logical_tool_calls": 0,
+        "tool_executions": 0,
+        "retry_count": 0,
+        "stop_reason": null
+      },
+      "memory": {
+        "loaded_turns": 2,
+        "loaded_sources": 2,
+        "saved": true
+      },
+      "logging": {
+        "status": "saved",
+        "published_events": 13,
+        "saved_events": 13,
+        "subscriber_failures": 0,
+        "error_code": null
+      },
+      "draft": null,
+      "schedule": {
+        "status": "insufficient_time",
+        "required_minutes": 900,
+        "available_minutes": 5,
+        "shortage_minutes": 895,
+        "unused_minutes": 0,
+        "estimate_origin": "user",
+        "estimates_are_provisional": true,
+        "scope": "1인 순차 사전기획 예상 일정; 개발 견적이 아님",
+        "task_estimates": [
+          {
+            "task_id": "TD01",
+            "phase": "문제 정의",
+            "task_name": "문제 정의 및 성공 기준 수립",
+            "estimated_minutes": 180,
+            "dependency": [],
+            "deliverable": "문제 정의서 초안 및 성공 기준 목록"
+          },
+          {
+            "task_id": "TD02",
+            "phase": "자료 조사",
+            "task_name": "관련 데이터 소스 및 현행 초안 분석",
+            "estimated_minutes": 180,
+            "dependency": [
+              "TD01"
+            ],
+            "deliverable": "참고 데이터 목록과 메타데이터 요약"
+          },
+          {
+            "task_id": "TD03",
+            "phase": "아이디어 비교·선정",
+            "task_name": "아이디어 후보 비교 및 선정",
+            "estimated_minutes": 120,
+            "dependency": [
+              "TD02"
+            ],
+            "deliverable": "선정 아이디어 I01의 선정 확정 및 선택 근거"
+          },
+          {
+            "task_id": "TD04",
+            "phase": "요구사항 작성",
+            "task_name": "교육용 기획 요소 상세 요구사항 작성",
+            "estimated_minutes": 240,
+            "dependency": [
+              "TD03"
+            ],
+            "deliverable": "FR/NFR 목록 및 검증 기준 정리"
+          },
+          {
+            "task_id": "TD05",
+            "phase": "기획 검증",
+            "task_name": "사전 기획 검증 및 피드백 반영",
+            "estimated_minutes": 180,
+            "dependency": [
+              "TD04"
+            ],
+            "deliverable": "기획 검증 결과 보고서 및 개선 사항"
+          }
+        ],
+        "daily_limit_minutes": 180,
+        "available_slots": [
+          {
+            "start_at": "2026-11-20T11:00:00+09:00",
+            "end_at": "2026-11-20T11:05:00+09:00"
+          }
+        ],
+        "wbs": [],
+        "plan_payload": null,
+        "next_action": "부족한 분만큼 가용 시간을 추가하거나, 작업 범위와 예상 소요시간을 검토해 다시 요청하세요."
+      }
+    },
+    "checks": {
+      "no_model_or_tool": true,
+      "all_rows_inside_slots": true,
+      "minutes_conserved": true,
+      "saved_and_fetched": true,
+      "shortage_exact": true,
+      "shortage_not_saved": true,
+      "shortage_no_model": true,
+      "log_complete": true
+    }
+  }
+]

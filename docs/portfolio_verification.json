@@ -1,0 +1,85 @@
+{
+  "checked_at": "2026-11-20T03:02:20.550Z",
+  "document": "README.portfolio.md",
+  "original_readme_sha256": "f624067a01217a0a5c16c429701f2f4fa0898bcf8799e80db38a2f3ab4acb2d5",
+  "original_readme_unchanged": true,
+  "sections": [
+    "1. 프로젝트 소개",
+    "2. 프로젝트 개요",
+    "3. 기획 배경 및 목적 — Problem & Solution",
+    "4. 주요 기능 및 서비스 화면",
+    "5. 기술 스택 및 선정 이유",
+    "6. 시스템 아키텍처",
+    "7. 서비스 설계",
+    "8. 프로젝트 디렉터리 구조",
+    "9. 팀 구성 및 역할",
+    "10. 협업 및 프로젝트 관리",
+    "11. 트러블 슈팅",
+    "12. 프로젝트 성과 및 회고",
+    "13. 설치 및 실행 방법"
+  ],
+  "markdown_rendered_to_html": true,
+  "html_tables": 11,
+  "mermaid_syntax_passed": 3,
+  "local_links_checked": 28,
+  "remote_links": [
+    "http://127.0.0.1:8000/",
+    "http://127.0.0.1:8000/docs",
+    "https://www.data.go.kr/data/15113968/openapi.do",
+    "https://kosis.kr/openapi/",
+    "https://www.kci.go.kr/kciportal/po/openapi/openApiKeyRequest.kci",
+    "https://gms.ssafy.io/"
+  ],
+  "fresh_capture": {
+    "file": "docs/images/03-chat.png",
+    "width": 2880,
+    "height": 2000,
+    "method": "Chrome DevTools Capture screenshot; CSS viewport1440x1000; DPR2",
+    "browser_chrome_and_pointer_included": false
+  },
+  "remaining": [
+    "Additional current-page screenshots",
+    "Existing README image replacement",
+    "Visual GitHub rendering confirmation"
+  ],
+  "blocker": "Computer Use ended because current browser URL could not be verified on Windows",
+  "remote_link_results": [
+    {
+      "url": "http://127.0.0.1:8000/",
+      "status": 200,
+      "entry_accessible": true
+    },
+    {
+      "url": "http://127.0.0.1:8000/docs",
+      "status": 200,
+      "entry_accessible": true
+    },
+    {
+      "url": "https://www.data.go.kr/data/15113968/openapi.do",
+      "status": 200,
+      "entry_accessible": true
+    },
+    {
+      "url": "https://kosis.kr/openapi/",
+      "status": 200,
+      "entry_accessible": true
+    },
+    {
+      "url": "https://www.kci.go.kr/kciportal/po/openapi/openApiKeyRequest.kci",
+      "status": 200,
+      "entry_accessible": true
+    },
+    {
+      "url": "https://gms.ssafy.io/",
+      "status": 200,
+      "entry_accessible": true
+    }
+  ],
+  "current_targeted_checks": {
+    "web_python_tests": 7,
+    "node_tests": 34,
+    "passed": 41,
+    "scope": "Static web/API regression and existing UI logic; no new GMS calls"
+  },
+  "svg_badges_valid": 6
+}

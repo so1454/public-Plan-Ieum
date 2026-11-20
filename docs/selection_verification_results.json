@@ -1,0 +1,1235 @@
+[
+  {
+    "recorded_at_kst": "2026-11-19T16:22:33.957872+09:00",
+    "scope": "Actual GMS regeneration with previously verified source metadata replayed into temporary SQLite; domain API calls blocked. No user DB changes or UI input.",
+    "selected_idea_id": "I02",
+    "result": {
+      "run_id": "3d636758c4b44dbd8bcf5d88964ddb24",
+      "project_id": "9bf42990f96148f49ab4115fde38f636",
+      "session_id": "4813f9621dbf4ed2898de3632246fcd6",
+      "status": "partial",
+      "response": "초안 생성 응답을 받지 못했습니다. 기존 자료는 유지됩니다.",
+      "sources": [
+        {
+          "org_id": "101",
+          "table_id": "INH_1ES3A03_A01S",
+          "title": "청년고용률(시/군/구)",
+          "agency": "국가데이터처",
+          "period_start": "2013",
+          "period_end": "2026",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1ES3A03_A01S",
+          "contents": "행정구역별 연령별 고용률 (%) 인천 미추홀구 대전 중구 대전 유성구 울산 동구 평택시 오산시 화성시 연천군 삼척시 철원군 인제군 옥천군 음성군 서천군 익산시 남원시 진안군 여수시 구미시 영주시 상주시 경산시 칠곡군 통영시 남해군 거창군 제주시 서울 종로구 서울 강동구 부산 영도구 부산 부산진구 부산 강서구 인천 중구 광주 동구 광주 남구 대전 대덕구 울산 북구 의정부시 이천시 양평군 강릉시 진천군 괴산군 아산시 서산시 임실군 부안군 광양시 장흥군 포항시 문경시 고령군 밀양시 ...",
+          "limitations": [
+            "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+            "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+          ],
+          "source_id": "statistics:101:INH_1ES3A03_A01S",
+          "kind": "statistics",
+          "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+        },
+        {
+          "org_id": "101",
+          "table_id": "INH_1DA7015S",
+          "title": "청년고용률(시도)",
+          "agency": "국가데이터처",
+          "period_start": "1999",
+          "period_end": "2026",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1DA7015S",
+          "contents": "시도별 연령계층별 고용률 전라남도 강원특별자치도 제주특별자치도 서울특별시 대구광역시 부산광역시 경기도 충청북도 전북특별자치도 세종특별자치시 계 전남광주통합특별시 인천광역시 울산광역시 대전광역시 충청남도 경상북도 경상남도 광주광역시 15 - 29세",
+          "limitations": [
+            "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+            "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+          ],
+          "source_id": "statistics:101:INH_1DA7015S",
+          "kind": "statistics",
+          "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+        }
+      ],
+      "tool_results": [],
+      "trace": [
+        {
+          "step": 1,
+          "stage": "analysis",
+          "replan_index": 0,
+          "constraints": {
+            "minimum_counts": {
+              "statistics": 2,
+              "public_services": 0,
+              "research": 0
+            },
+            "date_from": null,
+            "date_to": null,
+            "required_terms": [
+              "청년",
+              "고용"
+            ],
+            "fixed_queries": {
+              "statistics": "청년 고용"
+            },
+            "require_research_detail": false
+          },
+          "intent": "draft",
+          "memory_turns": 1,
+          "memory_sources": 2,
+          "unverified_conditions": [],
+          "request_analysis": {
+            "enabled": false,
+            "status": "not_requested",
+            "extracted_changes": {},
+            "questions": [],
+            "unverified": [],
+            "form_fields": []
+          },
+          "scope": "지원하는 자연어 명시 조건/폼 검증. 의미·지역·자격의 실제 적합성은 별도"
+        },
+        {
+          "step": 2,
+          "stage": "judge",
+          "replan_index": 0,
+          "passed": true,
+          "valid_counts": {
+            "statistics": 2,
+            "public_services": 0,
+            "research": 0
+          },
+          "missing_counts": {
+            "statistics": 0,
+            "public_services": 0,
+            "research": 0
+          },
+          "evaluations": [
+            {
+              "source_id": "statistics:101:INH_1ES3A03_A01S",
+              "kind": "statistics",
+              "valid": true,
+              "date_status": "not_requested",
+              "reasons": []
+            },
+            {
+              "source_id": "statistics:101:INH_1DA7015S",
+              "kind": "statistics",
+              "valid": true,
+              "date_status": "not_requested",
+              "reasons": []
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "stage": "response",
+          "replan_index": 0
+        }
+      ],
+      "errors": [
+        {
+          "code": "GMS_CONNECTION_ERROR",
+          "safe_message": "모델에 연결하지 못했습니다."
+        }
+      ],
+      "checks": {
+        "passed": true,
+        "requested_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "valid_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "missing_counts": {
+          "statistics": 0,
+          "public_services": 0,
+          "research": 0
+        },
+        "evaluations": [
+          {
+            "source_id": "statistics:101:INH_1ES3A03_A01S",
+            "kind": "statistics",
+            "valid": true,
+            "date_status": "not_requested",
+            "reasons": []
+          },
+          {
+            "source_id": "statistics:101:INH_1DA7015S",
+            "kind": "statistics",
+            "valid": true,
+            "date_status": "not_requested",
+            "reasons": []
+          }
+        ],
+        "scope": "ID/출처/문자열 필수 단어/기간/고유 건수",
+        "semantic_review_required": true,
+        "unverified_project_conditions": []
+      },
+      "constraints": {
+        "minimum_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "date_from": null,
+        "date_to": null,
+        "required_terms": [
+          "청년",
+          "고용"
+        ],
+        "fixed_queries": {
+          "statistics": "청년 고용"
+        },
+        "require_research_detail": false
+      },
+      "replan_count": 0,
+      "execution_budget": {
+        "model_calls": 1,
+        "logical_tool_calls": 0,
+        "tool_executions": 0,
+        "retry_count": 0,
+        "stop_reason": "model_error"
+      },
+      "memory": {
+        "loaded_turns": 1,
+        "loaded_sources": 2,
+        "saved": false
+      },
+      "logging": {
+        "status": "saved",
+        "published_events": 14,
+        "saved_events": 14,
+        "subscriber_failures": 0,
+        "error_code": null
+      },
+      "draft": null,
+      "schedule": null,
+      "request_analysis": {
+        "enabled": false,
+        "status": "not_requested",
+        "extracted_changes": {},
+        "questions": [],
+        "unverified": [],
+        "form_fields": []
+      }
+    },
+    "log": {
+      "run_id": "3d636758c4b44dbd8bcf5d88964ddb24",
+      "project_id": "9bf42990f96148f49ab4115fde38f636",
+      "session_id": "4813f9621dbf4ed2898de3632246fcd6",
+      "status": "partial",
+      "created_at": "2026-11-19T16:22:33.851065+09:00",
+      "finished_at": "2026-11-19T16:22:33.944407+09:00",
+      "elapsed_ms": 94,
+      "event_count": 14,
+      "events": [
+        {
+          "event_id": "b3d8bc57b0b841a99790b2fd53c0f8f2",
+          "project_id": "9bf42990f96148f49ab4115fde38f636",
+          "session_id": "4813f9621dbf4ed2898de3632246fcd6",
+          "run_id": "3d636758c4b44dbd8bcf5d88964ddb24",
+          "seq": 1,
+          "event_type": "REQUEST_RECEIVED",
+          "stage": "request",
+          "timestamp": "2026-11-19T16:22:33.851065+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": {
+            "message_length": 51,
+            "intent": "draft"
+          },
+          "output_summary": null,
+          "decision_reason": "요청 원문 대신 길이만 기록",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "event_id": "6a2452facc3048f08a16f1708ba1d3cc",
+          "project_id": "9bf42990f96148f49ab4115fde38f636",
+          "session_id": "4813f9621dbf4ed2898de3632246fcd6",
+          "run_id": "3d636758c4b44dbd8bcf5d88964ddb24",
+          "seq": 2,
+          "event_type": "STAGE_ENTER",
+          "stage": "analysis",
+          "timestamp": "2026-11-19T16:22:33.864567+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 16
+        },
+        {
+          "event_id": "9d7daea8564b49a4a055870f50ba17eb",
+          "project_id": "9bf42990f96148f49ab4115fde38f636",
+          "session_id": "4813f9621dbf4ed2898de3632246fcd6",
+          "run_id": "3d636758c4b44dbd8bcf5d88964ddb24",
+          "seq": 3,
+          "event_type": "INTENT_ANALYZED",
+          "stage": "analysis",
+          "timestamp": "2026-11-19T16:22:33.869674+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "constraints": {
+              "minimum_counts": {
+                "statistics": 2,
+                "public_services": 0,
+                "research": 0
+              },
+              "date_from": null,
+              "date_to": null,
+              "required_terms": [
+                "청년",
+                "고용"
+              ],
+              "fixed_queries": {
+                "statistics": "청년 고용"
+              },
+              "require_research_detail": false
+            },
+            "intent": "draft",
+            "memory_turns": 1,
+            "memory_sources": 2,
+            "unverified_conditions": [],
+            "request_analysis": {
+              "enabled": false,
+              "status": "not_requested",
+              "extracted_changes": {},
+              "questions": [],
+              "unverified": [],
+              "form_fields": []
+            },
+            "scope": "지원하는 자연어 명시 조건/폼 검증. 의미·지역·자격의 실제 적합성은 별도"
+          },
+          "decision_reason": "지원하는 명시 조건과 Memory를 확인함. 의미적 적합성·지역·자격은 별도 검토",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 16
+        },
+        {
+          "event_id": "d6962836581f45eb9a1823954f2237ca",
+          "project_id": "9bf42990f96148f49ab4115fde38f636",
+          "session_id": "4813f9621dbf4ed2898de3632246fcd6",
+          "run_id": "3d636758c4b44dbd8bcf5d88964ddb24",
+          "seq": 4,
+          "event_type": "STAGE_EXIT",
+          "stage": "analysis",
+          "timestamp": "2026-11-19T16:22:33.874358+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 16
+        },
+        {
+          "event_id": "8d77bce662234ba39f52bc65f2214def",
+          "project_id": "9bf42990f96148f49ab4115fde38f636",
+          "session_id": "4813f9621dbf4ed2898de3632246fcd6",
+          "run_id": "3d636758c4b44dbd8bcf5d88964ddb24",
+          "seq": 5,
+          "event_type": "STAGE_ENTER",
+          "stage": "judge",
+          "timestamp": "2026-11-19T16:22:33.879418+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 32
+        },
+        {
+          "event_id": "550ef908942a4591a731eb3eb761ccb4",
+          "project_id": "9bf42990f96148f49ab4115fde38f636",
+          "session_id": "4813f9621dbf4ed2898de3632246fcd6",
+          "run_id": "3d636758c4b44dbd8bcf5d88964ddb24",
+          "seq": 6,
+          "event_type": "CONSTRAINT_CHECKED",
+          "stage": "judge",
+          "timestamp": "2026-11-19T16:22:33.884109+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "passed": true,
+            "valid_counts": {
+              "statistics": 2,
+              "public_services": 0,
+              "research": 0
+            },
+            "missing_counts": {
+              "statistics": 0,
+              "public_services": 0,
+              "research": 0
+            },
+            "evaluations": [
+              {
+                "source_id": "statistics:101:INH_1ES3A03_A01S",
+                "kind": "statistics",
+                "valid": true,
+                "date_status": "not_requested",
+                "reasons": []
+              },
+              {
+                "source_id": "statistics:101:INH_1DA7015S",
+                "kind": "statistics",
+                "valid": true,
+                "date_status": "not_requested",
+                "reasons": []
+              }
+            ]
+          },
+          "decision_reason": "출처·고유 개수·문자열·기간 규칙 검사. 의미적 관련성은 별도 검토",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 32
+        },
+        {
+          "event_id": "2d46062dd00a4fd8a68044a10823de0d",
+          "project_id": "9bf42990f96148f49ab4115fde38f636",
+          "session_id": "4813f9621dbf4ed2898de3632246fcd6",
+          "run_id": "3d636758c4b44dbd8bcf5d88964ddb24",
+          "seq": 7,
+          "event_type": "STAGE_EXIT",
+          "stage": "judge",
+          "timestamp": "2026-11-19T16:22:33.884109+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "event_id": "911861802bf640d28fb746f835ebc4b6",
+          "project_id": "9bf42990f96148f49ab4115fde38f636",
+          "session_id": "4813f9621dbf4ed2898de3632246fcd6",
+          "run_id": "3d636758c4b44dbd8bcf5d88964ddb24",
+          "seq": 8,
+          "event_type": "STAGE_ENTER",
+          "stage": "respond",
+          "timestamp": "2026-11-19T16:22:33.896367+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 47
+        },
+        {
+          "event_id": "5299ee360573461a826adee61ccc88fb",
+          "project_id": "9bf42990f96148f49ab4115fde38f636",
+          "session_id": "4813f9621dbf4ed2898de3632246fcd6",
+          "run_id": "3d636758c4b44dbd8bcf5d88964ddb24",
+          "seq": 9,
+          "event_type": "DRAFT_STARTED",
+          "stage": "draft",
+          "timestamp": "2026-11-19T16:22:33.901367+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": {
+            "source_count": 2
+          },
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 47
+        },
+        {
+          "event_id": "ef4ed1770e1040b39207742031626708",
+          "project_id": "9bf42990f96148f49ab4115fde38f636",
+          "session_id": "4813f9621dbf4ed2898de3632246fcd6",
+          "run_id": "3d636758c4b44dbd8bcf5d88964ddb24",
+          "seq": 10,
+          "event_type": "MODEL_FAILED",
+          "stage": "model",
+          "timestamp": "2026-11-19T16:22:33.928394+09:00",
+          "status": "failed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": "모델에 연결하지 못했습니다.",
+          "error_code": "GMS_CONNECTION_ERROR",
+          "replan_index": 0,
+          "elapsed_ms": 78
+        },
+        {
+          "event_id": "ba922b0f9d3c47e0bbc6b9968231bb10",
+          "project_id": "9bf42990f96148f49ab4115fde38f636",
+          "session_id": "4813f9621dbf4ed2898de3632246fcd6",
+          "run_id": "3d636758c4b44dbd8bcf5d88964ddb24",
+          "seq": 11,
+          "event_type": "DRAFT_FAILED",
+          "stage": "draft",
+          "timestamp": "2026-11-19T16:22:33.933894+09:00",
+          "status": "failed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "source_ids": []
+          },
+          "decision_reason": "부분 초안 형식·실제 출처 ID 검사. 의미적 사실 검증은 별도",
+          "error_code": "GMS_CONNECTION_ERROR",
+          "replan_index": 0,
+          "elapsed_ms": 78
+        },
+        {
+          "event_id": "ad0a2b3fa694486293f7e739a72242bf",
+          "project_id": "9bf42990f96148f49ab4115fde38f636",
+          "session_id": "4813f9621dbf4ed2898de3632246fcd6",
+          "run_id": "3d636758c4b44dbd8bcf5d88964ddb24",
+          "seq": 12,
+          "event_type": "RESPONSE_GENERATED",
+          "stage": "response",
+          "timestamp": "2026-11-19T16:22:33.938509+09:00",
+          "status": "partial",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "source_ids": [
+              "statistics:101:INH_1ES3A03_A01S",
+              "statistics:101:INH_1DA7015S"
+            ],
+            "execution_budget": {
+              "model_calls": 1,
+              "logical_tool_calls": 0,
+              "tool_executions": 0,
+              "retry_count": 0,
+              "stop_reason": "model_error"
+            },
+            "error_codes": [
+              "GMS_CONNECTION_ERROR"
+            ]
+          },
+          "decision_reason": "조회 근거와 규칙 검사 결과를 바탕으로 최종 상태를 반환",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 94
+        },
+        {
+          "event_id": "ea08324398654a5f89e658fa657348a6",
+          "project_id": "9bf42990f96148f49ab4115fde38f636",
+          "session_id": "4813f9621dbf4ed2898de3632246fcd6",
+          "run_id": "3d636758c4b44dbd8bcf5d88964ddb24",
+          "seq": 13,
+          "event_type": "STAGE_EXIT",
+          "stage": "respond",
+          "timestamp": "2026-11-19T16:22:33.943514+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 47
+        },
+        {
+          "event_id": "c4f75fee8f4c486e8e687e22bcf2d245",
+          "project_id": "9bf42990f96148f49ab4115fde38f636",
+          "session_id": "4813f9621dbf4ed2898de3632246fcd6",
+          "run_id": "3d636758c4b44dbd8bcf5d88964ddb24",
+          "seq": 14,
+          "event_type": "RUN_FINISHED",
+          "stage": "run",
+          "timestamp": "2026-11-19T16:22:33.944407+09:00",
+          "status": "partial",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "model_calls": 1,
+            "logical_tool_calls": 0,
+            "tool_executions": 0,
+            "retry_count": 0,
+            "stop_reason": "model_error"
+          },
+          "decision_reason": "Main Agent 실행 종료. Memory 저장은 API에서 이어서 처리",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 94
+        }
+      ],
+      "problems": [
+        {
+          "seq": 10,
+          "stage": "model",
+          "event_type": "MODEL_FAILED",
+          "error_code": "GMS_CONNECTION_ERROR",
+          "decision_reason": "모델에 연결하지 못했습니다."
+        },
+        {
+          "seq": 11,
+          "stage": "draft",
+          "event_type": "DRAFT_FAILED",
+          "error_code": "GMS_CONNECTION_ERROR",
+          "decision_reason": "부분 초안 형식·실제 출처 ID 검사. 의미적 사실 검증은 별도"
+        }
+      ],
+      "complete": true
+    },
+    "checks": {
+      "selection_saved": true,
+      "old_draft_needs_regeneration": true,
+      "no_new_domain_tool": true,
+      "log_complete": true
+    }
+  },
+  {
+    "recorded_at_kst": "2026-11-19T16:23:04.429059+09:00",
+    "scope": "Actual GMS regeneration with previously verified source metadata replayed into temporary SQLite; domain API calls blocked. No user DB changes or UI input.",
+    "selected_idea_id": "I02",
+    "result": {
+      "run_id": "1e3fd6ebf6b84b8392ab6011a281045c",
+      "project_id": "8715edc281524eae85fed45bf08f7776",
+      "session_id": "6354675eb8764be798b83a00823c89f5",
+      "status": "completed",
+      "response": "# 청년 고용 데이터 정의 매핑 모듈 초안\n\n\n\n> 교육용 부분 기획 초안 · AI 제안 · 사용자 미확정 · WBS 미생성\n\n> 출처 연결은 확인된 자료의 식별을 뜻하며, 문장의 사실성·관련성 검증을 뜻하지 않습니다.\n\n\n\n## 1. 사업 개요 — 제안\n\n청년 고용 데이터 표의 핵심 용어를 매핑하고 용어 사전을 제공하는 모듈을 개발하여 학습자 간 해석의 일관성과 이해도를 높이는 교육용 도구 초안\\.\n\n\n\n## 2. 문제와 대상 — 가설\n\n연령대, 고용 정의 등 표의 용어가 표준화되지 않아 학습자가 데이터 해석에 혼동을 겪는다\\. 용어 매핑이 없으면 비교·분석의 신뢰성이 저하된다\\.\n\n용어 매핑 모듈 도입 시 학습자 간 해석 차이가 감소하고, 교육용 콘텐츠의 이해도 및 활용도가 향상된다\\.\n\n\n\n## 3. 조회된 자료 — 메타데이터\n\n- statistics:101:INH\\_1ES3A03\\_A01S · 청년고용률\\(시/군/구\\) · <http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1ES3A03_A01S>\n\n- statistics:101:INH\\_1DA7015S · 청년고용률\\(시도\\) · <http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1DA7015S>\n\n\n\n## 4. 아이디어 3종 — 제안\n\n### I01 청년 고용 데이터 비주얼 탐색 툴\n\n시군구/시도 단위의 고용률 데이터를 시각화하고 핵심 지표를 빠르게 파악하는 브라우저 기반 도구를 교육용으로 제공한다\\.\n\n참고 근거: statistics:101:INH\\_1ES3A03\\_A01S, statistics:101:INH\\_1DA7015S\n\n### I02 데이터 정의 매핑 모듈\n\n연령대, 고용 정의 등 표의 핵심 용어를 매핑하고 용어 사전을 제공하여 데이터 해석의 일관성을 높인다\\.\n\n참고 근거: statistics:101:INH\\_1ES3A03\\_A01S, statistics:101:INH\\_1DA7015S\n\n### I03 맞춤형 교육 콘텐츠 추천 대시보드\n\n학습자의 목표\\(예: 지역 정책 기획, 교육 커리큘럼 설계\\)에 따라 관련 지표와 예제를 자동 추천하는 대시보드를 제안한다\\.\n\n참고 근거: statistics:101:INH\\_1ES3A03\\_A01S, statistics:101:INH\\_1DA7015S\n\n\n\n초안 작성 기준: I02 — 기존 자료를 활용해 교육용 실습으로 구체화하기 쉬운 방향을 선택했습니다\\.\n\n\n\n사용자 선택 확정: I02 — 기존 자료를 활용해 교육용 실습으로 구체화하기 쉬운 방향을 선택했습니다\\.\n\n> 아이디어 선택만 확정했습니다. 문서의 사실성·요구사항·일정은 검토가 필요합니다.\n\n> 아래 요구사항은 선택안에 대한 AI 제안이며 사용자 승인 완료를 뜻하지 않습니다.\n\n\n\n## 5. 기능·비기능 요구사항 — 제안\n\n### FR\\-01 · 높음\n\n데이터 표의 핵심 용어를 자동으로 매핑하고 매핑 결과를 시각화한 용어 사전을 제공한다\\.\n\n검증 기준(제안): 학습 Demo에서 5개 용어에 대해 자동 매핑이 정상적으로 표시되고, 예시 데이터에 대해 매핑이 일관되게 수행됨\\.\n\n참고 근거: statistics:101:INH\\_1ES3A03\\_A01S, statistics:101:INH\\_1DA7015S\n\n### NFR\\-01 · 높음\n\n샘플 데이터에서 비식별화된 교육용 데이터 세트를 제공하고 용어 매핑 기능의 개인정보 이슈를 최소화한다\\.\n\n검증 기준(제안): 비식별화 데이터가 제공되고 테스트 시 개인 식별 가능 정보가 노출되지 않음\\.\n\n참고 근거: statistics:101:INH\\_1ES3A03\\_A01S, statistics:101:INH\\_1DA7015S\n\n\n\n## 6. 미확인 사항·후속 검토\n\n- 실제 통계 수치·연구 결론·인과관계·서비스 신청 자격은 이번 조회로 확인하지 않았습니다.\n\n- 예산·보안·개인정보·접근성·기술 타당성·최신 공식 지침 적합성은 추가 검토가 필요합니다.\n\n- 전체 기획서 목차, 서비스 비교, WBS·일정 계산과 계획 저장은 이번 초안에 포함하지 않았습니다.\n\n- 가설 검증: 용어 매핑 도구가 교육\\_demo에서 학습자 이해도 향상에 기여하는지 피드백 수집으로 확인\n\n- 자료의 의미적 관련성 검토: 두 표의 용어 정의 차이가 매핑에 어떤 영향을 주는지 분석\n\n- 용어 매핑의 정확성 평가: 전문가 검토를 통해 매핑 매핑 규칙과 매핑 결과의 일관성 점검\n\n- 학습자 피드백 수집: 초안 도구 사용 후 학습 난이도 변화와 활용 의사결정 영향 분석",
+      "sources": [
+        {
+          "org_id": "101",
+          "table_id": "INH_1ES3A03_A01S",
+          "title": "청년고용률(시/군/구)",
+          "agency": "국가데이터처",
+          "period_start": "2013",
+          "period_end": "2026",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1ES3A03_A01S",
+          "contents": "행정구역별 연령별 고용률 (%) 인천 미추홀구 대전 중구 대전 유성구 울산 동구 평택시 오산시 화성시 연천군 삼척시 철원군 인제군 옥천군 음성군 서천군 익산시 남원시 진안군 여수시 구미시 영주시 상주시 경산시 칠곡군 통영시 남해군 거창군 제주시 서울 종로구 서울 강동구 부산 영도구 부산 부산진구 부산 강서구 인천 중구 광주 동구 광주 남구 대전 대덕구 울산 북구 의정부시 이천시 양평군 강릉시 진천군 괴산군 아산시 서산시 임실군 부안군 광양시 장흥군 포항시 문경시 고령군 밀양시 ...",
+          "limitations": [
+            "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+            "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+          ],
+          "source_id": "statistics:101:INH_1ES3A03_A01S",
+          "kind": "statistics",
+          "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+        },
+        {
+          "org_id": "101",
+          "table_id": "INH_1DA7015S",
+          "title": "청년고용률(시도)",
+          "agency": "국가데이터처",
+          "period_start": "1999",
+          "period_end": "2026",
+          "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1DA7015S",
+          "contents": "시도별 연령계층별 고용률 전라남도 강원특별자치도 제주특별자치도 서울특별시 대구광역시 부산광역시 경기도 충청북도 전북특별자치도 세종특별자치시 계 전남광주통합특별시 인천광역시 울산광역시 대전광역시 충청남도 경상북도 경상남도 광주광역시 15 - 29세",
+          "limitations": [
+            "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+            "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+          ],
+          "source_id": "statistics:101:INH_1DA7015S",
+          "kind": "statistics",
+          "retrieved_at": "2026-11-19T13:14:13.109456+09:00"
+        }
+      ],
+      "tool_results": [],
+      "trace": [
+        {
+          "step": 1,
+          "stage": "analysis",
+          "replan_index": 0,
+          "constraints": {
+            "minimum_counts": {
+              "statistics": 2,
+              "public_services": 0,
+              "research": 0
+            },
+            "date_from": null,
+            "date_to": null,
+            "required_terms": [
+              "청년",
+              "고용"
+            ],
+            "fixed_queries": {
+              "statistics": "청년 고용"
+            },
+            "require_research_detail": false
+          },
+          "intent": "draft",
+          "memory_turns": 1,
+          "memory_sources": 2,
+          "unverified_conditions": [],
+          "request_analysis": {
+            "enabled": false,
+            "status": "not_requested",
+            "extracted_changes": {},
+            "questions": [],
+            "unverified": [],
+            "form_fields": []
+          },
+          "scope": "지원하는 자연어 명시 조건/폼 검증. 의미·지역·자격의 실제 적합성은 별도"
+        },
+        {
+          "step": 2,
+          "stage": "judge",
+          "replan_index": 0,
+          "passed": true,
+          "valid_counts": {
+            "statistics": 2,
+            "public_services": 0,
+            "research": 0
+          },
+          "missing_counts": {
+            "statistics": 0,
+            "public_services": 0,
+            "research": 0
+          },
+          "evaluations": [
+            {
+              "source_id": "statistics:101:INH_1ES3A03_A01S",
+              "kind": "statistics",
+              "valid": true,
+              "date_status": "not_requested",
+              "reasons": []
+            },
+            {
+              "source_id": "statistics:101:INH_1DA7015S",
+              "kind": "statistics",
+              "valid": true,
+              "date_status": "not_requested",
+              "reasons": []
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "stage": "response",
+          "replan_index": 0
+        }
+      ],
+      "errors": [],
+      "checks": {
+        "passed": true,
+        "requested_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "valid_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "missing_counts": {
+          "statistics": 0,
+          "public_services": 0,
+          "research": 0
+        },
+        "evaluations": [
+          {
+            "source_id": "statistics:101:INH_1ES3A03_A01S",
+            "kind": "statistics",
+            "valid": true,
+            "date_status": "not_requested",
+            "reasons": []
+          },
+          {
+            "source_id": "statistics:101:INH_1DA7015S",
+            "kind": "statistics",
+            "valid": true,
+            "date_status": "not_requested",
+            "reasons": []
+          }
+        ],
+        "scope": "ID/출처/문자열 필수 단어/기간/고유 건수",
+        "semantic_review_required": true,
+        "unverified_project_conditions": []
+      },
+      "constraints": {
+        "minimum_counts": {
+          "statistics": 2,
+          "public_services": 0,
+          "research": 0
+        },
+        "date_from": null,
+        "date_to": null,
+        "required_terms": [
+          "청년",
+          "고용"
+        ],
+        "fixed_queries": {
+          "statistics": "청년 고용"
+        },
+        "require_research_detail": false
+      },
+      "replan_count": 0,
+      "execution_budget": {
+        "model_calls": 1,
+        "logical_tool_calls": 0,
+        "tool_executions": 0,
+        "retry_count": 0,
+        "stop_reason": null
+      },
+      "memory": {
+        "loaded_turns": 1,
+        "loaded_sources": 2,
+        "saved": true
+      },
+      "logging": {
+        "status": "saved",
+        "published_events": 13,
+        "saved_events": 13,
+        "subscriber_failures": 0,
+        "error_code": null
+      },
+      "draft": {
+        "document": {
+          "title": "청년 고용 데이터 정의 매핑 모듈 초안",
+          "overview": "청년 고용 데이터 표의 핵심 용어를 매핑하고 용어 사전을 제공하는 모듈을 개발하여 학습자 간 해석의 일관성과 이해도를 높이는 교육용 도구 초안.",
+          "problem_hypothesis": "연령대, 고용 정의 등 표의 용어가 표준화되지 않아 학습자가 데이터 해석에 혼동을 겪는다. 용어 매핑이 없으면 비교·분석의 신뢰성이 저하된다.",
+          "target_hypothesis": "용어 매핑 모듈 도입 시 학습자 간 해석 차이가 감소하고, 교육용 콘텐츠의 이해도 및 활용도가 향상된다.",
+          "ideas": [
+            {
+              "idea_id": "I01",
+              "title": "청년 고용 데이터 비주얼 탐색 툴",
+              "description": "시군구/시도 단위의 고용률 데이터를 시각화하고 핵심 지표를 빠르게 파악하는 브라우저 기반 도구를 교육용으로 제공한다.",
+              "source_ids": [
+                "statistics:101:INH_1ES3A03_A01S",
+                "statistics:101:INH_1DA7015S"
+              ]
+            },
+            {
+              "idea_id": "I02",
+              "title": "데이터 정의 매핑 모듈",
+              "description": "연령대, 고용 정의 등 표의 핵심 용어를 매핑하고 용어 사전을 제공하여 데이터 해석의 일관성을 높인다.",
+              "source_ids": [
+                "statistics:101:INH_1ES3A03_A01S",
+                "statistics:101:INH_1DA7015S"
+              ]
+            },
+            {
+              "idea_id": "I03",
+              "title": "맞춤형 교육 콘텐츠 추천 대시보드",
+              "description": "학습자의 목표(예: 지역 정책 기획, 교육 커리큘럼 설계)에 따라 관련 지표와 예제를 자동 추천하는 대시보드를 제안한다.",
+              "source_ids": [
+                "statistics:101:INH_1ES3A03_A01S",
+                "statistics:101:INH_1DA7015S"
+              ]
+            }
+          ],
+          "selected_idea_id": "I02",
+          "selection_reason": "기존 자료를 활용해 교육용 실습으로 구체화하기 쉬운 방향을 선택했습니다.",
+          "requirements": [
+            {
+              "requirement_id": "FR-01",
+              "description": "데이터 표의 핵심 용어를 자동으로 매핑하고 매핑 결과를 시각화한 용어 사전을 제공한다.",
+              "priority": "높음",
+              "source_ids": [
+                "statistics:101:INH_1ES3A03_A01S",
+                "statistics:101:INH_1DA7015S"
+              ],
+              "acceptance": "학습 Demo에서 5개 용어에 대해 자동 매핑이 정상적으로 표시되고, 예시 데이터에 대해 매핑이 일관되게 수행됨."
+            },
+            {
+              "requirement_id": "NFR-01",
+              "description": "샘플 데이터에서 비식별화된 교육용 데이터 세트를 제공하고 용어 매핑 기능의 개인정보 이슈를 최소화한다.",
+              "priority": "높음",
+              "source_ids": [
+                "statistics:101:INH_1ES3A03_A01S",
+                "statistics:101:INH_1DA7015S"
+              ],
+              "acceptance": "비식별화 데이터가 제공되고 테스트 시 개인 식별 가능 정보가 노출되지 않음."
+            }
+          ],
+          "follow_up": [
+            "가설 검증: 용어 매핑 도구가 교육_demo에서 학습자 이해도 향상에 기여하는지 피드백 수집으로 확인",
+            "자료의 의미적 관련성 검토: 두 표의 용어 정의 차이가 매핑에 어떤 영향을 주는지 분석",
+            "용어 매핑의 정확성 평가: 전문가 검토를 통해 매핑 매핑 규칙과 매핑 결과의 일관성 점검",
+            "학습자 피드백 수집: 초안 도구 사용 후 학습 난이도 변화와 활용 의사결정 영향 분석"
+          ],
+          "source_ids": [
+            "statistics:101:INH_1DA7015S",
+            "statistics:101:INH_1ES3A03_A01S"
+          ]
+        },
+        "markdown": "# 청년 고용 데이터 정의 매핑 모듈 초안\n\n\n\n> 교육용 부분 기획 초안 · AI 제안 · 사용자 미확정 · WBS 미생성\n\n> 출처 연결은 확인된 자료의 식별을 뜻하며, 문장의 사실성·관련성 검증을 뜻하지 않습니다.\n\n\n\n## 1. 사업 개요 — 제안\n\n청년 고용 데이터 표의 핵심 용어를 매핑하고 용어 사전을 제공하는 모듈을 개발하여 학습자 간 해석의 일관성과 이해도를 높이는 교육용 도구 초안\\.\n\n\n\n## 2. 문제와 대상 — 가설\n\n연령대, 고용 정의 등 표의 용어가 표준화되지 않아 학습자가 데이터 해석에 혼동을 겪는다\\. 용어 매핑이 없으면 비교·분석의 신뢰성이 저하된다\\.\n\n용어 매핑 모듈 도입 시 학습자 간 해석 차이가 감소하고, 교육용 콘텐츠의 이해도 및 활용도가 향상된다\\.\n\n\n\n## 3. 조회된 자료 — 메타데이터\n\n- statistics:101:INH\\_1ES3A03\\_A01S · 청년고용률\\(시/군/구\\) · <http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1ES3A03_A01S>\n\n- statistics:101:INH\\_1DA7015S · 청년고용률\\(시도\\) · <http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1DA7015S>\n\n\n\n## 4. 아이디어 3종 — 제안\n\n### I01 청년 고용 데이터 비주얼 탐색 툴\n\n시군구/시도 단위의 고용률 데이터를 시각화하고 핵심 지표를 빠르게 파악하는 브라우저 기반 도구를 교육용으로 제공한다\\.\n\n참고 근거: statistics:101:INH\\_1ES3A03\\_A01S, statistics:101:INH\\_1DA7015S\n\n### I02 데이터 정의 매핑 모듈\n\n연령대, 고용 정의 등 표의 핵심 용어를 매핑하고 용어 사전을 제공하여 데이터 해석의 일관성을 높인다\\.\n\n참고 근거: statistics:101:INH\\_1ES3A03\\_A01S, statistics:101:INH\\_1DA7015S\n\n### I03 맞춤형 교육 콘텐츠 추천 대시보드\n\n학습자의 목표\\(예: 지역 정책 기획, 교육 커리큘럼 설계\\)에 따라 관련 지표와 예제를 자동 추천하는 대시보드를 제안한다\\.\n\n참고 근거: statistics:101:INH\\_1ES3A03\\_A01S, statistics:101:INH\\_1DA7015S\n\n\n\n초안 작성 기준: I02 — 기존 자료를 활용해 교육용 실습으로 구체화하기 쉬운 방향을 선택했습니다\\.\n\n\n\n사용자 선택 확정: I02 — 기존 자료를 활용해 교육용 실습으로 구체화하기 쉬운 방향을 선택했습니다\\.\n\n> 아이디어 선택만 확정했습니다. 문서의 사실성·요구사항·일정은 검토가 필요합니다.\n\n> 아래 요구사항은 선택안에 대한 AI 제안이며 사용자 승인 완료를 뜻하지 않습니다.\n\n\n\n## 5. 기능·비기능 요구사항 — 제안\n\n### FR\\-01 · 높음\n\n데이터 표의 핵심 용어를 자동으로 매핑하고 매핑 결과를 시각화한 용어 사전을 제공한다\\.\n\n검증 기준(제안): 학습 Demo에서 5개 용어에 대해 자동 매핑이 정상적으로 표시되고, 예시 데이터에 대해 매핑이 일관되게 수행됨\\.\n\n참고 근거: statistics:101:INH\\_1ES3A03\\_A01S, statistics:101:INH\\_1DA7015S\n\n### NFR\\-01 · 높음\n\n샘플 데이터에서 비식별화된 교육용 데이터 세트를 제공하고 용어 매핑 기능의 개인정보 이슈를 최소화한다\\.\n\n검증 기준(제안): 비식별화 데이터가 제공되고 테스트 시 개인 식별 가능 정보가 노출되지 않음\\.\n\n참고 근거: statistics:101:INH\\_1ES3A03\\_A01S, statistics:101:INH\\_1DA7015S\n\n\n\n## 6. 미확인 사항·후속 검토\n\n- 실제 통계 수치·연구 결론·인과관계·서비스 신청 자격은 이번 조회로 확인하지 않았습니다.\n\n- 예산·보안·개인정보·접근성·기술 타당성·최신 공식 지침 적합성은 추가 검토가 필요합니다.\n\n- 전체 기획서 목차, 서비스 비교, WBS·일정 계산과 계획 저장은 이번 초안에 포함하지 않았습니다.\n\n- 가설 검증: 용어 매핑 도구가 교육\\_demo에서 학습자 이해도 향상에 기여하는지 피드백 수집으로 확인\n\n- 자료의 의미적 관련성 검토: 두 표의 용어 정의 차이가 매핑에 어떤 영향을 주는지 분석\n\n- 용어 매핑의 정확성 평가: 전문가 검토를 통해 매핑 매핑 규칙과 매핑 결과의 일관성 점검\n\n- 학습자 피드백 수집: 초안 도구 사용 후 학습 난이도 변화와 활용 의사결정 영향 분석",
+        "source_ids": [
+          "statistics:101:INH_1DA7015S",
+          "statistics:101:INH_1ES3A03_A01S"
+        ],
+        "scope": "교육용 부분 초안; 사실성/의미 적합성/공식 양식 검증은 별도",
+        "user_confirmed": false,
+        "selection": {
+          "selected_idea_id": "I02",
+          "reason": "기존 자료를 활용해 교육용 실습으로 구체화하기 쉬운 방향을 선택했습니다.",
+          "selected_at": "2026-11-19T16:22:56.105951+09:00",
+          "origin_draft_run_id": "4d5def527223467faf56b523959c3ede"
+        },
+        "idea_selection_confirmed": true,
+        "selection_requires_regeneration": false,
+        "run_id": "1e3fd6ebf6b84b8392ab6011a281045c",
+        "constraints_passed": true
+      },
+      "schedule": null,
+      "request_analysis": {
+        "enabled": false,
+        "status": "not_requested",
+        "extracted_changes": {},
+        "questions": [],
+        "unverified": [],
+        "form_fields": []
+      }
+    },
+    "log": {
+      "run_id": "1e3fd6ebf6b84b8392ab6011a281045c",
+      "project_id": "8715edc281524eae85fed45bf08f7776",
+      "session_id": "6354675eb8764be798b83a00823c89f5",
+      "status": "completed",
+      "created_at": "2026-11-19T16:22:56.629561+09:00",
+      "finished_at": "2026-11-19T16:23:04.394712+09:00",
+      "elapsed_ms": 7765,
+      "event_count": 13,
+      "events": [
+        {
+          "event_id": "1801582c353d45bcb191759d93a94a9c",
+          "project_id": "8715edc281524eae85fed45bf08f7776",
+          "session_id": "6354675eb8764be798b83a00823c89f5",
+          "run_id": "1e3fd6ebf6b84b8392ab6011a281045c",
+          "seq": 1,
+          "event_type": "REQUEST_RECEIVED",
+          "stage": "request",
+          "timestamp": "2026-11-19T16:22:56.629561+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": {
+            "message_length": 51,
+            "intent": "draft"
+          },
+          "output_summary": null,
+          "decision_reason": "요청 원문 대신 길이만 기록",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "event_id": "eaa47ae64f464dee93393106f78523df",
+          "project_id": "8715edc281524eae85fed45bf08f7776",
+          "session_id": "6354675eb8764be798b83a00823c89f5",
+          "run_id": "1e3fd6ebf6b84b8392ab6011a281045c",
+          "seq": 2,
+          "event_type": "STAGE_ENTER",
+          "stage": "analysis",
+          "timestamp": "2026-11-19T16:22:56.665472+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 31
+        },
+        {
+          "event_id": "344ae64019724b59837c226c85e4a956",
+          "project_id": "8715edc281524eae85fed45bf08f7776",
+          "session_id": "6354675eb8764be798b83a00823c89f5",
+          "run_id": "1e3fd6ebf6b84b8392ab6011a281045c",
+          "seq": 3,
+          "event_type": "INTENT_ANALYZED",
+          "stage": "analysis",
+          "timestamp": "2026-11-19T16:22:56.670496+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "constraints": {
+              "minimum_counts": {
+                "statistics": 2,
+                "public_services": 0,
+                "research": 0
+              },
+              "date_from": null,
+              "date_to": null,
+              "required_terms": [
+                "청년",
+                "고용"
+              ],
+              "fixed_queries": {
+                "statistics": "청년 고용"
+              },
+              "require_research_detail": false
+            },
+            "intent": "draft",
+            "memory_turns": 1,
+            "memory_sources": 2,
+            "unverified_conditions": [],
+            "request_analysis": {
+              "enabled": false,
+              "status": "not_requested",
+              "extracted_changes": {},
+              "questions": [],
+              "unverified": [],
+              "form_fields": []
+            },
+            "scope": "지원하는 자연어 명시 조건/폼 검증. 의미·지역·자격의 실제 적합성은 별도"
+          },
+          "decision_reason": "지원하는 명시 조건과 Memory를 확인함. 의미적 적합성·지역·자격은 별도 검토",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 46
+        },
+        {
+          "event_id": "749351941d754d3face594f0441a64ee",
+          "project_id": "8715edc281524eae85fed45bf08f7776",
+          "session_id": "6354675eb8764be798b83a00823c89f5",
+          "run_id": "1e3fd6ebf6b84b8392ab6011a281045c",
+          "seq": 4,
+          "event_type": "STAGE_EXIT",
+          "stage": "analysis",
+          "timestamp": "2026-11-19T16:22:56.675495+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 15
+        },
+        {
+          "event_id": "9cf8ce2148764d89b8ea3b5606807365",
+          "project_id": "8715edc281524eae85fed45bf08f7776",
+          "session_id": "6354675eb8764be798b83a00823c89f5",
+          "run_id": "1e3fd6ebf6b84b8392ab6011a281045c",
+          "seq": 5,
+          "event_type": "STAGE_ENTER",
+          "stage": "judge",
+          "timestamp": "2026-11-19T16:22:56.676220+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 46
+        },
+        {
+          "event_id": "7438dd6a4b3d4e57b550e5d4af89e589",
+          "project_id": "8715edc281524eae85fed45bf08f7776",
+          "session_id": "6354675eb8764be798b83a00823c89f5",
+          "run_id": "1e3fd6ebf6b84b8392ab6011a281045c",
+          "seq": 6,
+          "event_type": "CONSTRAINT_CHECKED",
+          "stage": "judge",
+          "timestamp": "2026-11-19T16:22:56.685279+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "passed": true,
+            "valid_counts": {
+              "statistics": 2,
+              "public_services": 0,
+              "research": 0
+            },
+            "missing_counts": {
+              "statistics": 0,
+              "public_services": 0,
+              "research": 0
+            },
+            "evaluations": [
+              {
+                "source_id": "statistics:101:INH_1ES3A03_A01S",
+                "kind": "statistics",
+                "valid": true,
+                "date_status": "not_requested",
+                "reasons": []
+              },
+              {
+                "source_id": "statistics:101:INH_1DA7015S",
+                "kind": "statistics",
+                "valid": true,
+                "date_status": "not_requested",
+                "reasons": []
+              }
+            ]
+          },
+          "decision_reason": "출처·고유 개수·문자열·기간 규칙 검사. 의미적 관련성은 별도 검토",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 62
+        },
+        {
+          "event_id": "3e6cc7e3fc0842729b8bc934a62e51bf",
+          "project_id": "8715edc281524eae85fed45bf08f7776",
+          "session_id": "6354675eb8764be798b83a00823c89f5",
+          "run_id": "1e3fd6ebf6b84b8392ab6011a281045c",
+          "seq": 7,
+          "event_type": "STAGE_EXIT",
+          "stage": "judge",
+          "timestamp": "2026-11-19T16:22:56.689543+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 16
+        },
+        {
+          "event_id": "ce56509056ee42179e4a90da45c42a2c",
+          "project_id": "8715edc281524eae85fed45bf08f7776",
+          "session_id": "6354675eb8764be798b83a00823c89f5",
+          "run_id": "1e3fd6ebf6b84b8392ab6011a281045c",
+          "seq": 8,
+          "event_type": "STAGE_ENTER",
+          "stage": "respond",
+          "timestamp": "2026-11-19T16:22:56.695046+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 62
+        },
+        {
+          "event_id": "893c71c0ba8246e0ac9f7df2c8c792bf",
+          "project_id": "8715edc281524eae85fed45bf08f7776",
+          "session_id": "6354675eb8764be798b83a00823c89f5",
+          "run_id": "1e3fd6ebf6b84b8392ab6011a281045c",
+          "seq": 9,
+          "event_type": "DRAFT_STARTED",
+          "stage": "draft",
+          "timestamp": "2026-11-19T16:22:56.700422+09:00",
+          "status": "running",
+          "tool_name": null,
+          "input_summary": {
+            "source_count": 2
+          },
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 78
+        },
+        {
+          "event_id": "86992c0426d847fbae84743481fe014b",
+          "project_id": "8715edc281524eae85fed45bf08f7776",
+          "session_id": "6354675eb8764be798b83a00823c89f5",
+          "run_id": "1e3fd6ebf6b84b8392ab6011a281045c",
+          "seq": 10,
+          "event_type": "DRAFT_GENERATED",
+          "stage": "draft",
+          "timestamp": "2026-11-19T16:23:04.342043+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "source_ids": [
+              "statistics:101:INH_1DA7015S",
+              "statistics:101:INH_1ES3A03_A01S"
+            ]
+          },
+          "decision_reason": "부분 초안 형식·실제 출처 ID 검사. 의미적 사실 검증은 별도",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 7718
+        },
+        {
+          "event_id": "d4c07da128624c849b4d5981b78627a2",
+          "project_id": "8715edc281524eae85fed45bf08f7776",
+          "session_id": "6354675eb8764be798b83a00823c89f5",
+          "run_id": "1e3fd6ebf6b84b8392ab6011a281045c",
+          "seq": 11,
+          "event_type": "RESPONSE_GENERATED",
+          "stage": "response",
+          "timestamp": "2026-11-19T16:23:04.366722+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "source_ids": [
+              "statistics:101:INH_1ES3A03_A01S",
+              "statistics:101:INH_1DA7015S"
+            ],
+            "execution_budget": {
+              "model_calls": 1,
+              "logical_tool_calls": 0,
+              "tool_executions": 0,
+              "retry_count": 0,
+              "stop_reason": null
+            },
+            "error_codes": []
+          },
+          "decision_reason": "조회 근거와 규칙 검사 결과를 바탕으로 최종 상태를 반환",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 7734
+        },
+        {
+          "event_id": "1fbad5d446f94640a97d7008dfd1637d",
+          "project_id": "8715edc281524eae85fed45bf08f7776",
+          "session_id": "6354675eb8764be798b83a00823c89f5",
+          "run_id": "1e3fd6ebf6b84b8392ab6011a281045c",
+          "seq": 12,
+          "event_type": "STAGE_EXIT",
+          "stage": "respond",
+          "timestamp": "2026-11-19T16:23:04.380341+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": null,
+          "decision_reason": null,
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 7688
+        },
+        {
+          "event_id": "856ac12456e04bad9749658e1834107a",
+          "project_id": "8715edc281524eae85fed45bf08f7776",
+          "session_id": "6354675eb8764be798b83a00823c89f5",
+          "run_id": "1e3fd6ebf6b84b8392ab6011a281045c",
+          "seq": 13,
+          "event_type": "RUN_FINISHED",
+          "stage": "run",
+          "timestamp": "2026-11-19T16:23:04.394712+09:00",
+          "status": "completed",
+          "tool_name": null,
+          "input_summary": null,
+          "output_summary": {
+            "model_calls": 1,
+            "logical_tool_calls": 0,
+            "tool_executions": 0,
+            "retry_count": 0,
+            "stop_reason": null
+          },
+          "decision_reason": "Main Agent 실행 종료. Memory 저장은 API에서 이어서 처리",
+          "error_code": null,
+          "replan_index": 0,
+          "elapsed_ms": 7765
+        }
+      ],
+      "problems": [],
+      "complete": true
+    },
+    "checks": {
+      "selection_saved": true,
+      "old_draft_needs_regeneration": true,
+      "no_new_domain_tool": true,
+      "log_complete": true,
+      "choice_retained": true,
+      "candidates_unchanged": true,
+      "selection_confirmed": true,
+      "no_document_approval": true,
+      "regeneration_resolved": true,
+      "schedule_ready": true,
+      "plan_saved_with_choice": true,
+      "export_contains_choice": true
+    },
+    "saved_plan_id": "0597fcbf128c468daf7f6f380e832203"
+  }
+]

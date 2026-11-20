@@ -1,0 +1,153 @@
+{
+  "start_at": "2026-11-20T11:00:00+09:00",
+  "end_at": "2026-11-20T14:10:00+09:00",
+  "project_id": "b2ad7eb3c87841d5aff374bfbe27e42b",
+  "title": "청년 고용 교육용 기획 초안 사전기획",
+  "document": {
+    "title": "청년 고용 교육용 기획 초안",
+    "overview": "청년층의 고용 현황 데이터를 활용한 교육용 기획안으로, 데이터 기반 의사결정과 정책 이해를 돕는 실무형 시나리오를 제시합니다.",
+    "problem_hypothesis": "청년의 고용 데이터에 대한 이해도 차이가 커서 정책 해석과 실행에 시간 지연이 발생한다.",
+    "target_hypothesis": "교육 참가자가 데이터 표준 용어를 이해하고, 데이터 기반 의사결정 프레임을 실무에 적용할 수 있다.",
+    "ideas": [
+      {
+        "idea_id": "I01",
+        "title": "청년고용률 시군/시도 데이터 활용 실무 가이드",
+        "description": "시군/시도 단위 고용률 표를 예시로 들어, 데이터 해석법과 시나리오별 의사결정 흐름을 제시하는 교육 모듈.",
+        "source_ids": [
+          "statistics:101:INH_1ES3A03_A01S",
+          "statistics:101:INH_1DA7015S"
+        ]
+      },
+      {
+        "idea_id": "I02",
+        "title": "지역별 고용격차 개선 아이디어 매핑 워크샵",
+        "description": "지역 간 고용 격차를 주제 삼아 문제 가설을 세우고, 데이터로 근거를 뒷받침하는 해결책 도출 워크샵.",
+        "source_ids": [
+          "statistics:101:INH_1ES3A03_A01S",
+          "statistics:101:INH_1DA7015S"
+        ]
+      },
+      {
+        "idea_id": "I03",
+        "title": "기업-청년 매칭 시나리오 실습",
+        "description": "청년 구직 의도와 기업 수요를 매칭하는 간단한 시나리오를 통해 데이터 해석과 정책 적용을 체험하는 모듈.",
+        "source_ids": [
+          "statistics:101:INH_1ES3A03_A01S",
+          "statistics:101:INH_1DA7015S"
+        ]
+      }
+    ],
+    "selected_idea_id": "I01",
+    "selection_reason": "실무 가이드 형식으로 데이터 해석과 의사결정 흐름을 직접 활용하는 교육에 가장 적합하다고 판단되며, 두 표의 핵심 개념을 함께 다룸.",
+    "requirements": [
+      {
+        "requirement_id": "FR-01",
+        "description": "참가자는 시군/시도 고용률 데이터를 해석하고 간단한 의사결정 흐름을 도식화할 수 있다.",
+        "priority": "높음",
+        "source_ids": [
+          "statistics:101:INH_1ES3A03_A01S",
+          "statistics:101:INH_1DA7015S"
+        ],
+        "acceptance": "데모 형태의 과제에서 데이터 해석 결과와 의사결정 흐름이 명확히 제시되어야 한다."
+      },
+      {
+        "requirement_id": "NFR-01",
+        "description": "교육 자료는 시각적 가독성이 높고 30분 이내의 실습 시간을 확보해야 한다.",
+        "priority": "중간",
+        "source_ids": [
+          "statistics:101:INH_1ES3A03_A01S",
+          "statistics:101:INH_1DA7015S"
+        ],
+        "acceptance": "모듈 당 시각 요소와 실습 문제의 반응 시간이 5분 이내여야 한다."
+      },
+      {
+        "requirement_id": "FR-02",
+        "description": "참가자는 데이터의 한계와 맥락(시점, 지역 단위의 차이)을 스스로 언급하고 해석할 수 있다.",
+        "priority": "높음",
+        "source_ids": [
+          "statistics:101:INH_1ES3A03_A01S"
+        ],
+        "acceptance": "해석 과제에서 한계와 맥락 정보를 명시적으로 기술해야 한다."
+      }
+    ],
+    "follow_up": [
+      "가설 검증: 교육 후 참가자의 데이터 해석 능력 변화 여부를 간단한 테스트로 확인",
+      "자료의 의미적 관련성 검토: 동일 주제의 다른 데이터 표와의 연계 가능성 탐색",
+      "현장 적용 가능성 평가: 교육 내용의 현업 적용 사례를 수집하고 피드백 반영",
+      "교육 콘텐츠의 지속적 업데이트 필요성 점검",
+      "참가자 피드백 기반 보완안 도출"
+    ],
+    "source_ids": [
+      "statistics:101:INH_1DA7015S",
+      "statistics:101:INH_1ES3A03_A01S"
+    ],
+    "scope": "교육용 부분 기획 초안과 사전기획 예상 일정",
+    "user_confirmed": false,
+    "schedule_basis": {
+      "estimate_origin": "user",
+      "required_minutes": 120
+    }
+  },
+  "sources": [
+    {
+      "org_id": "101",
+      "table_id": "INH_1ES3A03_A01S",
+      "title": "청년고용률(시/군/구)",
+      "agency": "국가데이터처",
+      "period_start": "2013",
+      "period_end": "2026",
+      "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1ES3A03_A01S",
+      "contents": "행정구역별 연령별 고용률 (%) 인천 미추홀구 대전 중구 대전 유성구 울산 동구 평택시 오산시 화성시 연천군 삼척시 철원군 인제군 옥천군 음성군 서천군 익산시 남원시 진안군 여수시 구미시 영주시 상주시 경산시 칠곡군 통영시 남해군 거창군 제주시 서울 종로구 서울 강동구 부산 영도구 부산 부산진구 부산 강서구 인천 중구 광주 동구 광주 남구 대전 대덕구 울산 북구 의정부시 이천시 양평군 강릉시 진천군 괴산군 아산시 서산시 임실군 부안군 광양시 장흥군 포항시 문경시 고령군 밀양시 ...",
+      "limitations": [
+        "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+        "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+      ],
+      "retrieved_at": "2026-11-19T13:38:04.097190+09:00",
+      "source_id": "statistics:101:INH_1ES3A03_A01S",
+      "kind": "statistics"
+    },
+    {
+      "org_id": "101",
+      "table_id": "INH_1DA7015S",
+      "title": "청년고용률(시도)",
+      "agency": "국가데이터처",
+      "period_start": "1999",
+      "period_end": "2026",
+      "source_url": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1DA7015S",
+      "contents": "시도별 연령계층별 고용률 전라남도 강원특별자치도 제주특별자치도 서울특별시 대구광역시 부산광역시 경기도 충청북도 전북특별자치도 세종특별자치시 계 전남광주통합특별시 인천광역시 울산광역시 대전광역시 충청남도 경상북도 경상남도 광주광역시 15 - 29세",
+      "limitations": [
+        "통계표 검색 정보이며 실제 수치는 조회하지 않았습니다.",
+        "자료의 관련성과 날짜 정밀도는 추가 확인이 필요합니다."
+      ],
+      "retrieved_at": "2026-11-19T13:38:04.097190+09:00",
+      "source_id": "statistics:101:INH_1DA7015S",
+      "kind": "statistics"
+    }
+  ],
+  "wbs": [
+    {
+      "start_at": "2026-11-20T11:00:00+09:00",
+      "end_at": "2026-11-20T12:20:00+09:00",
+      "task_id": "W01__S01",
+      "phase": "기획 검증",
+      "task_name": "초안 검토 (1/2)",
+      "estimated_minutes": 80,
+      "dependency": [],
+      "deliverable": "",
+      "status": "예정"
+    },
+    {
+      "start_at": "2026-11-20T13:30:00+09:00",
+      "end_at": "2026-11-20T14:10:00+09:00",
+      "task_id": "W01__S02",
+      "phase": "기획 검증",
+      "task_name": "초안 검토 (2/2)",
+      "estimated_minutes": 40,
+      "dependency": [
+        "W01__S01"
+      ],
+      "deliverable": "",
+      "status": "예정"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "method": "Chrome DevTools Capture screenshot",
+  "css_viewport": [
+    1440,
+    1000
+  ],
+  "device_pixel_ratio": 2,
+  "pixel_dimensions": [
+    2880,
+    2000
+  ],
+  "includes_browser_chrome_or_pointer": false,
+  "completed": [
+    {
+      "image": "03-chat.png",
+      "screen": "실제 아이돌봄 기획 대화",
+      "fresh_capture": true
+    },
+    {
+      "image": "01-home.png",
+      "screen": "첫 화면",
+      "replace_existing": "../screenshots/01-home.jpg",
+      "fresh_capture": true,
+      "source_download": "127.0.0.1_8000_ (1).png",
+      "source_sha256": "92e977cd2334dd1d6463476c3b4ebfb8570efa83c214dd7372cb1b3534a57d7d",
+      "captured_at": "2026-11-20T12:08:10.889349+09:00",
+      "pixel_dimensions": [
+        2880,
+        2000
+      ]
+    },
+    {
+      "image": "02-projects.png",
+      "screen": "프로젝트3개",
+      "replace_existing": "../screenshots/02-projects.jpg",
+      "fresh_capture": true,
+      "source_download": "127.0.0.1_8000_ (2).png",
+      "source_sha256": "0a93db89061a739915857c9c7962e07f2fc09f31a0cb9a03abc5107ee5e2cced",
+      "captured_at": "2026-11-20T12:08:57.703833+09:00",
+      "pixel_dimensions": [
+        2880,
+        2000
+      ]
+    },
+    {
+      "image": "04-document.png",
+      "screen": "기획 문서·선택",
+      "replace_existing": "../screenshots/03-document.jpg",
+      "fresh_capture": true,
+      "source_download": "127.0.0.1_8000_ (3).png",
+      "source_sha256": "a6b70d08a102bdab18d1ec103471016cc3e80fcea24b56a4c1166612f5412fe0",
+      "captured_at": "2026-11-20T12:10:34.864672+09:00",
+      "pixel_dimensions": [
+        2880,
+        2000
+      ]
+    },
+    {
+      "image": "05-saved-plan.png",
+      "screen": "05-saved-plan.png",
+      "fresh_capture": true,
+      "source_download": "127.0.0.1_8000_ (5).png",
+      "source_sha256": "14eab7b7b03d98f5d800816ec588f36937c5bdf425b7a7de0e82a9688d56898d",
+      "captured_at": "2026-11-20T12:13:54.063442+09:00",
+      "pixel_dimensions": [
+        2880,
+        2000
+      ]
+    },
+    {
+      "image": "06-logs.png",
+      "screen": "실제 실행 이벤트",
+      "replace_existing": "../screenshots/05-logs.jpg",
+      "fresh_capture": true,
+      "source_download": "127.0.0.1_8000_ (6).png",
+      "source_sha256": "a441a68e57f030b59c9c1b3d6a8825d4f373d04dc08dcf79738d3e63c2cc334e",
+      "captured_at": "2026-11-20T12:14:55.776602+09:00",
+      "pixel_dimensions": [
+        2880,
+        2000
+      ]
+    },
+    {
+      "image": "07-project-picker.png",
+      "screen": "프로젝트 선택 모달",
+      "replace_existing": "../screenshots/06-project-picker.jpg",
+      "fresh_capture": true,
+      "source_download": "127.0.0.1_8000_ (7).png",
+      "source_sha256": "81a2f5d25dba05f414a7866bba88a88155a1d736d0475809e7d9173d3db0dac3",
+      "captured_at": "2026-11-20T12:15:32.137516+09:00",
+      "pixel_dimensions": [
+        2880,
+        2000
+      ]
+    }
+  ],
+  "pending": [
+    {
+      "image": "08-sources.png",
+      "screen": "실제 API 자료·출처",
+      "replace_existing": "../screenshots/07-sources.jpg"
+    }
+  ],
+  "existing_readme_policy": "README.md 본문·경로는 그대로 유지. 새 촬영 확인 후 연결된 JPEG 파일만 교체.",
+  "blocker": null
+}

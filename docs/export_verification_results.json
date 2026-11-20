@@ -1,0 +1,25 @@
+{
+  "recorded_at_kst": "2026-11-19T16:10:05.346308+09:00",
+  "scope": "GET-only actual local saved-plan export, no model/domain API call; browser download/Excel not tested",
+  "plan_id": "7c0e291e2ed04741b6cbfa7c810c450f",
+  "wbs_rows": 2,
+  "total_minutes": 120,
+  "statuses": [
+    200,
+    200
+  ],
+  "checks": {
+    "markdown_utf8": true,
+    "markdown_has_wbs": true,
+    "csv_bom": true,
+    "rows_equal": true,
+    "task_ids_equal": true,
+    "minutes_equal": true,
+    "plan_unchanged": true,
+    "attachment": true
+  },
+  "samples": [
+    "tmp/saved_plan_export.md",
+    "tmp/saved_plan_wbs.csv"
+  ]
+}

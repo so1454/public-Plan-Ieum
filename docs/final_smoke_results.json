@@ -1,0 +1,14 @@
+{
+  "scope": "Read-only HTTP, markup navigation structure, selectors, supplied asset byte equality; not a browser interaction test",
+  "unique_dom_ids": 105,
+  "five_separate_views": true,
+  "literal_selectors_resolve": true,
+  "brand_assets_equal": true,
+  "http_checks": {
+    "/": 200,
+    "/static/app.js": 200,
+    "/static/app.css": 200,
+    "/static/assets/logo-horizontal-navy.svg": 200,
+    "/static/assets/favicon.ico": 200
+  }
+}

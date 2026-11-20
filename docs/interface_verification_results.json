@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-20",
+  "scope": "UI redesign; isolated FastAPI fixture, DOM event integration, and actual Chrome desktop",
+  "automatic_tests": {"python": 189, "node": 33, "passed": true},
+  "static_checks": {"unique_html_ids": 142, "assets": 12, "selector_connections": true, "javascript_mime": true, "syntax": true},
+  "dom_integration": {
+    "passed": true,
+    "checks": [
+      "Project selection does not apply until confirmation; project workspace then changes",
+      "Refresh restores project, view, opened plan, unsaved editor/input and scroll without changing the saved plan",
+      "Calendar range November 23-25 creates six slots, 150 minutes per day, with lunch excluded",
+      "Task dependencies use names in the UI and existing IDs in the FastAPI payload; calculated preview hides technical IDs",
+      "Research range updates explicit constraints and the selection transcript",
+      "A further refresh restores date conditions, six slots and task dependencies"
+    ],
+    "limit": "jsdom mocks modal open/close, layout and scrolling; this is not visual or focus-trap verification"
+  },
+  "actual_chrome": {
+    "viewport_width": 1200,
+    "passed": [
+      "Dark frame, bright shadow surfaces and grouped SVG navigation",
+      "Centered project chooser with dimmed background",
+      "Confirmation switches from youth planning to regional care planning",
+      "Two-month range calendar highlights start, end and intervening dates",
+      "Apply creates November 23-25 morning/afternoon slots",
+      "Refresh retains the regional care project, schedule view and six selected dates"
+    ],
+    "not_verified": ["full mobile flow", "full keyboard navigation", "live GMS generation"]
+  },
+  "gms_calls": 0,
+  "user_database_changed": false,
+  "credentials_changed": false,
+  "test_dependencies": "Optional jsdom and npm cache only under ignored tmp; application dependencies unchanged"
+}

@@ -1,0 +1,64 @@
+{
+  "recorded_date_kst": "2026-11-19",
+  "scope": "Local FastAPI frontend; UI browser checks used a separate temporary SQLite and fake model/Tool. Existing user DB was not changed by UI QA.",
+  "automated": {
+    "python_tests": 125,
+    "python_passed": true,
+    "node_helper_tests": 5,
+    "node_passed": true,
+    "javascript_syntax_checked": true,
+    "production_home_http": 200,
+    "production_home_content_type": "text/html; charset=utf-8",
+    "checks": [
+      "Static homepage/assets and exclusion of .env and private docs paths",
+      "Read-only workspace restoration without LLM calls or Memory writes",
+      "Project/session isolation and stale draft review status",
+      "Edited document URL/secret rejection with validation-input echo removed",
+      "KST conversion independent of host timezone",
+      "CSV UTF-8 BOM, quoting and formula-prefix escaping"
+    ]
+  },
+  "browser": {
+    "fixture_url": "http://127.0.0.1:8010/",
+    "passed": [
+      "Desktop page renders in native Chrome",
+      "Existing project, recent conversation, two source cards and latest structured draft restore",
+      "Memory question example fills the message input",
+      "Question send returns a fixture answer and displays actual run summary and logging saved status"
+    ],
+    "fixed": [
+      "Sidebar new-project button text had insufficient contrast; CSS specificity corrected"
+    ],
+    "unverified": [
+      "Date/time form interactions and schedule-preview/save buttons",
+      "Plan edit/delete and log detail/delete UI interactions",
+      "Browser file-download completion",
+      "Mobile/narrow viewport layout and keyboard-only navigation"
+    ],
+    "limitations": [
+      "In-app browser host unavailable",
+      "Native Chrome was used after restoring its minimized window",
+      "Computer Use stopped because it could not determine the current browser URL with enough confidence to enforce policy; no further UI inputs were issued",
+      "Fixture question reply is a fake-model response, not a new live GMS result"
+    ]
+  },
+  "progress_percent": 85,
+  "progress_note": "Frontend code is connected; deep browser verification and user exercise remain open. Do not mark all UI requirements complete.",
+  "mime_repair": {
+    "user_report": "All left menu buttons unresponsive",
+    "before_app_js_content_type": "text/plain; charset=utf-8",
+    "after_app_js_content_type": "text/javascript; charset=utf-8",
+    "cache_control": "no-cache",
+    "version": "20261119-2",
+    "bad_os_mime_regression_passed": true,
+    "conditional_304_regression_passed": true,
+    "initial_project_workspace_plan_log_http": [
+      200,
+      200,
+      200,
+      200
+    ],
+    "user_click_recheck": "unverified",
+    "browser_retry": "URL confidence check stopped Computer Use; no further UI inputs; owned fixture stopped"
+  }
+}
