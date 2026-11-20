@@ -275,7 +275,7 @@ ID는 응답에서 받은 실제 값을 사용합니다. `/plans?project_id=...`
 ## 8. 프로젝트 디렉터리 구조
 
 ```text
-one_day_project/
+public-Plan-leum/
 ├─ backend/
 │  ├─ main.py / schemas.py / config.py / db.py
 │  ├─ projects.py / plans.py / workspace.py / logs.py / exports.py
@@ -300,7 +300,6 @@ one_day_project/
 │  └─ archive/               # 과거 기획·학습·인계 자료
 ├─ .env.example / requirements.txt / .gitignore
 ├─ README.md                 # 기존 제출용 통합 문서
-└─ README.portfolio.md       # 별도 포트폴리오 문서
 ```
 
 핵심 코드: [실행 그래프](backend/agent/graph.py) · [Tool 명세](backend/tools/registry.py) · [조건 평가](backend/agent/constraints.py) · [일정 배치](backend/agent/schedule.py) · [이벤트 발행](backend/agent/events.py) · [구독 기록](backend/agent/logging_agent.py).
