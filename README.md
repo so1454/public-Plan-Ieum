@@ -299,7 +299,7 @@ public-Plan-leum/
 │  ├─ images/                # 서비스 화면·기술 배지 공통 이미지
 │  └─ archive/               # 과거 기획·학습·인계 자료
 ├─ .env.example / requirements.txt / .gitignore
-├─ README.md                 # 기존 제출용 통합 문서
+└─ README.md                 # 기존 제출용 통합 문서
 ```
 
 핵심 코드: [실행 그래프](backend/agent/graph.py) · [Tool 명세](backend/tools/registry.py) · [조건 평가](backend/agent/constraints.py) · [일정 배치](backend/agent/schedule.py) · [이벤트 발행](backend/agent/events.py) · [구독 기록](backend/agent/logging_agent.py).
